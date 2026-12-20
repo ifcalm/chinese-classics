@@ -43,7 +43,17 @@ export function splitBlocks(md: string): string[] {
   return out
 }
 
-export function mdToHtml(md: string): string {
+export function paragraphClass(bookId: string, block: string): string {
+  // 唯识核心论典用空行分段，颂内保留单换行。
+  const keepLines = block.includes('\n') && (
+    bookId === 'buddha/weishi/hexin/wei-shi-er-shi-lun' ||
+    bookId === 'buddha/weishi/hexin/wei-shi-san-shi-song' ||
+    bookId === 'buddha/weishi/hexin/cheng-wei-shi-lun'
+  )
+  return keepLines ? 'reader__text reader__text--lines' : 'reader__text'
+}
+
+export function mdToHtml(md: string, bookId = ''): string {
   const blocks = splitBlocks(md)
   const out: string[] = []
   for (let i = 0; i < blocks.length; i++) {
@@ -67,7 +77,7 @@ export function mdToHtml(md: string): string {
       const ps = quotes.map((q) => `<p>${escapeHtml(q.replace(/^>\s?/gm, ''))}</p>`).join('')
       out.push(`<blockquote class="reader__quote">${ps}</blockquote>`)
     } else {
-      out.push(`<p class="reader__text">${escapeHtml(b)}</p>`)
+      out.push(`<p class="${paragraphClass(bookId, b)}">${escapeHtml(b)}</p>`)
     }
   }
   return out.join('\n')

@@ -5,14 +5,14 @@ import type { BookDetail, BookText } from '../data/types'
 import { useTheme } from '../theme/ThemeProvider'
 import { ChevronLeftIcon } from '../components/Icons'
 import Footer from '../components/Footer'
-import { isVerse, splitBlocks } from '../seo/render'
-import { chapterDisplayTitle, chapterPageTitle, SITE_TITLE } from '../seo/meta'
+import { isVerse, paragraphClass, splitBlocks } from '../seo/render'
+import { chapterCrumb, chapterDisplayTitle, chapterPageTitle, SITE_TITLE } from '../seo/meta'
 
 const FONT_MIN = 16
 const FONT_MAX = 24
 
 /** 轻量 md 渲染：空行分段(标题行另行切出，见 splitBlocks)，识别标题与代码块；正文以纯文本为主。 */
-function renderText(md: string) {
+function renderText(md: string, bookId: string) {
   const blocks = splitBlocks(md)
   const out: React.ReactNode[] = []
   for (let i = 0; i < blocks.length; i++) {
@@ -63,7 +63,7 @@ function renderText(md: string) {
       )
     } else {
       out.push(
-        <p key={i} className="reader__text">
+        <p key={i} className={paragraphClass(bookId, b)}>
           {b}
         </p>
       )
@@ -201,8 +201,7 @@ export default function Reader() {
           <ChevronLeftIcon size={18} />
         </Link>
         <span className="reader__crumb">
-          {book?.title ?? '…'}
-          {book && chapter && ` · ${chapterDisplayTitle(book.title, chapter.title)}`}
+          {book && chapter ? chapterCrumb(book.title, chapter.title) : book?.title ?? '…'}
         </span>
         <button className="reader__toc-btn" onClick={() => setTocOpen(true)} aria-label="目录">
           目录
@@ -227,9 +226,9 @@ export default function Reader() {
                 <p className="empty">本篇暂无正文。</p>
               ) : verse ? (
                 // 诗词整块居中：外层居中，内层按最宽行收缩、行间左对齐
-                <div className="reader__verse">{renderText(text)}</div>
+                <div className="reader__verse">{renderText(text, bookId)}</div>
               ) : (
-                renderText(text)
+                renderText(text, bookId)
               )}
             </div>
 

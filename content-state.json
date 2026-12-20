@@ -3585,9 +3585,9 @@
     "updatedAt": "2026-08-21T11:40:51Z"
   },
   "history/nian-er-shi-zha-ji": {
-    "hash": "ba89fe202a83d0f9",
+    "hash": "a7b8978d98780f88",
     "createdAt": "2026-08-21T11:40:51Z",
-    "updatedAt": "2026-08-27T15:06:40Z"
+    "updatedAt": "2026-11-15T13:49:32Z"
   },
   "history/ri-zhi-lu": {
     "hash": "4e049716e3944145",
@@ -4440,9 +4440,9 @@
     "updatedAt": "2026-09-02T12:16:55Z"
   },
   "shushu/xiangshu/liu-zhuang-xiang-fa": {
-    "hash": "27755b8901b335cd",
+    "hash": "c682b0d1b49d2bb3",
     "createdAt": "2026-09-04T14:30:20Z",
-    "updatedAt": "2026-09-04T14:30:20Z"
+    "updatedAt": "2026-11-15T13:49:32Z"
   },
   "shushu/xiangshu/shen-xiang-quan-bian": {
     "hash": "1b9e44feb1e7ce2d",
@@ -4453,5 +4453,20 @@
     "hash": "1e3c76261ba2022e",
     "createdAt": "2026-09-04T14:30:20Z",
     "updatedAt": "2026-09-04T14:30:20Z"
+  },
+  "buddha/weishi/hexin/cheng-wei-shi-lun": {
+    "hash": "110c6f62a2617d50",
+    "createdAt": "2026-12-18T14:44:06Z",
+    "updatedAt": "2026-12-19T12:17:16Z"
+  },
+  "buddha/weishi/hexin/wei-shi-san-shi-song": {
+    "hash": "1d7043217196f8a3",
+    "createdAt": "2026-12-19T11:52:49Z",
+    "updatedAt": "2026-12-19T12:46:17Z"
+  },
+  "buddha/weishi/hexin/wei-shi-er-shi-lun": {
+    "hash": "729fefc87592ace5",
+    "createdAt": "2026-12-19T12:24:08Z",
+    "updatedAt": "2026-12-19T12:46:17Z"
   }
 }

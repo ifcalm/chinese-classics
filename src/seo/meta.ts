@@ -16,8 +16,17 @@ export function chapterDisplayTitle(bookTitle: string, chapterTitle: string): st
     : chapterTitle
 }
 
-export const chapterPageTitle = (bookTitle: string, chapterTitle: string) =>
-  `${chapterDisplayTitle(bookTitle, chapterTitle)} · ${bookTitle} | ${SITE_NAME}`
+// 单文件书的篇名与书名相同，阅读栏和浏览器标题只显示一次。
+export function chapterCrumb(bookTitle: string, chapterTitle: string): string {
+  const name = chapterDisplayTitle(bookTitle, chapterTitle)
+  return name === bookTitle ? bookTitle : `${bookTitle} · ${name}`
+}
+
+export function chapterPageTitle(bookTitle: string, chapterTitle: string): string {
+  const name = chapterDisplayTitle(bookTitle, chapterTitle)
+  const title = name === bookTitle ? bookTitle : `${name} · ${bookTitle}`
+  return `${title} | ${SITE_NAME}`
+}
 
 export const bookPageTitle = (bookTitle: string) => `${bookTitle}目录 | ${SITE_NAME}`
 
