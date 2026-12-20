@@ -4453,5 +4453,20 @@
     "hash": "1e3c76261ba2022e",
     "createdAt": "2026-09-04T14:30:20Z",
     "updatedAt": "2026-09-04T14:30:20Z"
+  },
+  "buddha/weishi/hexin/cheng-wei-shi-lun": {
+    "hash": "110c6f62a2617d50",
+    "createdAt": "2026-12-18T14:44:06Z",
+    "updatedAt": "2026-12-19T12:17:16Z"
+  },
+  "buddha/weishi/hexin/wei-shi-san-shi-song": {
+    "hash": "1d7043217196f8a3",
+    "createdAt": "2026-12-19T11:52:49Z",
+    "updatedAt": "2026-12-19T12:46:17Z"
+  },
+  "buddha/weishi/hexin/wei-shi-er-shi-lun": {
+    "hash": "729fefc87592ace5",
+    "createdAt": "2026-12-19T12:24:08Z",
+    "updatedAt": "2026-12-19T12:46:17Z"
   }
 }

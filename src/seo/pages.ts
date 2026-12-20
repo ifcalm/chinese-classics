@@ -4,7 +4,7 @@
 import type { BookDetail, BookNode, BookText, CategoryMeta, CatalogNode, Manifest } from '../data/types'
 import {
   SITE_NAME, SITE_TITLE, SITE_URL, SITE_DESC,
-  chapterDisplayTitle, chapterPageTitle, bookPageTitle, categoryPageTitle,
+  chapterCrumb, chapterDisplayTitle, chapterPageTitle, bookPageTitle, categoryPageTitle,
   descriptionFromText, bookDescription, categoryDescription,
 } from './meta'
 import { escapeHtml, isVerse, mdToHtml } from './render'
@@ -171,20 +171,22 @@ export function renderChapterPage(
 ): PageMeta {
   const path = `/read/${chapter.id}`
   const shortTitle = chapterDisplayTitle(book.title, chapter.title)
+  const sameTitle = shortTitle === book.title
   const verse = isVerse(text)
-  const content = verse ? `<div class="reader__verse">${mdToHtml(text)}</div>` : mdToHtml(text)
+  const body = mdToHtml(text, book.id)
+  const content = verse ? `<div class="reader__verse">${body}</div>` : body
   const navLink = (c: BookText, arrow: 'prev' | 'next') =>
     `<a class="reader__nav-btn" rel="${arrow}" href="/read/${e(c.id)}">${arrow === 'prev' ? `← ${e(chapterDisplayTitle(book.title, c.title))}` : `${e(chapterDisplayTitle(book.title, c.title))} →`}</a>`
   return {
     title: chapterPageTitle(book.title, chapter.title),
-    description: descriptionFromText(text) || `《${book.title}》${shortTitle}，全文在线阅读。`,
+    description: descriptionFromText(text) || `《${book.title}》${sameTitle ? '' : shortTitle}，全文在线阅读。`,
     path,
     ogType: 'article',
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: `${book.title}·${shortTitle}`,
+        headline: sameTitle ? book.title : `${book.title}·${shortTitle}`,
         isPartOf: { '@type': 'Book', name: book.title, url: `${SITE_URL}/book/${book.id}` },
         url: SITE_URL + path,
         inLanguage: 'zh',
@@ -192,12 +194,12 @@ export function renderChapterPage(
       },
       breadcrumbLd([
         { name: '首页', path: '/' },
-        { name: book.title, path: `/book/${book.id}` },
+        { name: sameTitle ? `${book.title}目录` : book.title, path: `/book/${book.id}` },
         { name: shortTitle },
       ]),
     ],
     body: `<div class="reader">
-<div class="page reader__bar"><a class="reader__back" href="/book/${e(book.id)}" aria-label="返回目录">‹</a><span class="reader__crumb">${e(book.title)} · ${e(shortTitle)}</span><a class="reader__toc-btn" href="/book/${e(book.id)}">目录</a></div>
+<div class="page reader__bar"><a class="reader__back" href="/book/${e(book.id)}" aria-label="返回目录">‹</a><span class="reader__crumb">${e(chapterCrumb(book.title, chapter.title))}</span><a class="reader__toc-btn" href="/book/${e(book.id)}">目录</a></div>
 <article class="page reader__body">
 <h1 class="reader__chapter">${e(shortTitle)}</h1>
 <div class="reader__rule" aria-hidden="true"></div>

@@ -823,6 +823,10 @@ kbd {
   font-size: 1.2em;
   color: var(--text-primary);
 }
+.reader__text--lines {
+  white-space: pre-line;
+  text-align: start;
+}
 .reader__pre {
   white-space: pre-wrap;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
