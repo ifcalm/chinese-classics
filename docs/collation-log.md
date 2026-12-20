@@ -2,6 +2,60 @@
 
 > 本文记录已经执行的底本交叉校验与正文修正。正文只保留原书文本；来源页脚、影印题注、网页脚注、后出校订块等移出正文，并在这里保留处理依据。
 
+## 2026-12-20 唯识学 · 基础论典六部
+
+在[唯识基础论典](../base-data/buddha/weishi/jichu/)收录六部八卷，正文含分题共 28,967 个汉字。五部单卷书各用一个文件，《辩中边论》按上、中、下卷分篇。[论藏旧本](../base-data/buddha/lunzang/yujia/)未改动。除《百法》另保留题下八字外，已有四部的汉字序列与旧本一致。本次另收《大乘广五蕴论》《辩中边论颂》。
+
+| 书目 | 卷数 | 汉字数 | CBETA 底本 | 东京大学 SAT 页栏行 | 东国大学《高丽藏》汉文 |
+|---|---:|---:|---|---|---|
+| [大乘百法明门论](../base-data/buddha/weishi/jichu/da-cheng-bai-fa-ming-men-lun.md) | 1 | 550 | [T31n1614](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1614.xml) | [0855b07–0855c22](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1614_%2C31%2C0855) | [K0644](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0644_T_001) |
+| [大乘五蕴论](../base-data/buddha/weishi/jichu/da-cheng-wu-yun-lun.md) | 1 | 3,099 | [T31n1612](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1612.xml) | [0848b01–0850c10](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1612_%2C31%2C0848) | [K0618](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0618_T_001) |
+| [大乘广五蕴论](../base-data/buddha/weishi/jichu/da-cheng-guang-wu-yun-lun.md) | 1 | 5,690 | [T31n1613](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1613.xml) | [0850c11–0855b06](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1613_%2C31%2C0850) | [K0619](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0619_T_001) |
+| [辩中边论颂](../base-data/buddha/weishi/jichu/bian-zhong-bian-lun-song.md) | 1 | 2,303 | [T31n1601](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1601.xml) | [0477c01–0480b07](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1601_%2C31%2C0477) | [K0599](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0599_T_001) |
+| [辩中边论](../base-data/buddha/weishi/jichu/bian-zhong-bian-lun/) | 3 | 16,425 | [T31n1600](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1600.xml) | [0464b01–0477b22](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1600_%2C31%2C0464) | [K0601 · 卷上](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0601_T_001)、[K0601 · 卷中](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0601_T_002)、[K0601 · 卷下](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0601_T_003) |
+| [观所缘缘论](../base-data/buddha/weishi/jichu/guan-suo-yuan-yuan-lun.md) | 1 | 900 | [T31n1624](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1624.xml) | [0888b01–0889a11](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1624_%2C31%2C0888) | [K0628](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0628_T_001) |
+
+**分颂与分篇**　保留原有品题、问答及「颂曰」等引文。每颂四句排两行，颂间空一行，不加颂号。《辩中边论颂》七品分别为 23、17、23、14、4、2、30 颂，共 113 颂。《辩中边论》依释文位置保留分引的半颂，不跨释文合并，240 行颂文分为 110 个双行段、20 个单行段。《观所缘缘论》八颂各与释文分段。《辩中边论》所引颂与《辩中边论颂》有三处异读，分别作「能見此如理／能見如此理」「般若未成熟／般若未成就」「如言而思義／如言而取義」，各从本书。
+
+**对校方法**　以 CBETA XML 分卷、分品及标点为准。与 SAT 逐书对齐汉字，合并栏内行号错位，另以高丽本逐卷复核正文、品题与颂文。SAT 与 CBETA 同属《大正藏》系统。高丽本按东国大学 KABC 经号、卷首题署和正文核定，剔除重复卷题、造译题署、卷末刊记及《大乘广五蕴论》卷首另附的《大唐新譯聖教序》。KABC 的《五蕴论》为 K0618，《广五蕴论》为 K0619。八卷均比对汉文录文，影像仅抽核疑点。正文与 CBETA 逐卷核对含标点的字符序列，另核对 482 行颂文、构建后的正文、书目和站点地图。
+
+**主要异文与取舍**
+
+- 《大乘百法明门论》0855b10–11 题下「本事分中略錄名數」见[K0644 0808a](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0644_T_001&imgId=017_0808_a)，保留为分题。书名只题《大乘百法明门论》，署天亲（世亲）造。心所法六位分别成段。
+- 《大乘五蕴论》0849b08「尤䖧」依 CBETA 校记 0849b0801 保留 CB01043「䖧」。SAT 和[K0618 0638b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0618_T_001&imgId=017_0638_b)作「蛆」。
+- 《大乘广五蕴论》0851b26「疑」下 SAT 及[K0619 0642c](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0619_T_001&imgId=017_0642_c)直接接「無慚」。依 CBETA 校记 0851b2601 保留「忿、恨、覆、惱、嫉、慳、誑、諂、憍、害」十项。本论 0853b08–c07 逐项解释，且与《大乘五蕴论》0848c06–07 所列次序相合。
+- 《辩中边论颂》0478a11 与《辩中边论》0465c27 均取「如水界金空」。SAT、[K0599 0351b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0599_T_001&imgId=017_0351_b)及[K0601 0399a](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0601_T_001&imgId=017_0399_a)均作「全」。两处 CBETA 校记均引异译《中边分别论》，核[K0597 0308b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0597_T_001&imgId=017_0308_b)有「水界金空」，故从「金」。
+- 《辩中边论》卷中 0471a05 和卷下 0477a28，KABC 分别录为「若集」「十種息一種性修」。[K0601 0406b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0601_T_002&imgId=017_0406_b)可辨「苦集」，[K0601 0415b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0601_T_003&imgId=017_0415_b)在「十種」后直接接「一種性修」，两处影像均支持项目读法。卷中 0472c20，SAT「中位」下少「修」，[K0601 0408c](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0601_T_002&imgId=017_0408_c)有此字，依底本保留。
+- 《观所缘缘论》0888c10、12、13 三处「析」，KABC 均录为「扸」，见[K0628 0753c](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0628_T_001&imgId=017_0753_c)。项目与 SAT 同作「析」。
+
+<details>
+<summary>其他异读、字形与底本指纹</summary>
+
+下列异读以项目在前，对校录文在后。T 为《大正藏》第 31 册，K 为《高丽藏》第 17 册。两套录文的常见异写如「為／爲」「蘊／薀」「即／卽」「真／眞」只在比对时归组。
+
+| 书目 | T 页栏行 | 项目 | SAT | KABC | 取舍 |
+|---|---|---|---|---|---|
+| 大乘广五蕴论 | 0851c22 | 陽焰 | 陽炎 | 陽焰 | 据[K0619 0643a](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0619_T_001&imgId=017_0643_a)与底本 |
+| 大乘广五蕴论 | 0852a21、0852c12 | 譏、不 | 議、下 | 譏、不 | 依 CBETA，与高丽录文合 |
+| 大乘广五蕴论 | 0852c23 | 戒禁取 | 戒取 | 戒禁取 | 据[K0619 0644b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0619_T_001&imgId=017_0644_b)保留「禁」 |
+| 大乘广五蕴论 | 0853b22 | 生悋惜 | 生吝惜 | 生悋惜 | 据[K0619 0645b](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0619_T_001&imgId=017_0645_b)与底本 |
+| 大乘广五蕴论 | 0853c08、0854b08 | 無、是 | 為、皆 | 無、是 | 依 CBETA，与高丽录文合 |
+| 辩中边论颂 | 0479a05、0479c21 | 義、他 | 議、供 | 義、他 | 依 CBETA，与高丽录文合 |
+| 辩中边论 | 0469a23 | 補 | 補 | 㭪 | 依底本「補特伽羅」，参[K0601 0403c](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0601_T_002&imgId=017_0403_c) |
+| 辩中边论 | 0469b05、0476a23 | 成實、各 | 實成、名 | 成實、各 | 依 CBETA，与高丽录文合 |
+| 辩中边论 | 0473c01、0473c03 | 標 | 標 | 摽 | 两处随底本，参[K0601 0410a](https://kabc.dongguk.edu/viewer/view?dataId=ABC_IT_K0601_T_003&imgId=017_0410_a) |
+
+CBETA XML 的日期均为 2026-08-05。下列为本次下载文件的 SHA-256。
+
+- T31n1614 `0631d495b619204b8147cc79a9bf6c0f406ed3b8be072ade19608d99d9243c85`
+- T31n1612 `1f2b1badc72ca70779ab3464afde2aa65eda8df79728727eb2c5147dd26767fc`
+- T31n1613 `e263cb2eb48bcae68ae2134a2e2e445615a6010c8c58bbe87b18cd286d303ec5`
+- T31n1601 `05ea90ca3219b67415cd509dcc4358a8f64bf8d620f8abc1f0bdf0a4c5be77de`
+- T31n1600 `a150710e4b4cc2eb1df1fdeb82675b0e95138156bb2062b94ba1454658f20ce2`
+- T31n1624 `3db7d03c8212234781910662b72da85dc1ed762dc390fcdcf7740bc07abc2de3`
+
+</details>
+
 ## 2026-12-20 唯识学 · 瑜伽行派论典三部
 
 在[唯识学专题](../base-data/buddha/weishi/yujia/)独立收录玄奘译本 110 卷。[论藏旧本](../base-data/buddha/lunzang/yujia/)保持原样。下表按新本统计汉字，含分题、夹注及附文，不计卷题、标点、缺字框和后加的分隔标题。
