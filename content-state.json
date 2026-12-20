@@ -4483,5 +4483,35 @@
     "hash": "486388c04f59d8ba",
     "createdAt": "2026-12-20T02:00:41Z",
     "updatedAt": "2026-12-20T02:01:22Z"
+  },
+  "buddha/weishi/jichu/bian-zhong-bian-lun-song": {
+    "hash": "f024f982f90e9ef3",
+    "createdAt": "2026-12-20T11:07:20Z",
+    "updatedAt": "2026-12-20T11:07:20Z"
+  },
+  "buddha/weishi/jichu/da-cheng-bai-fa-ming-men-lun": {
+    "hash": "7f23dfccb9ee6327",
+    "createdAt": "2026-12-20T11:07:20Z",
+    "updatedAt": "2026-12-20T11:07:20Z"
+  },
+  "buddha/weishi/jichu/da-cheng-guang-wu-yun-lun": {
+    "hash": "90babb8847a1e9fb",
+    "createdAt": "2026-12-20T11:07:20Z",
+    "updatedAt": "2026-12-20T11:07:20Z"
+  },
+  "buddha/weishi/jichu/da-cheng-wu-yun-lun": {
+    "hash": "dc56f336310b6f1f",
+    "createdAt": "2026-12-20T11:07:20Z",
+    "updatedAt": "2026-12-20T11:07:20Z"
+  },
+  "buddha/weishi/jichu/guan-suo-yuan-yuan-lun": {
+    "hash": "8334b5e41225cdcc",
+    "createdAt": "2026-12-20T11:07:20Z",
+    "updatedAt": "2026-12-20T11:07:20Z"
+  },
+  "buddha/weishi/jichu/bian-zhong-bian-lun": {
+    "hash": "020dab8436d585d7",
+    "createdAt": "2026-12-20T11:07:20Z",
+    "updatedAt": "2026-12-20T11:07:20Z"
   }
 }
