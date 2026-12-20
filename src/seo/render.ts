@@ -44,12 +44,8 @@ export function splitBlocks(md: string): string[] {
 }
 
 export function paragraphClass(bookId: string, block: string): string {
-  // 唯识核心论典用空行分段，颂内保留单换行。
-  const keepLines = block.includes('\n') && (
-    bookId === 'buddha/weishi/hexin/wei-shi-er-shi-lun' ||
-    bookId === 'buddha/weishi/hexin/wei-shi-san-shi-song' ||
-    bookId === 'buddha/weishi/hexin/cheng-wei-shi-lun'
-  )
+  // 唯识学专题用空行分段，颂内保留单换行。
+  const keepLines = bookId.startsWith('buddha/weishi/') && block.includes('\n')
   return keepLines ? 'reader__text reader__text--lines' : 'reader__text'
 }
 
