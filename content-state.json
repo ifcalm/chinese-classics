@@ -4543,5 +4543,40 @@
     "hash": "f0eb830b316e3889",
     "createdAt": "2026-12-20T12:38:14Z",
     "updatedAt": "2026-12-20T12:38:14Z"
+  },
+  "buddha/weishi/zhushu/bian-zhong-bian-lun-shu-ji": {
+    "hash": "43256b531b26fd05",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:53:53Z"
+  },
+  "buddha/weishi/zhushu/cheng-wei-shi-lun-liao-yi-deng": {
+    "hash": "d22ada5ebf020f75",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:51:00Z"
+  },
+  "buddha/weishi/zhushu/cheng-wei-shi-lun-shu-ji": {
+    "hash": "4eabe35954b3ddc1",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:53:53Z"
+  },
+  "buddha/weishi/zhushu/cheng-wei-shi-lun-yan-mi": {
+    "hash": "2fa2837521be6b6e",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:51:00Z"
+  },
+  "buddha/weishi/zhushu/cheng-wei-shi-lun-zhang-zhong-shu-yao": {
+    "hash": "037a914f334b397d",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:53:53Z"
+  },
+  "buddha/weishi/zhushu/da-cheng-fa-yuan-yi-lin-zhang": {
+    "hash": "ded5c75ee4361968",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:53:53Z"
+  },
+  "buddha/weishi/zhushu/wei-shi-er-shi-lun-shu-ji": {
+    "hash": "c26d2957b07dfde2",
+    "createdAt": "2026-12-21T04:51:00Z",
+    "updatedAt": "2026-12-21T04:53:53Z"
   }
 }
