@@ -4618,5 +4618,25 @@
     "hash": "0a50c91810927132",
     "createdAt": "2026-12-22T15:25:54Z",
     "updatedAt": "2026-12-22T15:25:54Z"
+  },
+  "buddha/weishi/zhushu/guan-suo-yuan-lun-shi": {
+    "hash": "3c8c4b64b0e529a0",
+    "createdAt": "2026-12-22T15:51:33Z",
+    "updatedAt": "2026-12-22T15:51:33Z"
+  },
+  "buddha/weishi/zhushu/ba-shi-gui-ju-bu-zhu": {
+    "hash": "c114376ca071343d",
+    "createdAt": "2026-12-22T15:51:33Z",
+    "updatedAt": "2026-12-22T15:51:33Z"
+  },
+  "buddha/weishi/zhushu/jie-shen-mi-jing-shu": {
+    "hash": "d2554ff3dda595b4",
+    "createdAt": "2026-12-22T15:51:33Z",
+    "updatedAt": "2026-12-22T15:54:24Z"
+  },
+  "buddha/weishi/zhushu/yu-jia-shi-di-lun-lue-zuan": {
+    "hash": "5d91768fc3d570b0",
+    "createdAt": "2026-12-22T15:51:33Z",
+    "updatedAt": "2026-12-22T15:54:24Z"
   }
 }
