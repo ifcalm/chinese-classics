@@ -4588,5 +4588,35 @@
     "hash": "2bbc58f46e515e13",
     "createdAt": "2026-12-22T00:22:58Z",
     "updatedAt": "2026-12-22T00:22:58Z"
+  },
+  "buddha/weishi/jichu/ba-shi-gui-ju-song": {
+    "hash": "a52827874748d1a5",
+    "createdAt": "2026-12-22T15:25:54Z",
+    "updatedAt": "2026-12-22T15:25:54Z"
+  },
+  "buddha/weishi/suoyi/fo-shuo-fo-di-jing": {
+    "hash": "2513de9d286b9132",
+    "createdAt": "2026-12-22T15:25:54Z",
+    "updatedAt": "2026-12-22T15:25:54Z"
+  },
+  "buddha/weishi/suoyi/da-cheng-mi-yan-jing": {
+    "hash": "c7f7b54bd7ed0754",
+    "createdAt": "2026-12-22T15:25:54Z",
+    "updatedAt": "2026-12-22T15:25:54Z"
+  },
+  "buddha/weishi/yujia/da-cheng-cheng-ye-lun": {
+    "hash": "3ba4fb92f4048774",
+    "createdAt": "2026-12-22T15:25:54Z",
+    "updatedAt": "2026-12-22T15:25:54Z"
+  },
+  "buddha/weishi/yujia/fo-di-jing-lun": {
+    "hash": "aa21da911a8d9318",
+    "createdAt": "2026-12-22T15:25:54Z",
+    "updatedAt": "2026-12-22T15:25:54Z"
+  },
+  "buddha/weishi/yujia/shi-di-jing-lun": {
+    "hash": "0a50c91810927132",
+    "createdAt": "2026-12-22T15:25:54Z",
+    "updatedAt": "2026-12-22T15:25:54Z"
   }
 }
