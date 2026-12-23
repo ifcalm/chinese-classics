@@ -4638,5 +4638,35 @@
     "hash": "5d91768fc3d570b0",
     "createdAt": "2026-12-22T15:51:33Z",
     "updatedAt": "2026-12-22T15:54:24Z"
+  },
+  "buddha/weishi/yujia/liu-men-jiao-shou-xi-ding-lun": {
+    "hash": "0e256e954e6e3d41",
+    "createdAt": "2026-12-23T04:58:05Z",
+    "updatedAt": "2026-12-23T04:58:05Z"
+  },
+  "buddha/weishi/yujia/san-wu-xing-lun": {
+    "hash": "86c806da022ca07b",
+    "createdAt": "2026-12-23T04:58:05Z",
+    "updatedAt": "2026-12-23T04:58:05Z"
+  },
+  "buddha/weishi/zhushu/wei-shi-san-shi-lun-zhi-jie": {
+    "hash": "f7ff0a16f2a8a43b",
+    "createdAt": "2026-12-23T04:58:05Z",
+    "updatedAt": "2026-12-23T04:59:26Z"
+  },
+  "buddha/weishi/zhushu/cheng-wei-shi-bao-sheng-lun": {
+    "hash": "57e3d60f225bf3bc",
+    "createdAt": "2026-12-23T04:58:05Z",
+    "updatedAt": "2026-12-23T04:58:05Z"
+  },
+  "buddha/weishi/zhushu/da-cheng-bai-fa-ming-men-lun-jie": {
+    "hash": "73d23856e69ac523",
+    "createdAt": "2026-12-23T04:58:05Z",
+    "updatedAt": "2026-12-23T04:58:05Z"
+  },
+  "buddha/weishi/zhushu/yu-jia-lun-ji": {
+    "hash": "28cc1ca29c29ac30",
+    "createdAt": "2026-12-23T04:58:05Z",
+    "updatedAt": "2026-12-23T04:59:26Z"
   }
 }
