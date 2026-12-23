@@ -2,6 +2,28 @@
 
 > 本文记录已经执行的底本交叉校验与正文修正。正文只保留原书文本；来源页脚、影印题注、网页脚注、后出校订块等移出正文，并在这里保留处理依据。
 
+## 2026-12-23 唯识学 · 真谛译《摄大乘论》
+
+[《摄大乘论·真谛译》](../base-data/buddha/weishi/yujia/she-da-cheng-lun-zhen-di/_index.md)独立收于瑜伽行派论典，保留上、中、下三卷及卷首慧恺序，共 26,702 个汉字，含序、分题。陈隋摄论师依真谛译本讲习，参见[《摄论师的师承及其哲理》](https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-BJ001/bj089705.htm)。原有[玄奘译《摄大乘论本》](../base-data/buddha/weishi/yujia/she-da-cheng-lun-ben/_index.md)及各家释论均未改动。
+
+以 [CBETA T31n1593](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1593.xml) 为底本，三卷逐卷对读东京大学 SAT 的《大正藏》录文和东国大学[高丽藏 K0588](https://kabc.dongguk.edu/content/pop_seoji?dataId=ABC_IT_K0588) 汉文，选取异文核对版片，并参校[真谛译世亲《摄大乘论释》T1595](https://github.com/cbeta-org/xml-p5/blob/master/T/T31/T31n1595.xml)所引本论。SAT 和 CBETA 同据《大正藏》。下表为略去标点、空白及高丽藏刻记，归并部分异体字后，底本与各录文的连续差异段数，包含字形和缺字标记。
+
+| 卷次 | 汉字 | 颂段／行 | SAT 页栏行及差异段数 | 高丽藏第 16 册及差异段数 |
+|---|---:|---:|---|---|
+| [卷上](../base-data/buddha/weishi/yujia/she-da-cheng-lun-zhen-di/she-da-cheng-lun-zhen-di-001.md) | 9,483 | 28／56 | [0112b09–0119b13](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1593_%2C31%2C0112) · 17 | [1052a01–1062a10](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0588_T_001) · 39 |
+| [卷中](../base-data/buddha/weishi/yujia/she-da-cheng-lun-zhen-di/she-da-cheng-lun-zhen-di-002.md) | 8,660 | 33／64 | [0119b14–0125c19](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1593_%2C31%2C0119) · 3 | [1062b01–1071b22](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0588_T_002) · 13 |
+| [卷下](../base-data/buddha/weishi/yujia/she-da-cheng-lun-zhen-di/she-da-cheng-lun-zhen-di-003.md) | 8,559 | 89／178 | [0125c20–0132c14](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1593_%2C31%2C0125) · 0 | [1071c01–1080c13](https://kabc.dongguk.edu/content/view?dataId=ABC_IT_K0588_T_003) · 26 |
+
+### 校字和分颂
+
+- 卷中 0124b21，底本及 SAT 作「違逆、若事長時、助善法加行疲怠」。[高丽藏 1069b22 版片](https://kabc.dongguk.edu/data/image/ABC_IT/ABC_IT_K0588/ABC_IT_K0588_016_1069_b.jpg)作「苦」。T1595 0214c16–24 分释「違逆苦事」及「長時助善法加行疲怠」，分别说明忍与精进。今校作「違逆苦事、長時助善法加行疲怠」。这是本次唯一改字。
+- 卷上 0114c01，高丽藏网页录文「生起正勤」后少「方」，[1055a10 版片](https://kabc.dongguk.edu/data/image/ABC_IT/ABC_IT_K0588/ABC_IT_K0588_016_1055_a.jpg)可辨「方得滅盡」。卷末 0119b10 网页作「依慧學」，[1062a08 版片](https://kabc.dongguk.edu/data/image/ABC_IT/ABC_IT_K0588/ABC_IT_K0588_016_1062_a.jpg)作「依智學」。均从底本。序中「𢑱」及象喻中「箒」依底本字表转为通用编码。
+- 卷中 0122b07，SAT 和高丽藏录文作「傅傅行業」，T1595 0197a17 引作「傳傳行業」，又以灯火相传为喻，从底本。0123c11「此四種三摩提」的「此」字，SAT 缺，[高丽藏 1068b19 版片](https://kabc.dongguk.edu/data/image/ABC_IT/ABC_IT_K0588/ABC_IT_K0588_016_1068_b.jpg)可见，保留。
+- 全书 53 组标为偈颂的文字按原义分段。卷上 0115c01 起的种子偈参照 T1595 0165b27、0166c05 分五颂，另列末二句。0117c22「種種願及見」以下六句合为一段，参见[高丽藏 1059c 版片](https://kabc.dongguk.edu/data/image/ABC_IT/ABC_IT_K0588/ABC_IT_K0588_016_1059_c.jpg)。卷中 0121b29 另据[高丽藏 1065b11 版片](https://kabc.dongguk.edu/data/image/ABC_IT/ABC_IT_K0588/ABC_IT_K0588_016_1065_b.jpg)及录文分出「言熏習所生，諸法此從彼」，后文保留本论原字，不从释论补入「以」。合计 150 段、298 行，含三段二句引颂。颂与颂、颂与散文间各空一行，不另加颂号。
+- 卷题和署名写入书目与卷次信息，去掉分题前重复的书名，保留卷中「應知勝相第二之二」等原有分题。逐卷回比汉字次序，除上述校字及题署处理外，正文与底本一致。
+
+底本 XML 的 SHA-256 为 `eb90f227235ca8db7c593102cf4045ca4c827f72cd6426b95edc45d33ece53c2`。
+
 ## 2026-12-23 唯识学 · 注疏四部与瑜伽行派论典两部
 
 [唯识历代注疏](../base-data/buddha/weishi/zhushu/)增收《成唯识宝生论》《瑜伽论记》《大乘百法明门论解》《唯识三十论直解》，[瑜伽行派论典](../base-data/buddha/weishi/yujia/)增收《三无性论》《六门教授习定论》。共 35 篇、875,600 个汉字。颂文含随文引颂共 128 段、244 行，颂间空一行，不加颂号。
