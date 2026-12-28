@@ -125,7 +125,7 @@ const books = []
   const chapters = [{ slug: '00-xu', title: '序', weight: 0, blocks: toBlocks(clean(readWiki('lyqlj-xu'), 'paren')) }]
   for (let i = 1; i <= 5; i++) {
     const raw = readWiki('lyqlj-' + i)
-    const sec = headerSection(raw)
+    const sec = (headerSection(raw) || '').replace(new RegExp(`^卷${numToHan(i)}[ 　]+`), '')
     chapters.push({ slug: String(i).padStart(2, '0'), title: `卷${numToHan(i)}·${sec || ''}`.replace(/·$/, ''), weight: i, blocks: toBlocks(clean(raw, 'paren')) })
   }
   books.push({
@@ -143,6 +143,11 @@ const books = []
       .replace('甘𡉙張、吳、何、王本作柑。古今字。}}', '甘𡉙{{*|張、吳、何、王本作柑。古今字。}}')
     const sec = headerSection(raw)
     const blocks = toBlocks(clean(raw, 'drop'), /^[零一二三四五六七八九十百\d\s]+$/)
+    // 曾因缓存错卷把卷十一、十二当成卷二、三。写盘前同时检查卷题和正文。
+    const expected = i === 2 ? ['漢中志', '漢中郡'] : i === 3 ? ['蜀志', '蜀之為國'] : null
+    if (expected && (!sec.includes(expected[0]) || !blocks.join('').includes(expected[1]))) {
+      throw new Error(`华阳国志卷${i}与《${expected[0]}》不符，请核对原始缓存`)
+    }
     chapters.push({ slug: String(i).padStart(2, '0'), title: `卷${numToHan(i)}·${sec || ''}`.replace(/·$/, ''), weight: i, blocks })
   }
   books.push({
@@ -156,8 +161,9 @@ const books = []
   const chapters = []
   for (let i = 1; i <= 20; i++) {
     const raw = readWiki('st-' + String(i).padStart(2, '0'))
-    const sec = headerSection(raw)
     const nei = i <= 10 ? '内篇' : '外篇'
+    const section = headerSection(raw) || ''
+    const sec = section.replace(/[ 　]/g, '').replace('內', '内') === nei + '卷' + numToHan(i) ? '' : section
     chapters.push({ slug: String(i).padStart(2, '0'), title: `卷${numToHan(i)}·${nei}${sec ? '·' + sec : ''}`, weight: i, blocks: toBlocks(clean(raw, 'paren')) })
   }
   books.push({

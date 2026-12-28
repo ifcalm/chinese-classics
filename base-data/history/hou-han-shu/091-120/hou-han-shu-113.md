@@ -420,7 +420,7 @@ ShowShareButtons: false
 
 〖廉〗
 
-〖参�〗故属安定。
+〖参䜌〗故属安定。
 
 〖灵州〗
 
@@ -1027,7 +1027,7 @@ ShowShareButtons: false
 
 〖龙编〗
 
-〖羸�娄〗
+〖羸𨻻〗
 
 〖安定〗
 

@@ -1,0 +1,3351 @@
+{
+  "head": "7aeed64d52304b16446526238107faf574678219",
+  "date": "2026-12-28",
+  "books": {
+    "history/han-shu": {
+      "before": {
+        "files": 100,
+        "hanzi": 738945,
+        "emptyFiles": 0,
+        "hanziHash": "d8e25ea09e3fb10f11faef829c8c88a9",
+        "titlesHash": "7e10408e470746845cf5e0a6ea182740",
+        "rawHash": "6cac24f452be7ea5630998d84f66b5ff"
+      },
+      "after": {
+        "files": 100,
+        "hanzi": 811728,
+        "emptyFiles": 0,
+        "hanziHash": "d86177a9f60d48209c8c81f9c28b8cb2",
+        "titlesHash": "7e10408e470746845cf5e0a6ea182740",
+        "rawHash": "3fc65606acc4f1e894bfbe0a25dd38ac"
+      }
+    },
+    "history/hou-han-shu": {
+      "before": {
+        "files": 120,
+        "hanzi": 905409,
+        "emptyFiles": 0,
+        "hanziHash": "3d699fa4428665042df8c4ce31a62242",
+        "titlesHash": "0828316fd9588e34b88b4b24745ebdb5",
+        "rawHash": "bf5d13f6cd3d5f852e53f021faeb19f1"
+      },
+      "after": {
+        "files": 120,
+        "hanzi": 905411,
+        "emptyFiles": 0,
+        "hanziHash": "c50d29d130089552df1de0b11abe2b79",
+        "titlesHash": "0828316fd9588e34b88b4b24745ebdb5",
+        "rawHash": "0cd75ecf7aa6cf275ad765069372f0eb"
+      }
+    },
+    "history/nan-qi-shu": {
+      "before": {
+        "files": 59,
+        "hanzi": 298624,
+        "emptyFiles": 0,
+        "hanziHash": "88468426b182e4da3ce9a77c02a03ccb",
+        "titlesHash": "020b3eeec217a5dac7346f67d29f8f4e",
+        "rawHash": "17bda6082de3ed403e8c513657c8e72f"
+      },
+      "after": {
+        "files": 59,
+        "hanzi": 298650,
+        "emptyFiles": 0,
+        "hanziHash": "b413d876506a9d6576ed7ba3c41453a8",
+        "titlesHash": "020b3eeec217a5dac7346f67d29f8f4e",
+        "rawHash": "77677effe5b179573abd4db7bb638fe5"
+      }
+    },
+    "history/wei-shu": {
+      "before": {
+        "files": 114,
+        "hanzi": 1127599,
+        "emptyFiles": 0,
+        "hanziHash": "1a0208b03993210cb9290ff7e87862a7",
+        "titlesHash": "310ba80ff3897abe70632848b5191667",
+        "rawHash": "c18f43da9a587dd5db7917034ca0cdc7"
+      },
+      "after": {
+        "files": 114,
+        "hanzi": 1131733,
+        "emptyFiles": 0,
+        "hanziHash": "a9af10b22877f428b7ccbc27e59e76cc",
+        "titlesHash": "310ba80ff3897abe70632848b5191667",
+        "rawHash": "147009a6e669d2c68400d7d680f5f6ea"
+      }
+    },
+    "history/bei-shi": {
+      "before": {
+        "files": 100,
+        "hanzi": 1108540,
+        "emptyFiles": 0,
+        "hanziHash": "b190272f529b3b80a78c022a7ab24023",
+        "titlesHash": "b56cd7039fc5b56224052cb015a7c897",
+        "rawHash": "71a293a6a5d461bdfb5e99b0cac5cceb"
+      },
+      "after": {
+        "files": 100,
+        "hanzi": 1108541,
+        "emptyFiles": 0,
+        "hanziHash": "166a2445c193b3106661c9909bc7a8fc",
+        "titlesHash": "b56cd7039fc5b56224052cb015a7c897",
+        "rawHash": "bda7227fdc9191bb790107b2f8f8a773"
+      }
+    },
+    "history/jiu-tang-shu": {
+      "before": {
+        "files": 200,
+        "hanzi": 1969651,
+        "emptyFiles": 0,
+        "hanziHash": "ceeb62890d79a4d6ee7eb83c162d4234",
+        "titlesHash": "fe48c1d99621e6d0c5391c4b1e851bce",
+        "rawHash": "6a87f1179733472bf22a4711f30a22e1"
+      },
+      "after": {
+        "files": 200,
+        "hanzi": 1969652,
+        "emptyFiles": 0,
+        "hanziHash": "caed8fd76a8cf01ab6d65f2869075570",
+        "titlesHash": "fe48c1d99621e6d0c5391c4b1e851bce",
+        "rawHash": "9c8533ab74d8f2f2c7054bfeac734583"
+      }
+    },
+    "history/xin-tang-shu": {
+      "before": {
+        "files": 225,
+        "hanzi": 1778644,
+        "emptyFiles": 0,
+        "hanziHash": "290cf72a9828b0604db89e3b3902db7a",
+        "titlesHash": "17aed7a9ca9793a5a4d253fa69a7e026",
+        "rawHash": "ddc544c7aed3f57dcc3229eacb3d03a1"
+      },
+      "after": {
+        "files": 225,
+        "hanzi": 1785819,
+        "emptyFiles": 0,
+        "hanziHash": "0fc36476000d255fefd15bc7f0214330",
+        "titlesHash": "17aed7a9ca9793a5a4d253fa69a7e026",
+        "rawHash": "9afb9f630f109a86680a54cef4fbd7f0"
+      }
+    },
+    "history/xin-wu-dai-shi": {
+      "before": {
+        "files": 74,
+        "hanzi": 290149,
+        "emptyFiles": 0,
+        "hanziHash": "8e2f7d4cca344003bd89b9b594ccf65b",
+        "titlesHash": "2ed2706d358cb016fa0b8271e480aed9",
+        "rawHash": "5a49e6b01569491f11ad44ba4a4c51fa"
+      },
+      "after": {
+        "files": 74,
+        "hanzi": 293641,
+        "emptyFiles": 0,
+        "hanziHash": "1dfe8e8702ca6729c14b942af9a2fbcf",
+        "titlesHash": "2ed2706d358cb016fa0b8271e480aed9",
+        "rawHash": "9505e6d43a3ec738c32540b736e88d80"
+      }
+    },
+    "history/song-shi": {
+      "before": {
+        "files": 496,
+        "hanzi": 4127449,
+        "emptyFiles": 0,
+        "hanziHash": "1ee01eb9941326aebd2a4ffa9670af37",
+        "titlesHash": "8fbfc683f7a6493cad2f05aed4cc9403",
+        "rawHash": "50934700fde2938ba74c2bac73e28cc9"
+      },
+      "after": {
+        "files": 496,
+        "hanzi": 4132169,
+        "emptyFiles": 0,
+        "hanziHash": "28ee3cf1689e4870dd225c839b274f58",
+        "titlesHash": "8fbfc683f7a6493cad2f05aed4cc9403",
+        "rawHash": "d4835a29a7efd1b053df7b40b7213a95"
+      }
+    },
+    "history/liao-shi": {
+      "before": {
+        "files": 116,
+        "hanzi": 303308,
+        "emptyFiles": 0,
+        "hanziHash": "e856e50d07efa6f199c9071856382ca3",
+        "titlesHash": "a4910d25491467dc114fb17b13043999",
+        "rawHash": "242b8d17cd7a3b7caf8b6e9a5c080b92"
+      },
+      "after": {
+        "files": 116,
+        "hanzi": 304745,
+        "emptyFiles": 0,
+        "hanziHash": "6b1e939648242fa920bffb03d738393b",
+        "titlesHash": "a4910d25491467dc114fb17b13043999",
+        "rawHash": "5136f804eeed32431e9891f5b3928420"
+      }
+    },
+    "history/jin-shi": {
+      "before": {
+        "files": 135,
+        "hanzi": 945876,
+        "emptyFiles": 0,
+        "hanziHash": "c930f92f3ce84f73481ed794ab77c6c0",
+        "titlesHash": "2acf63689b128ebe36df38190810e8af",
+        "rawHash": "7d7956688758334304dfa4019b6bb939"
+      },
+      "after": {
+        "files": 135,
+        "hanzi": 945888,
+        "emptyFiles": 0,
+        "hanziHash": "2feb61040892c4f9d8b78e5fd850d932",
+        "titlesHash": "2acf63689b128ebe36df38190810e8af",
+        "rawHash": "36dddb57e3ef4b79dfee7abf58c116ac"
+      }
+    },
+    "history/yuan-shi": {
+      "before": {
+        "files": 210,
+        "hanzi": 1612042,
+        "emptyFiles": 0,
+        "hanziHash": "46ff29af06f556815720bfc19a1096a7",
+        "titlesHash": "bb8c57f0106a84e137f7d8b97cc5edf7",
+        "rawHash": "6bb21dea7659587e15136c22c1a8ef8e"
+      },
+      "after": {
+        "files": 210,
+        "hanzi": 1621466,
+        "emptyFiles": 0,
+        "hanziHash": "996ba53fe2624095eeb1a107d7470353",
+        "titlesHash": "bb8c57f0106a84e137f7d8b97cc5edf7",
+        "rawHash": "054e4c7db68c846006d99c2f9c534581"
+      }
+    },
+    "history/ming-shi": {
+      "before": {
+        "files": 332,
+        "hanzi": 2891170,
+        "emptyFiles": 0,
+        "hanziHash": "a20ebd13755d7a0d470a86f684915111",
+        "titlesHash": "c622875924757ef55271d8914c6c52dd",
+        "rawHash": "3143a245e8e977ca26f88e99e44bbb20"
+      },
+      "after": {
+        "files": 332,
+        "hanzi": 2892648,
+        "emptyFiles": 0,
+        "hanziHash": "b3542bd1f830bcd68b5ed70e968d87bc",
+        "titlesHash": "c622875924757ef55271d8914c6c52dd",
+        "rawHash": "90bcb7e53d1f41c50764e53feefd60c5"
+      }
+    },
+    "history/ming-shi-ji-shi-ben-mo": {
+      "before": {
+        "files": 81,
+        "hanzi": 575560,
+        "emptyFiles": 0,
+        "hanziHash": "25584922b2e8020459e5cd14c85b69c8",
+        "titlesHash": "a54c1375dc6ddea916c5a7307735c1c3",
+        "rawHash": "bf00ed6e28e282905c2bf83905e2360f"
+      },
+      "after": {
+        "files": 81,
+        "hanzi": 575560,
+        "emptyFiles": 0,
+        "hanziHash": "25584922b2e8020459e5cd14c85b69c8",
+        "titlesHash": "ccadf556f7a5fc413b82503eb0e10e58",
+        "rawHash": "868b26b5780b800f084bdf12253dceb9"
+      }
+    },
+    "history/dong-guan-han-ji": {
+      "before": {
+        "files": 4,
+        "hanzi": 3638,
+        "emptyFiles": 0,
+        "hanziHash": "af1bea15fe7b8e6a10213112db7ccf4f",
+        "titlesHash": "5b057778f65809cf7c98e2b4e76dd8d7",
+        "rawHash": "c984cdf1b9a9f60769337e9827b33f3c"
+      },
+      "after": {
+        "files": 4,
+        "hanzi": 3638,
+        "emptyFiles": 0,
+        "hanziHash": "af1bea15fe7b8e6a10213112db7ccf4f",
+        "titlesHash": "5b057778f65809cf7c98e2b4e76dd8d7",
+        "rawHash": "c0a61b5894ae61522154b9c140eb3b87"
+      }
+    },
+    "history/hua-yang-guo-zhi": {
+      "before": {
+        "files": 12,
+        "hanzi": 109033,
+        "emptyFiles": 0,
+        "hanziHash": "8f3e756fdd61f13bc7f1aebe9ecb4f45",
+        "titlesHash": "7534d502e87cce7a21c7b62b996f863a",
+        "rawHash": "d438c5e4e1ee5750836d584ff1dd2c21"
+      },
+      "after": {
+        "files": 12,
+        "hanzi": 111582,
+        "emptyFiles": 0,
+        "hanziHash": "da87835b13374617df223d874ff372fc",
+        "titlesHash": "eeb3d5422317167fc54fa5344195bd09",
+        "rawHash": "90a7936d893c045872342057cb1a9d57"
+      }
+    },
+    "history/luo-yang-qie-lan-ji": {
+      "before": {
+        "files": 6,
+        "hanzi": 29687,
+        "emptyFiles": 0,
+        "hanziHash": "a55f9efd0d28b9997b458668346df2a2",
+        "titlesHash": "0a070bcadcde62580717985ef53f46bf",
+        "rawHash": "3f7153c9387ed9921136b19b2763ac6a"
+      },
+      "after": {
+        "files": 6,
+        "hanzi": 29687,
+        "emptyFiles": 0,
+        "hanziHash": "a55f9efd0d28b9997b458668346df2a2",
+        "titlesHash": "5dba882d88569743f359badb0c4e2f4b",
+        "rawHash": "4e112176db0ea9fb1209847930f84d5b"
+      }
+    },
+    "history/shi-tong": {
+      "before": {
+        "files": 20,
+        "hanzi": 97142,
+        "emptyFiles": 0,
+        "hanziHash": "1a4ea7024fda615ad7d557693c8d4f1f",
+        "titlesHash": "302bac619a3a81fdbea76fd711055f74",
+        "rawHash": "1448df0200eee6847f018f7c1132539b"
+      },
+      "after": {
+        "files": 20,
+        "hanzi": 97142,
+        "emptyFiles": 0,
+        "hanziHash": "1a4ea7024fda615ad7d557693c8d4f1f",
+        "titlesHash": "c77896da74799093fe9159967b155b28",
+        "rawHash": "7cc6db520bfd39ce2b27b8bbac19bdf5"
+      }
+    },
+    "history/tang-cai-zi-zhuan": {
+      "before": {
+        "files": 257,
+        "hanzi": 57798,
+        "emptyFiles": 0,
+        "hanziHash": "76f2c94c728c7941fdb48a671ed0288e",
+        "titlesHash": "9d7d40db94ba4dd57323807766993843",
+        "rawHash": "8e099168c288341e813182ac3c7bba51"
+      },
+      "after": {
+        "files": 257,
+        "hanzi": 57798,
+        "emptyFiles": 0,
+        "hanziHash": "76f2c94c728c7941fdb48a671ed0288e",
+        "titlesHash": "7945daa47ea3b3679e1ea0598d9b7218",
+        "rawHash": "dfa98913288d8da81299db6a663a8069"
+      }
+    },
+    "history/tong-zhi": {
+      "before": {
+        "files": 89,
+        "hanzi": 36598,
+        "emptyFiles": 0,
+        "hanziHash": "c182f9faacfd838c2ac521fb5227c1b2",
+        "titlesHash": "499b624e429c0def1cde8e6025c5b9e6",
+        "rawHash": "3c43150f55ea6f129695eaab2951c875"
+      },
+      "after": {
+        "files": 89,
+        "hanzi": 36598,
+        "emptyFiles": 0,
+        "hanziHash": "c182f9faacfd838c2ac521fb5227c1b2",
+        "titlesHash": "499b624e429c0def1cde8e6025c5b9e6",
+        "rawHash": "b6774aa4f6465d2107c8cb4d9fe7655a"
+      }
+    },
+    "history/wen-xian-tong-kao": {
+      "before": {
+        "files": 679,
+        "hanzi": 1585592,
+        "emptyFiles": 0,
+        "hanziHash": "cfd768ec1465fff2db5546d21879a40a",
+        "titlesHash": "b5daaad179036221e809be4edf2d7c6a",
+        "rawHash": "c17e9b92bd27982a40e3c211193f9d2f"
+      },
+      "after": {
+        "files": 678,
+        "hanzi": 1585592,
+        "emptyFiles": 0,
+        "hanziHash": "cfd768ec1465fff2db5546d21879a40a",
+        "titlesHash": "26609c5fe0ba89f4eb8e53f4585543c4",
+        "rawHash": "23590ca1b21c93a8f2b47409d0e94778"
+      }
+    },
+    "history/jun-zhai-du-shu-zhi": {
+      "before": {
+        "files": 49,
+        "hanzi": 111514,
+        "emptyFiles": 0,
+        "hanziHash": "3048f172587ad736a83a6d9e398e2ae1",
+        "titlesHash": "a729a0724498b4b1a969c55bffd8777b",
+        "rawHash": "4c1a9f8921cf487900033d73ceed81f7"
+      },
+      "after": {
+        "files": 49,
+        "hanzi": 111514,
+        "emptyFiles": 0,
+        "hanziHash": "3048f172587ad736a83a6d9e398e2ae1",
+        "titlesHash": "a729a0724498b4b1a969c55bffd8777b",
+        "rawHash": "da021f81eb952247199d27bfe01e7cef"
+      }
+    },
+    "history/zhi-zhai-shu-lu-jie-ti": {
+      "before": {
+        "files": 56,
+        "hanzi": 157202,
+        "emptyFiles": 0,
+        "hanziHash": "0f9afc40bc5015d5ede2b8496b2363b1",
+        "titlesHash": "0c28c6714cfa5fb531d131f1ad53890d",
+        "rawHash": "579e46019d6b09b3d29d04b550a24dea"
+      },
+      "after": {
+        "files": 56,
+        "hanzi": 157205,
+        "emptyFiles": 0,
+        "hanziHash": "b9037a2c37cc11bc2782882343d3ff62",
+        "titlesHash": "0c28c6714cfa5fb531d131f1ad53890d",
+        "rawHash": "f36344ee7e225297b749ca56dc71cbc6"
+      }
+    },
+    "history/ri-zhi-lu": {
+      "before": {
+        "files": 813,
+        "hanzi": 394304,
+        "emptyFiles": 0,
+        "hanziHash": "06599762c29ade1396e858216ca07822",
+        "titlesHash": "8e32843efbd369690b277ca85dd61872",
+        "rawHash": "461c192da0f729f751cc7db7626d4353"
+      },
+      "after": {
+        "files": 813,
+        "hanzi": 394305,
+        "emptyFiles": 0,
+        "hanziHash": "a9a264d984654f3ea4e04ab9aaf13a50",
+        "titlesHash": "8e32843efbd369690b277ca85dd61872",
+        "rawHash": "d778961247dd3afe45cd0faf851ad4ac"
+      }
+    }
+  },
+  "files": {
+    "base-data/history/bei-shi/001-030/bei-shi-007.md": {
+      "before": "f78399f4a0595b1720ac1e9741011f1737cbab116dab7a6a0473d7607d121bea",
+      "after": "e48a5a1400e203dd53141be9b220dba2c30b7d7984dd2c360b7e679d141d547d",
+      "hanzi": [
+        12767,
+        12768
+      ],
+      "edits": [
+        {
+          "left": "解其屍，弄其",
+          "old": "29a96",
+          "new": "𩪖",
+          "right": "為琵琶。一座"
+        }
+      ],
+      "references": [
+        "https://pinguji.cn/bookContent/5d4b43193f25439185b53b373821940b_56d39d0266ee4c568b4a731627419391.html"
+      ]
+    },
+    "base-data/history/dong-guan-han-ji/001/_index.md": {
+      "before": "37fc5b16cd437cf291bf07328dd5cc9c1eb10225fce7845b454d64e8a0f6cb9f",
+      "after": "6c522c21beeeb41db84a121b6a3e31bd9e143a1e189c6938eb256294c0137c4f",
+      "hanzi": [
+        0,
+        0
+      ],
+      "references": [
+        "https://www.shidianguji.com/zh/book/NGJ892411999012442109295/chapter/1lv1yeebn7j9b"
+      ]
+    },
+    "base-data/history/dong-guan-han-ji/002/_index.md": {
+      "before": "7ad6c31db5cebf895f058b854df93a18f5897da7ba06490976c908bf0a8193cf",
+      "after": "e2c007b5d507989c679a1e269d978c279d16edbfe49e6eb4fd214eb253cd1b8a",
+      "hanzi": [
+        0,
+        0
+      ],
+      "references": [
+        "https://www.shidianguji.com/zh/book/NGJ892411999012442109295/chapter/1lv1yeebn7j9b"
+      ]
+    },
+    "base-data/history/dong-guan-han-ji/003/_index.md": {
+      "before": "73545502dfaa671269f701b15500a00618167653cf51cc8f0d7e4935b4cafe38",
+      "after": "da1bc352dc7e7dda91fe02cf2e3fe5e38eed66d58a8b375595c5b5745934bcef",
+      "hanzi": [
+        0,
+        0
+      ],
+      "references": [
+        "https://www.shidianguji.com/zh/book/NGJ892411999012442109295/chapter/1lv1yeebn7j9b"
+      ]
+    },
+    "base-data/history/dong-guan-han-ji/004/_index.md": {
+      "before": "ad0fe215887898c77f4175fb7c9de831d6049dfe1d3981d945f3e74fbd87ff8d",
+      "after": "aaba3dbc7235fd7feee90ac42ddc6f8d3cf8e4e3c7c623074a0b1ddd3a384a2c",
+      "hanzi": [
+        0,
+        0
+      ],
+      "references": [
+        "https://www.shidianguji.com/zh/book/NGJ892411999012442109295/chapter/1lv1yeebn7j9b"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-013.md": {
+      "before": "c39fa0b1dab1fe1bdf8cf6f8a8a284d3e809066992d1aa3d80ab3c53d7a2e4c8",
+      "after": "d5160d9dfceaff9874bb429d55abd43dc439b6ce88a25eed1138f86e5bfffb2a",
+      "hanzi": [
+        1038,
+        2929
+      ],
+      "tableRowsColumns": [
+        [
+          92,
+          20
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153974"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-014.md": {
+      "before": "a8d970347ec4c7ed85a35e232ab66aa54d736f0cb89340a75955d68c502b9eed",
+      "after": "75c94a4f9080d4c3f7d6b4785864a48aa39389f113c03f6f79e130ae8b2248e1",
+      "hanzi": [
+        939,
+        5069
+      ],
+      "tableRowsColumns": [
+        [
+          25,
+          9
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153976"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-015.md": {
+      "before": "fcff0a9aa7ad3b706b5977bdf3e7f14b6219c9c5ae015c3eee2defe7256c3ab2",
+      "after": "836cb4021a12bc48b16e7eb06357fa8409293678ddef9a754c7b253c9a01a53a",
+      "hanzi": [
+        254,
+        14235
+      ],
+      "tableRowsColumns": [
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          200,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          69,
+          7
+        ],
+        [
+          49,
+          7
+        ],
+        [
+          62,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          27,
+          7
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153978",
+        "https://zh.wikisource.org/w/index.php?oldid=14153980"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-016.md": {
+      "before": "1e9a58bd8298dfda265f6b79a02927991145f93f135c557f61f5e5024aee5176",
+      "after": "f3eb8404a63a9ea26af7ba45246627a75156f1120a73b16c7470f8e3e4ab42d8",
+      "hanzi": [
+        748,
+        17150
+      ],
+      "tableRowsColumns": [
+        [
+          218,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          15,
+          8
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14154273"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-017.md": {
+      "before": "94fe4d9fe521d13e6f401c128eccae9c292c47396dc5b1f32b0acfcad1d128f6",
+      "after": "4ab3379ed1ef736c61aab43b6fe5849ff42a153676bbb2afb34090c13c088178",
+      "hanzi": [
+        144,
+        7614
+      ],
+      "tableRowsColumns": [
+        [
+          19,
+          7
+        ],
+        [
+          77,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153982"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-018.md": {
+      "before": "2a67667477b90e8f64a5acd1aa1ce20bc9d2725d6ac5f7327c6f128025dbc1c3",
+      "after": "3b2733e89faade9e5ea5cf86213c4f0552e05709e03ed66ebfdbd1a19b97f8e6",
+      "hanzi": [
+        382,
+        7525
+      ],
+      "tableRowsColumns": [
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          22,
+          7
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153984"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-019.md": {
+      "before": "07f9d9d0c4eb1ecf4369a91959c55c0f347998c4e036aca981a6294e3d5a5f86",
+      "after": "745d1097ab8305002cea6e9adaba2745b1e48dbd90f043846b15b97ea94265d8",
+      "hanzi": [
+        4272,
+        15885
+      ],
+      "tableRowsColumns": [
+        [
+          6,
+          15
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          54,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          26,
+          15
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          5,
+          15
+        ]
+      ],
+      "edits": [
+        {
+          "left": "用；[16]",
+          "old": "�",
+          "new": "𠍳",
+          "right": "作朕虞，育草"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153986"
+      ]
+    },
+    "base-data/history/han-shu/001-030/han-shu-020.md": {
+      "before": "e24fdddee5c688a61c94887356e224064bc80112dd417167d74db6ca82f166c0",
+      "after": "d32ed1cdd7480907a9a839919f2f970bab7af2dd962b61494b31dabfdfdf46bd",
+      "hanzi": [
+        594,
+        10747
+      ],
+      "tableRowsColumns": [
+        [
+          643,
+          9
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153988"
+      ]
+    },
+    "base-data/history/hou-han-shu/001-030/hou-han-shu-001.md": {
+      "before": "e2d9de47882f184d20799c585b46de15fcc0b8ffb79150e1908067c78c9913d5",
+      "after": "695f37106bd0fa864767fda75b70b40a4e24583543db749bc7182400b6e7b54d",
+      "hanzi": [
+        26391,
+        26392
+      ],
+      "edits": [
+        {
+          "left": "、孤、獨、篤",
+          "old": "24e07",
+          "new": "𤸇",
+          "right": "、貧不能自存"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/zh-hant/後漢書_(維基文庫點校本)/卷1下"
+      ]
+    },
+    "base-data/history/hou-han-shu/091-120/hou-han-shu-098.md": {
+      "before": "e7898107df3e0d5332ce4014781f7c62ede531c0a18235bdc3782079e8849bcc",
+      "after": "2bd84b362e774814bfb970d0321c6dc8fb3915b805f1cf6fc1eb646dd7bee6af",
+      "hanzi": [
+        924,
+        924
+      ],
+      "edits": [
+        {
+          "left": "为坛，饰淳金",
+          "old": "钅�",
+          "new": "釦",
+          "right": "器，设华盖之"
+        }
+      ],
+      "note": "据祭祀中，保留釦字。",
+      "references": [
+        "https://ctext.org/hou-han-shu/ji-si-zhong/zh"
+      ]
+    },
+    "base-data/history/hou-han-shu/091-120/hou-han-shu-102.md": {
+      "before": "46b8f42e2b6caf01d4c4843acaed5daa2183eb68951e2ce538986e6cf41e3876",
+      "after": "aeaf15e2cd02a657bd5c9ff27b71ef18d2d3996bdee64b13608efd317dac0897",
+      "hanzi": [
+        2915,
+        2915
+      ],
+      "edits": [
+        {
+          "left": "，太原太守刘",
+          "old": "�质",
+          "new": "瓆",
+          "right": "、南阳太守成"
+        }
+      ],
+      "references": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e5/NLC511-027031202010819-73630_歷代刑法志_001.pdf#page=119"
+      ]
+    },
+    "base-data/history/hou-han-shu/091-120/hou-han-shu-113.md": {
+      "before": "0c3aeff99776daba666ae3a8121f04fa4bdc6787085b81d9349e0ab166f8a0ba",
+      "after": "678185671a72ca49856da8bf92ab07b1c4b90353b14743082fc4c43666121013",
+      "hanzi": [
+        3672,
+        3673
+      ],
+      "edits": [
+        {
+          "left": "廉〗\n\n〖参",
+          "old": "�",
+          "new": "䜌",
+          "right": "〗故属安定。"
+        },
+        {
+          "left": "编〗\n\n〖羸",
+          "old": "�娄",
+          "new": "𨻻",
+          "right": "〗\n\n〖安定"
+        }
+      ],
+      "references": [
+        "https://www.shidianguji.com/mid-page/7267625894217531452",
+        "https://zh.wikisource.org/w/index.php?oldid=14157997"
+      ]
+    },
+    "base-data/history/hua-yang-guo-zhi/02.md": {
+      "before": "7e79d8e63b4cdb11403b58fe34bd897d4d039484dd093888f24a15160b554485",
+      "after": "2716804ae1d9bdc31635b17f7026e9d7cd21475fcd44277a565f910d646a9d73",
+      "hanzi": [
+        10518,
+        4607
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=1490707"
+      ],
+      "note": "据卷二《汉中志》替换，卷十一不动。按本书体例去近人校记和科段编号。"
+    },
+    "base-data/history/hua-yang-guo-zhi/03.md": {
+      "before": "e1538089564fb5211e0b762c990ae47cabaae7fed07c16dc1cc9ea7c3b9e4347",
+      "after": "746ba071e95e2bcc0e6723ce3185571b365984c73c1a105e84539ff5feb33cd7",
+      "hanzi": [
+        2246,
+        10706
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=2073584",
+        "https://zh.wikisource.org/zh-hant/華陽國志_(四庫全書本)/卷03",
+        "https://www.shidianguji.com/zh/book/SBCK046/chapter/SBCK046_9"
+      ],
+      "note": "据卷三《蜀志》替换，卷十二不动。另参四库本、识典古籍，逐处核私用字。"
+    },
+    "base-data/history/jin-shi/001-030/jin-shi-024.md": {
+      "before": "90565ccbee2bf993139a3637cf3d5851ff0fd5fb28a775be4946264b0f7a85a0",
+      "after": "9fa34336282a2698f059d9ef6863c599568a728c87a3d0c657d76cacfd9479c2",
+      "hanzi": [
+        9996,
+        10000
+      ],
+      "edits": [
+        {
+          "left": "有遼河。\n\n",
+          "old": "�",
+          "new": "〈土邑〉",
+          "right": "樓（遼舊興州"
+        },
+        {
+          "left": "刺史于此，本",
+          "old": "�",
+          "new": "〈土邑〉",
+          "right": "樓故地，大定"
+        }
+      ],
+      "note": "两处原字据构形转录，保留组字描述。",
+      "references": [
+        "https://www.arteducation.com.tw/guwen/bookv_8733.html",
+        "https://hc.jsecs.org/irg/ws2024/app/?id=00869"
+      ]
+    },
+    "base-data/history/jin-shi/001-030/jin-shi-026.md": {
+      "before": "4f2d6a355eeb1a977c766c068cedf70bfe75c9fce38db0d74210bd621919b2ad",
+      "after": "21871bc7d09a7ae1e68fdbf7c289130d5e0fb273db96fcdad82a1a56b06adfcf",
+      "hanzi": [
+        7404,
+        7410
+      ],
+      "edits": [
+        {
+          "left": "倉山、渭水、",
+          "old": "�",
+          "new": "汧",
+          "right": "水、大散關。"
+        },
+        {
+          "left": "渭水、姜水、",
+          "old": "�",
+          "new": "汧",
+          "right": "水。鎮一馬跡"
+        },
+        {
+          "left": "隴州，下，宋",
+          "old": "�",
+          "new": "汧",
+          "right": "陽郡，防禦。"
+        },
+        {
+          "left": "、鎮五：\n\n",
+          "old": "�",
+          "new": "汧",
+          "right": "陽倚。有�水"
+        },
+        {
+          "left": "\n汧陽倚。有",
+          "old": "�",
+          "new": "汧",
+          "right": "水、隃麋澤。"
+        },
+        {
+          "left": "、新興。\n\n",
+          "old": "�",
+          "new": "汧",
+          "right": "源有吳岩山、"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14171345"
+      ]
+    },
+    "base-data/history/jin-shi/031-060/jin-shi-036.md": {
+      "before": "a8729963390f72550560d386d59fceb7150ece5c6c92f041777c843e7f8a0958",
+      "after": "4ad723e8c4b3bfa1460e3098dbe983c193a3c25c85f08f7b3f822b01dd6a64ae",
+      "hanzi": [
+        6697,
+        6697
+      ],
+      "edits": [
+        {
+          "left": "鼓作樂導至公",
+          "old": "�耤A",
+          "new": "廳，",
+          "right": "從正門入，所"
+        }
+      ],
+      "references": [
+        "https://www.shidianguji.com/zh/book/GJTS31/chapter/1lpq1nvownytm"
+      ]
+    },
+    "base-data/history/jin-shi/031-060/jin-shi-041.md": {
+      "before": "5a0a773f80387fe31f9e7952f1dfb8327c222f0f20d643fddd3bb74271640bb0",
+      "after": "b43f37ec24523125c8cc583cb6026dbee064c26a18164642b1ac1922bfc54d30",
+      "hanzi": [
+        9499,
+        9501
+      ],
+      "edits": [
+        {
+          "left": "帶、橫刀、䩴",
+          "old": "�",
+          "new": "𳊩",
+          "right": "、器仗、珂馬"
+        },
+        {
+          "left": "人。挾弩、䩴",
+          "old": "�",
+          "new": "𳊩",
+          "right": "。廣武骨朵大"
+        }
+      ],
+      "note": "据两处䩴〈革魯〉及扩展 J 码位。",
+      "references": [
+        "https://24histories.com/jinshi/041",
+        "https://zi.tools/zi/𳊩"
+      ]
+    },
+    "base-data/history/jiu-tang-shu/061-090/jiu-tang-shu-066.md": {
+      "before": "be7927d62fd2870db1a8338796eb4a34075f6b2015474230faa29c69e4e7bcb1",
+      "after": "59ef2017bf9b3c5851f71d5cc1d19184f6eed995a24fda8d61df802718602821",
+      "hanzi": [
+        5953,
+        5954
+      ],
+      "references": [
+        "https://zh.wikisource.org/zh-hant/舊唐書_(四庫全書本)/卷066"
+      ]
+    },
+    "base-data/history/jiu-tang-shu/151-180/jiu-tang-shu-163.md": {
+      "before": "7836c5e2247a2b0051a955331d07ce0e1c404fc194be6b05864023d81ed11f8d",
+      "after": "1db6712ab6a5c0b10a9cf9d38e58f76b71cd2ba552656d77d93d91ca3d96efdb",
+      "hanzi": [
+        6861,
+        6861
+      ]
+    },
+    "base-data/history/jun-zhai-du-shu-zhi/019/0001.md": {
+      "before": "30f54679adfc6b7604abde4236a7c9c51105495fb2c0f76f9d827b6aff68187d",
+      "after": "8f94511c40d9f43a907c09820194590a7eb3c0991e6217e8cdb144d5d1eeed48",
+      "hanzi": [
+        13762,
+        13762
+      ]
+    },
+    "base-data/history/liao-shi/031-060/liao-shi-042.md": {
+      "before": "f666a90f8c2943b024b2856091fb282c965f75585b203fed30de8bd34e79cec4",
+      "after": "93b345aa503af2fd1742f0748b61bd29ecab62c6897df72398d03eb8741e5b95",
+      "hanzi": [
+        3526,
+        4963
+      ],
+      "tableRowsColumns": [
+        [
+          28,
+          5
+        ],
+        [
+          24,
+          3
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14156610"
+      ],
+      "note": "二十日差法底本空缺，测景表后四项连排，保留合栏。"
+    },
+    "base-data/history/luo-yang-qie-lan-ji/01.md": {
+      "before": "73e0a68bcebced2ee335f283f2dc974a8e913146c402c8847c4a22660b4778b3",
+      "after": "af3b66090dbe89fb685bde8d382ae2f0bcbfdb2ed8c7ffc4a7c266f0ea05ddd9",
+      "hanzi": [
+        6501,
+        6501
+      ]
+    },
+    "base-data/history/luo-yang-qie-lan-ji/02.md": {
+      "before": "c6db44ea33d89120e4a45fb5d09423b02d064d373f4ba5da00f5ffd57ea4a37e",
+      "after": "f3838cbabdf3bc6662e8e05763982d7d5606e41d1913ba0f5c6190faac0327f9",
+      "hanzi": [
+        6846,
+        6846
+      ]
+    },
+    "base-data/history/luo-yang-qie-lan-ji/03.md": {
+      "before": "6ba2c045e42dd5b0427618fc2d0c216e195be8c33b2d8bf672fb0f038ac771e1",
+      "after": "81659c30bd1ba75a933df9ff042ca589592c6df45cea48889b9e55fb3882217e",
+      "hanzi": [
+        4409,
+        4409
+      ]
+    },
+    "base-data/history/luo-yang-qie-lan-ji/04.md": {
+      "before": "a18cc74fa15732b7b23f503d5f2958034a59d04e305ee844dd034abfd40c0b07",
+      "after": "28c84a13f7edea585fae6abbceb73454ff3a807e85278378afc91c5df175c365",
+      "hanzi": [
+        5751,
+        5751
+      ]
+    },
+    "base-data/history/luo-yang-qie-lan-ji/05.md": {
+      "before": "393f5fd428360e2a83cdbf1d185833261a6e25eb0b2a5f6d62681cbe69829ad0",
+      "after": "31cf3d61cc4578cae1c956a75a52f154484ed87e5079d0ebdf09bcb0bb382099",
+      "hanzi": [
+        5229,
+        5229
+      ]
+    },
+    "base-data/history/ming-shi-ji-shi-ben-mo/028/0001.md": {
+      "before": "4f0aa9ad819381b40ef9874ffc05b2d96973391c72b0a526022dc0ef00eefda9",
+      "after": "94cc3119d9998fbcaac8f92860bad7d5363b3f5865eaf134d2f99f9289d9c2fe",
+      "hanzi": [
+        4770,
+        4770
+      ]
+    },
+    "base-data/history/ming-shi-ji-shi-ben-mo/036/0001.md": {
+      "before": "c9a4985b4c8561e970f09ad99805a9f831bbe6b70ec4dcb4b6b3f7e2b1b6a5cb",
+      "after": "70b766d9db71fdd74b3ed21e03f779f411b0be0a756c3cd44b61cbaca2b2fcc5",
+      "hanzi": [
+        4499,
+        4499
+      ]
+    },
+    "base-data/history/ming-shi-ji-shi-ben-mo/050/0001.md": {
+      "before": "ab440b08328cb684fddb940930fcaafb57ec8b3ce77e14ac6ab39fa2765fdee4",
+      "after": "8bb2a2c26ae4b60deb7279554b7b28c9c818db7a88c73a42ff9a292b2261d45b",
+      "hanzi": [
+        4662,
+        4662
+      ]
+    },
+    "base-data/history/ming-shi-ji-shi-ben-mo/071/0001.md": {
+      "before": "f4d83bf06805c8a7d43e647b83c67550ce6747a6e42676706abd8ca47177fc6f",
+      "after": "c512af5ef4f845007df4174a74477b3fa2948d8934a9c18c9e530ff3286d6094",
+      "hanzi": [
+        1841,
+        1841
+      ]
+    },
+    "base-data/history/ming-shi/091-120/ming-shi-117.md": {
+      "before": "917e047248a20c8942d3383ddcfa84026b4d64269790ff23e5aca740b5176f31",
+      "after": "2eff57818fa421519a048d35e4e1ae0961da980383ecd65a905c571a7083251d",
+      "hanzi": [
+        8497,
+        8497
+      ],
+      "edits": [
+        {
+          "left": "與襄垣中尉充",
+          "old": "�",
+          "new": "□",
+          "right": "謀引敵入大同"
+        }
+      ],
+      "note": "两本作阙，另本作〈火取〉，原名待核。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14172062",
+        "https://zh.wikisource.org/w/index.php?oldid=14163030",
+        "https://www.39017.com/a/53k/122032f.html"
+      ]
+    },
+    "base-data/history/ming-shi/151-180/ming-shi-155.md": {
+      "before": "4b28adafd7ae1ea8d03abcf0bd8179b9155f051d573d5b91a49b262d51d19498",
+      "after": "61e3bed126dcbff053a808f68137e064315f90c20ba5e3cf5e53578367cf59bd",
+      "hanzi": [
+        6572,
+        8050
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14172146"
+      ]
+    },
+    "base-data/history/nan-qi-shu/001-030/nan-qi-shu-007.md": {
+      "before": "27d2aad9f9c44678de20e4820d6a6238f3352c5320948a67aff1b1e5dd21b1b1",
+      "after": "e24338f4765ce975f9651b6d7340ca0895f52be18b5ff0e5bbd67700a9125b5a",
+      "hanzi": [
+        4476,
+        4476
+      ],
+      "edits": [
+        {
+          "left": "刻畫雕綵，青",
+          "old": "�",
+          "new": "□",
+          "right": "金口帶，麝香"
+        }
+      ],
+      "note": "原本已疑此字。另有青葩等读法，待核。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14166001",
+        "https://ancient-china-books.github.io/nanqishu/OEBPS/Text/1369.html"
+      ]
+    },
+    "base-data/history/nan-qi-shu/031-059/nan-qi-shu-034.md": {
+      "before": "4fc244b323ba2c5b483b9aa9c885ae0b02ed1c8c31b6f0bfd142718f2aea3b23",
+      "after": "03cdb7a0ee780bd1d491f17630e49674f01ccafa1b5cd9a7e8a961911cf99d0c",
+      "hanzi": [
+        4533,
+        4536
+      ],
+      "edits": [
+        {
+          "left": "劣，世號爲「",
+          "old": "�",
+          "new": "𦝫",
+          "right": "鼓兄弟。」淡"
+        },
+        {
+          "left": "業，食唯有韭",
+          "old": "�",
+          "new": "菹",
+          "right": "、�韭、生韭"
+        },
+        {
+          "left": "食唯有韭菹、",
+          "old": "�",
+          "new": "𤅢",
+          "right": "韭、生韭雜菜"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14165940"
+      ]
+    },
+    "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md": {
+      "before": "7be4799d73b17359ab949fe6d031064ebf1f536e840f8c6f6e7dc4b1633709ff",
+      "after": "3b621ce0138695c25eac7777fc009aebc9bc411dac49efe19881dd3f3e6aac9b",
+      "hanzi": [
+        5444,
+        5465
+      ],
+      "edits": [
+        {
+          "left": "天地而爲勢。",
+          "old": "�",
+          "new": "𤄁",
+          "right": " 〈音盩〉澤"
+        },
+        {
+          "left": "於渤〉渤， ",
+          "old": "�",
+          "new": "𥥵",
+          "right": "〈紆狀〉石成"
+        },
+        {
+          "left": "濼〈音藥〉 ",
+          "old": "�",
+          "new": "𣶯",
+          "right": " 〈音門〉渾"
+        },
+        {
+          "left": "，架石相陰。",
+          "old": "��",
+          "new": "{⿱山陰}{⿱山隤}",
+          "right": " 〈徒罪〉陁"
+        },
+        {
+          "left": "江洚〈許江〉",
+          "old": "�",
+          "new": "𣵁",
+          "right": "�〈許百〉，"
+        },
+        {
+          "left": "洚〈許江〉𣵁",
+          "old": "�",
+          "new": "𣵁",
+          "right": "〈許百〉，漈"
+        },
+        {
+          "left": "汙湂〈音合〉",
+          "old": "�",
+          "new": "𣽬",
+          "right": "〈音寒〉況〈"
+        },
+        {
+          "left": "泱〈於朗〉 ",
+          "old": "�",
+          "new": "𣽻",
+          "right": "� 〈音阿〉"
+        },
+        {
+          "left": "〈於朗〉 𣽻",
+          "old": "�",
+          "new": "𣶰",
+          "right": " 〈音阿〉，"
+        },
+        {
+          "left": "〈五感反〉 ",
+          "old": "�",
+          "new": "𡵐",
+          "right": " 〈五窟〉。"
+        },
+        {
+          "left": "。頓浪低波，",
+          "old": "�",
+          "new": "𦷦",
+          "right": " 〈苦降〉䂭"
+        },
+        {
+          "left": "〉掊，崩山相",
+          "old": "�",
+          "new": "𥔽",
+          "right": " 〈苦合〉。"
+        },
+        {
+          "left": "門產魚。則何",
+          "old": "�",
+          "new": "㦬",
+          "right": "〈音羅〉鱅〈"
+        },
+        {
+          "left": "鮨〈音詣〉，",
+          "old": "�",
+          "new": "𩹉",
+          "right": " 〈音非〉魜"
+        },
+        {
+          "left": "〉魜〈音人〉",
+          "old": "�",
+          "new": "𩻧",
+          "right": "〈音果〉�音"
+        },
+        {
+          "left": "〉𩻧〈音果〉",
+          "old": "�音滑",
+          "new": "䱻〈音滑〉",
+          "right": "。哄日吐霞，"
+        },
+        {
+          "left": "架岳而飛墳。",
+          "old": "�",
+          "new": "𨁗",
+          "right": " 〈音挺〉動"
+        },
+        {
+          "left": "崖𨹝〈於夾〉",
+          "old": "�",
+          "new": "𨺭",
+          "right": "〈倉夾〉，隈"
+        }
+      ],
+      "note": "架石相陰下二字据张融《海赋》另录本保留构形，其余据本卷。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14165957",
+        "https://zh.wikisource.org/zh-hant/海賦_(張融)"
+      ]
+    },
+    "base-data/history/nan-qi-shu/031-059/nan-qi-shu-058.md": {
+      "before": "6a18ea13c0071db9a2e9158b39fd7f3b0566390aac312d2c970a1dd35811acac",
+      "after": "a51614d3fc0de759894e4af175c7107871b55af45231042fcc63a2686a5af2d2",
+      "hanzi": [
+        4853,
+        4855
+      ],
+      "edits": [
+        {
+          "left": "言其國俗事摩",
+          "old": "�",
+          "new": "䤈",
+          "right": "首羅天神，神"
+        },
+        {
+          "left": "報曰：「具摩",
+          "old": "�",
+          "new": "䤈",
+          "right": "降靈，流施彼"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14165995"
+      ]
+    },
+    "base-data/history/ri-zhi-lu/002/0003.md": {
+      "before": "810cee84eb628492ec05b5754e49566762c5b1a16023008cc7717265110a382d",
+      "after": "b445cb2388580ca42ca0ef9c4aff76303845d758fcd724b8cc11e9363d051af0",
+      "hanzi": [
+        1765,
+        1765
+      ]
+    },
+    "base-data/history/ri-zhi-lu/003/0001.md": {
+      "before": "7d2cc4204e5ebefc88fceaa2c54ff40b844231252ba07202a7c388fb9b9a62a2",
+      "after": "90742e22c517227a04096be93581e2e021bce32cea9ff8464285ea9b7c773730",
+      "hanzi": [
+        547,
+        547
+      ]
+    },
+    "base-data/history/ri-zhi-lu/003/0002.md": {
+      "before": "db7bd44a997af4962b7ed6768c3d62473f965b3a0585aa4221a3bebe1c0b0a23",
+      "after": "1da85364d595b1c90400a01b0cecf11135285ce6955d9454d46457b736a60992",
+      "hanzi": [
+        1472,
+        1472
+      ]
+    },
+    "base-data/history/ri-zhi-lu/005/0002.md": {
+      "before": "5fde684deb54f17989d7d8eeff6a07a06054d6f16b0f26dbe56ea8918b1c2f77",
+      "after": "de0e168a4b36a629a4041966a2a7a02470c9c560a8295062ed30893b33e2e309",
+      "hanzi": [
+        629,
+        629
+      ]
+    },
+    "base-data/history/ri-zhi-lu/007/0001.md": {
+      "before": "782086fc539e2b8c9f2a02044267837a510da031be2dd481881cb26553294cc1",
+      "after": "d94855863ca931548eec7d6a3ad96f6aba6b7281d6c21b7d53c620d54e618aa8",
+      "hanzi": [
+        317,
+        317
+      ]
+    },
+    "base-data/history/ri-zhi-lu/009/0003.md": {
+      "before": "9400855a05ca2d0de0d5f6566a2ddeec7c5a5d4399499256e1e21a213a25d8ba",
+      "after": "4d5ae20bf995657ab4699f76f22b54d30558dd505229ad630c47754f157aa4da",
+      "hanzi": [
+        839,
+        839
+      ]
+    },
+    "base-data/history/ri-zhi-lu/010/0018.md": {
+      "before": "1f5038180d7fd584c401e70628633e1238e4d1be51d9dc18fbc70bf128cf8f4a",
+      "after": "8626ddd24d67d7743b54c8537388e7277f5a27e61185bd71ca87a451a380d926",
+      "hanzi": [
+        208,
+        208
+      ]
+    },
+    "base-data/history/ri-zhi-lu/013/0005.md": {
+      "before": "26f488c7d7262f23402e7e7b732082c2206124be024c2b341b4d1c035cd418ea",
+      "after": "999c4649b5a2fab47664c819f529fb3eb9ecd97c1b858888c2beaf9491af7805",
+      "hanzi": [
+        494,
+        494
+      ]
+    },
+    "base-data/history/ri-zhi-lu/013/0006.md": {
+      "before": "45f234f79a0a98275aa24f8afa1aac70156ee614f6eb486c367a0882cc1417c3",
+      "after": "1ed85a4f580d0a4b78bf26c19dc7fb44f6a3e9533a5f13ccd9d2c11a4ae9c3ac",
+      "hanzi": [
+        998,
+        998
+      ]
+    },
+    "base-data/history/ri-zhi-lu/015/0002.md": {
+      "before": "2de33c562fd87db74d6179d122ba18d93f52849d90dfe16bd20ea9e09124b610",
+      "after": "157d92b650bd8fcb5112a55d219b789ff82cf7878d55f52156612c48b9aa7355",
+      "hanzi": [
+        315,
+        315
+      ]
+    },
+    "base-data/history/ri-zhi-lu/015/0003.md": {
+      "before": "faaec114e470efc44b0a917862a6610870bdc0648fff1df1fd685cb81a6a2787",
+      "after": "510f0df84104b738a6e1bdf3fe062e05a737b92c7c737ba91251f529fa2d8093",
+      "hanzi": [
+        798,
+        798
+      ]
+    },
+    "base-data/history/ri-zhi-lu/016/0001.md": {
+      "before": "589c650b2d6db811c7a2f7b53ae8fdacc5f8be9f3b6b976bd16c0a73e5432f31",
+      "after": "e1a99cb100375cd956a9fd51ed95cea55196c6689a611137eb204995c235de27",
+      "hanzi": [
+        1635,
+        1635
+      ]
+    },
+    "base-data/history/ri-zhi-lu/021/0003.md": {
+      "before": "37a259caa34a2d7362c7453fe9aebbd3fc6be43448cc0f167569b57721bfdcae",
+      "after": "6f03f1a82a6ca3e058002d21e772eb4dd3b1bea5c6c9219c329a104adf9d1ecf",
+      "hanzi": [
+        451,
+        452
+      ],
+      "edits": [
+        {
+          "left": "又如《書·金",
+          "old": "�",
+          "new": "縢",
+          "right": "》：「既克商"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/zh/日知錄_(四庫全書本)/卷20"
+      ]
+    },
+    "base-data/history/ri-zhi-lu/028/0001.md": {
+      "before": "69608d53f468ceabfcbf86cfff094aa94d0d29599891e1ccfc36782991fad3b2",
+      "after": "9d9a997f11786a30d23c8b5d67bd72b4a4a811b220161066f985a520c1cd1a0c",
+      "hanzi": [
+        1921,
+        1921
+      ]
+    },
+    "base-data/history/ri-zhi-lu/028/0015.md": {
+      "before": "b284ea62fff8e5f7d5d8d0c4840d502c36e7394df0c1075a9dd39165d3e5f02c",
+      "after": "b431e73ae1f568eb9f2c24f6c658a817fc9b30f7a7571dd79b2bed41968413f0",
+      "hanzi": [
+        271,
+        271
+      ]
+    },
+    "base-data/history/ri-zhi-lu/028/0019.md": {
+      "before": "8bf0822c12f84f4f58b7cbb2b0f62d6989cb20debe0eaa4cb43645cc67279a62",
+      "after": "590944ba66fb477e64ad9d9620634bd13fe373a19ef627f32fbe2724c8216d8a",
+      "hanzi": [
+        1384,
+        1384
+      ]
+    },
+    "base-data/history/ri-zhi-lu/033/0014.md": {
+      "before": "07f86ea607b5a5c35f3ff4c44eddf29cea2ae3f1e262c75eb5bf583546021b4d",
+      "after": "03c041fde2ef2fed7889644d7f61075ef5f846cac06bcc03dafbeda8ba4ddf56",
+      "hanzi": [
+        275,
+        275
+      ]
+    },
+    "base-data/history/ri-zhi-lu/033/0029.md": {
+      "before": "a4854293013d56c2db6ea693e6c2e1a57b9d16174ea7f3a955a3c7db809fe164",
+      "after": "bcbe052d4286222be4cf2cde8db1a505ca746a3604e4c5cb8debacce3d0bd1a6",
+      "hanzi": [
+        256,
+        256
+      ]
+    },
+    "base-data/history/shi-tong/01.md": {
+      "before": "290dbf9ff389a9da493ec1fe02abb5260ceb55f4c068e9bef8a2e108f61e9983",
+      "after": "c6b49626727917364c97882f39e50712a9bd43fbffae4072df919a83bf94bb53",
+      "hanzi": [
+        2664,
+        2664
+      ]
+    },
+    "base-data/history/shi-tong/02.md": {
+      "before": "e1ac753b1239757979acd30d37437bec4e7506875cbd6ac6b70127b5654ba336",
+      "after": "8acaae65bbe81c2744a430f7e9c2eca4debf67e7c026888e57a5e7d2bcfb9553",
+      "hanzi": [
+        3160,
+        3160
+      ]
+    },
+    "base-data/history/shi-tong/03.md": {
+      "before": "02444c79f679ffa13e4c2de66d815a64ed6069cf42d2b3dc3813ebf4f5e88ff0",
+      "after": "b6e155674a18d4f7d27d5d9661bb984a5331867b55ea25d1013e85e9f3a5a79d",
+      "hanzi": [
+        4553,
+        4553
+      ]
+    },
+    "base-data/history/shi-tong/04.md": {
+      "before": "74e9d651473ef03cb2c48fd27368168a379386ccc776cd88729e4f8f83dfbcca",
+      "after": "78669bfc81751ec3649ee039e3a7c18eb28f79074ff47485225b11e70cc63fdb",
+      "hanzi": [
+        5710,
+        5710
+      ]
+    },
+    "base-data/history/shi-tong/05.md": {
+      "before": "6f78850446194606d7a33c6cd47b9849752e4d85eb492b1701cd980fbf4cdbeb",
+      "after": "324df24ab8ab2d05fb4c1f6b7dbec76821b8f78df4e4928d2f936f42ad94052f",
+      "hanzi": [
+        5282,
+        5282
+      ]
+    },
+    "base-data/history/shi-tong/06.md": {
+      "before": "a774c621a955f3f8c94a3b916509760ad34885c6b710bc316dcb6ec7099efa5b",
+      "after": "134a3757acab7f35dd874f2a8bdcaee0db60070c52e2267ad4f4dc676467edc1",
+      "hanzi": [
+        6543,
+        6543
+      ]
+    },
+    "base-data/history/shi-tong/07.md": {
+      "before": "3e49941b52b19d803f42575cdd87f8b0381305df530ce9f1c8299612dcd2fdfa",
+      "after": "8959e1ffe64f5a08e4a700556705a7036b5cbaff187eee192b419e38d9ce7df7",
+      "hanzi": [
+        5923,
+        5923
+      ]
+    },
+    "base-data/history/shi-tong/08.md": {
+      "before": "1bfbec9f4256db4f449ffe52a7a0a13e66418d48159fef85755a9d014e83eb70",
+      "after": "4307b52564f8b719826692473aa7814bf4f8e11b6ed4dc236e1eb6275a1d82eb",
+      "hanzi": [
+        5010,
+        5010
+      ]
+    },
+    "base-data/history/shi-tong/09.md": {
+      "before": "fd77c61bd36d2fb8698ee2cc3d717260e41bb3f592b0f9c83e60411fa9eaef7b",
+      "after": "8d8c58052b71ca02d1dd9aac283cf7a64188e79b6ec2c919a32d2c7915031cee",
+      "hanzi": [
+        3061,
+        3061
+      ]
+    },
+    "base-data/history/shi-tong/10.md": {
+      "before": "082eeeda5b618f957d1829b0cced41e8de9e00f51f436f4e41edad801e977b3b",
+      "after": "3a67f3c2fe3ce8a319ab4b156b568a07226f270ca8038399509072b7eb140558",
+      "hanzi": [
+        4699,
+        4699
+      ]
+    },
+    "base-data/history/shi-tong/11.md": {
+      "before": "1763d3aef2433ad8dc0aceeabd5205ee283268493f74ca7da0a77a47ea89b689",
+      "after": "815e12e68a1eee432fb0775555126f1cc076957e7c60b4e975c6a393c33f2878",
+      "hanzi": [
+        3444,
+        3444
+      ]
+    },
+    "base-data/history/shi-tong/12.md": {
+      "before": "a947583aa9d3cd36bc237b42ed558ae78a7225aa45e228fb00c4112903226060",
+      "after": "ff820df42f78a52f6ce0a3121c5eb757c4c55c89fab5508bca5183231d77cc55",
+      "hanzi": [
+        7589,
+        7589
+      ]
+    },
+    "base-data/history/shi-tong/13.md": {
+      "before": "26c7c3fd0bbef85897533c7ce4b01c0391c07773e143a3d2df997c99743c025f",
+      "after": "ec491db9c725c5e311b666e265bac3c1ddb94d791bbeaa8c8836767b78648290",
+      "hanzi": [
+        3500,
+        3500
+      ]
+    },
+    "base-data/history/shi-tong/14.md": {
+      "before": "e9d57df0aaecba404a12717055db018700e2d4d3c8c368d2c7f75f83d3e38978",
+      "after": "d9064c977d75490790f118fbf9dc66f2cc44d77c3b23c7ca9bd08033ef022c8d",
+      "hanzi": [
+        6169,
+        6169
+      ]
+    },
+    "base-data/history/shi-tong/15.md": {
+      "before": "636d7253270c0ce17687631b85d3e2ae23236a7924e68b04c80284e6594ec769",
+      "after": "dbf81c89cc6b60147828ed4df77b78b626698e4293fddcf21677a8f9cafc2816",
+      "hanzi": [
+        5047,
+        5047
+      ]
+    },
+    "base-data/history/shi-tong/16.md": {
+      "before": "fb8913fb3b8cbc47cae13cba57e135354b377392c5ec1bf9f49d8b38fc9129f4",
+      "after": "79fceaebbf89a8495dfedb38b33005198885f087cef3de524b0256e13ada8a85",
+      "hanzi": [
+        4278,
+        4278
+      ]
+    },
+    "base-data/history/shi-tong/17.md": {
+      "before": "ec527ed8ca0e6fdce2a160edffacf43cf9b2c585c5d39600936cd0536d0f9544",
+      "after": "0d584151fb3e8eb469098301e58f052e90fb1f61596843954e94640f957ed4b5",
+      "hanzi": [
+        3240,
+        3240
+      ]
+    },
+    "base-data/history/shi-tong/18.md": {
+      "before": "4fa8809b534dc4989e7226894f09b066d27cc05e8d4c290be99989e7bff44498",
+      "after": "ad6bc06aacb1ddfc57f465e2fa784c3af5d798546c330b4a4e0caf4e6b014493",
+      "hanzi": [
+        4447,
+        4447
+      ]
+    },
+    "base-data/history/shi-tong/19.md": {
+      "before": "3096bf7b3f7b3646e9f72c220ca5cc73728abc6771fa78d79a2678e57f2f63b6",
+      "after": "46c09814b8ec4af929248ecd6eebe68fd77cfd066e99deb679ccbdb24ffc2308",
+      "hanzi": [
+        6938,
+        6938
+      ]
+    },
+    "base-data/history/shi-tong/20.md": {
+      "before": "6e68e62c9eb6681a53005e4e319a54a903820a9524fbfac6e3e0bc25e8a81d9d",
+      "after": "70ff6c88424d4c86c19544a32d61637799d78bfc54371ac14a79eb60a60a790c",
+      "hanzi": [
+        5885,
+        5885
+      ]
+    },
+    "base-data/history/song-shi/001-030/song-shi-008.md": {
+      "before": "9968cf3a2b3dbd4e1dfd8c044b039f8f25b3133d4810a4cff348b34976670b77",
+      "after": "7b133d00df6b6a166787a1387d236e420ee82b3ab347bf6d8dd0f6436f170b62",
+      "hanzi": [
+        9451,
+        9453
+      ],
+      "edits": [
+        {
+          "left": "亥，貢舉人郭",
+          "old": "�",
+          "new": "稹",
+          "right": "等見崇政殿。"
+        },
+        {
+          "left": "等見崇政殿。",
+          "old": "�",
+          "new": "稹",
+          "right": "冒喪赴舉，命"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169685"
+      ]
+    },
+    "base-data/history/song-shi/001-030/song-shi-030.md": {
+      "before": "0348e1d62120e4040d79f452f934719910594c7a140cbe7a8fad6b0a79b0228e",
+      "after": "4437c41af24ac4883be3dd99287c4fbc9e311625f8698b789fa7c7f32754d2aa",
+      "hanzi": [
+        7243,
+        7244
+      ],
+      "edits": [
+        {
+          "left": "金賀正旦，王",
+          "old": "�",
+          "new": "曮",
+          "right": "賀金主生辰。"
+        }
+      ],
+      "note": "据〈日严〉作曮，同书卷31等有王曮。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169731",
+        "https://zi.tools/zi/𰖈"
+      ]
+    },
+    "base-data/history/song-shi/061-090/song-shi-062.md": {
+      "before": "b733563a13cf7530081878682791602236336e767afb3d3b4c91dffaab586e34",
+      "after": "1a10fdf87060ba73e79eec5e3b2066bd48f8b3fb84fcbf5cd82fd208794faf8a",
+      "hanzi": [
+        10107,
+        10109
+      ],
+      "edits": [
+        {
+          "left": "赤色，肉尾無",
+          "old": "��k",
+          "new": "騣",
+          "right": "。\n\n宣和五"
+        },
+        {
+          "left": "八年，廣西海",
+          "old": "�絰搹陵�~",
+          "new": "壖有海獸",
+          "right": "如馬，蹄鬣皆"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161723"
+      ]
+    },
+    "base-data/history/song-shi/061-090/song-shi-063.md": {
+      "before": "87aaf5d471db6849dc2fee958d745af0058a363698a163854ac1939f73f9f328",
+      "after": "548497114ef44e5b6f5f2f0c03ecfb1a9f84c01efe03e5bfd30958b6863378d2",
+      "hanzi": [
+        9098,
+        9098
+      ],
+      "edits": [
+        {
+          "left": "，山石灼人，",
+          "old": "�晙T",
+          "new": "暍",
+          "right": "死者甚衆。三"
+        },
+        {
+          "left": "杯水數十錢，",
+          "old": "�晙T",
+          "new": "暍",
+          "right": "死者甚衆。九"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161725"
+      ]
+    },
+    "base-data/history/song-shi/061-090/song-shi-064.md": {
+      "before": "b8c46d51bd54c2eaa1f05283a7dd1a8c16f240177f8755fc557082a9f2745fd4",
+      "after": "e692b3e5fbd003cb7a0123c5a647167aecb67f72581098073f8d4083d72bb134",
+      "hanzi": [
+        8903,
+        5864
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169801",
+        "https://zh.wikisource.org/zh-hant/宋史_(四庫全書本)/卷064"
+      ],
+      "note": "火下。另据四库本订二三穗、七月乾封县处乱码。"
+    },
+    "base-data/history/song-shi/061-090/song-shi-084.md": {
+      "before": "577260b4bac483be551eab5b96d43f340b0d23874f28c4ca88aebfce6ec6541c",
+      "after": "6826a2433906305d0cf26a78e27e544ee1162af462ee38a047f42dc1547ab24a",
+      "hanzi": [
+        94,
+        20276
+      ],
+      "tableRowsColumns": [
+        [
+          24,
+          6
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169846",
+        "https://zh.wikisource.org/zh-hant/宋史_(四庫全書本)/卷084"
+      ],
+      "note": "据律历志恢复正文及14组表，过宫两组无表头。赤道过宫对照本未列张宿。"
+    },
+    "base-data/history/song-shi/121-150/song-shi-121.md": {
+      "before": "83bbed89bb1dc184dfd674429f353607d699e5fd3a581a221ce8b6e6db65010a",
+      "after": "42b6bae1ecbdb7e61d4ced23e5325614d18075c406c336aa7b5fc972f8a47f33",
+      "hanzi": [
+        13582,
+        6791
+      ],
+      "note": "保留首份汉字流，取第二份分段。八处於、于异文从首份。"
+    },
+    "base-data/history/song-shi/181-210/song-shi-209.md": {
+      "before": "d4f42c80dfd8f6f1580ee77fc350ce63186288ea8279433968fffcb1eca7d43d",
+      "after": "0311a29bf902ee2d3e8e8fc9d497e0fe94d024f316a912ce74de94076343d084",
+      "hanzi": [
+        9392,
+        4696
+      ],
+      "note": "保留首份汉字流，取第二份分段。一处范、範异文从首份。"
+    },
+    "base-data/history/song-shi/211-240/song-shi-220.md": {
+      "before": "9c76f3a0aba637cee7a8edd840b231cd75cbf61d6de59266b4ec654eaefcbb7a",
+      "after": "a28ea252f8d680d9098678f33d3f451918602db5cb2fd8d086ae2f1296937c58",
+      "hanzi": [
+        4373,
+        4373
+      ],
+      "edits": [
+        {
+          "left": " |  | ",
+          "old": "�=1 cellpadding=1 width=100%>",
+          "new": "",
+          "right": " |  | "
+        }
+      ],
+      "note": "清除 HTML 属性碎片，保留空格位，谱系姓名未据此补写。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170192"
+      ]
+    },
+    "base-data/history/song-shi/241-270/song-shi-257.md": {
+      "before": "92bd27b9336ee0e87121af8a586112a8a3535030329fb61f489cbbd1be82ef88",
+      "after": "2c762d55bde0f255c0847d2f27143b65cdb3e4874d764e0b728a6c9597a535e3",
+      "hanzi": [
+        11681,
+        11681
+      ],
+      "edits": [
+        {
+          "left": "苑使，從子昭",
+          "old": "�",
+          "new": "□",
+          "right": "、昭遜，並為"
+        }
+      ],
+      "note": "四库本明记闕，原名未明。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170300",
+        "https://zh.wikisource.org/w/index.php?oldid=14162038"
+      ]
+    },
+    "base-data/history/song-shi/361-390/song-shi-365.md": {
+      "before": "0659afa7fabbf704d9b5045fb6b9e672d35a64d09ea79a1d3e61aa1ff31541d6",
+      "after": "e841c9ca0a5e30d79b402e56021b73f9bda051c28d38fc3bfe0eba1bde8bb12a",
+      "hanzi": [
+        9290,
+        9291
+      ],
+      "edits": [
+        {
+          "left": "巨筏，塞諸港",
+          "old": "�",
+          "new": "汊",
+          "right": "，又以腐木亂"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170609"
+      ]
+    },
+    "base-data/history/song-shi/391-420/song-shi-400.md": {
+      "before": "f9234119fee12aa69d6402fe10e204626e31064f329cc9c97813e577888e8504",
+      "after": "2480594c6db7a254333254c4d8b04f1e7aefd123ef30ad5a71f2025a86acd7a7",
+      "hanzi": [
+        7838,
+        7839
+      ],
+      "edits": [
+        {
+          "left": "。山陰境有𤠉",
+          "old": "�",
+          "new": "𱮒",
+          "right": "湖，四環皆田"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170715"
+      ]
+    },
+    "base-data/history/song-shi/391-420/song-shi-411.md": {
+      "before": "9f92d5f92c7caa397e5bb59cd627c45b22eb009e24fe9504a3901bdc6c6df7fb",
+      "after": "bf6716ce172e7ab9bf44b42ddfa9d78391b82864cb97106043f7e5c199283205",
+      "hanzi": [
+        7824,
+        6873
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170746"
+      ]
+    },
+    "base-data/history/song-shi/451-480/song-shi-475.md": {
+      "before": "f31072f0ee42fd268e487b4d0ff114581c4a1863144b021850eee17d0d433d1b",
+      "after": "ec7ed9966b5cfe2fe263b29f81bef29ba2966d9fcd22a97e1d2c1499540184a8",
+      "hanzi": [
+        10556,
+        10558
+      ],
+      "edits": [
+        {
+          "left": "之。金人復逼",
+          "old": "�",
+          "new": "〈石冏〉",
+          "right": "砂，時以輕舟"
+        }
+      ],
+      "note": "取同文组字描述。另有硤砂读法，待核。",
+      "references": [
+        "https://www.arteducation.com.tw/guwen/bookv_46653FD803893E4FFDE887B24240DA33.html",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e2/SSID-13357986_宋史_冊78_卷475-482.pdf#page=26"
+      ]
+    },
+    "base-data/history/song-shi/481-496/song-shi-488.md": {
+      "before": "6df93dbdfeebb53c42bbd25e353f1c5a321cb2a0821c45147f0524c3a6d0ae38",
+      "after": "e89baf6940d33c66b42286c7454bf3e29743ceb8b8cb9b0f497c628c66c2c4e2",
+      "hanzi": [
+        7664,
+        7666
+      ],
+      "edits": [
+        {
+          "left": "頭供奉官陶惟",
+          "old": "�",
+          "new": "𲞸",
+          "right": "来，以仁祚爲"
+        },
+        {
+          "left": "工部郎中、惟",
+          "old": "�",
+          "new": "𲞸",
+          "right": "爲內殿崇班。"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170922",
+        "https://zi.tools/zi/𲞸"
+      ]
+    },
+    "base-data/history/song-shi/481-496/song-shi-489.md": {
+      "before": "7a796161e03b2c16639fb4bbc0bbb55e46c2ccb6f5b44913aff5c5d90be5fe58",
+      "after": "0ff6e3fb68e56635a3659adf28ae5048ca86baa82e3801ec46cf6bfc771608c9",
+      "hanzi": [
+        9347,
+        9351
+      ],
+      "edits": [
+        {
+          "left": "、絲絞布、白",
+          "old": "�",
+          "new": "𣯉",
+          "right": "布、藤簟、貝"
+        },
+        {
+          "left": "郎將摩君明稽",
+          "old": "�",
+          "new": "𲱅",
+          "right": "等十四人來貢"
+        },
+        {
+          "left": "王屍離囉茶印",
+          "old": "�",
+          "new": "〈⿰亻㐌〉",
+          "right": "囉注囉遣使蒲"
+        }
+      ],
+      "note": "第三处存构形，另有陁、佗等异文。",
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14170924",
+        "https://zi.tools/zi/𲱅",
+        "https://24histories.com/songshi/489",
+        "https://zh.wikisource.org/wiki/Page%3AGujin_Tushu_Jicheng%2C_Volume_785_(1700-1725).djvu/32"
+      ]
+    },
+    "base-data/history/tang-cai-zi-zhuan/004/0001.md": {
+      "before": "6eca7b5dd8d45c8b64e833c07b9142a7264aa5b385536c994739bc757af8ec40",
+      "after": "9292f1748c126b5405c950f718e9304f6f8a2767c42b8c480c558da583520f62",
+      "hanzi": [
+        258,
+        258
+      ]
+    },
+    "base-data/history/tang-cai-zi-zhuan/007/0001.md": {
+      "before": "a7662253359a12b5d637c05809c39e24fef674e324cd7ffcab94b14fc74cfdb7",
+      "after": "71d6c58505399282d12d96b2cc532997746a948ddd1812c4579246f64472f37c",
+      "hanzi": [
+        118,
+        118
+      ]
+    },
+    "base-data/history/tang-cai-zi-zhuan/008/0001.md": {
+      "before": "bf86e4e3f1567a1237df3cae2e01411243a47710bd03b206e9b006f5021f02f9",
+      "after": "7fd97fc038310bd508df523894d6190889912be20755c455486b836d3fc66d75",
+      "hanzi": [
+        174,
+        174
+      ]
+    },
+    "base-data/history/tang-cai-zi-zhuan/009/0001.md": {
+      "before": "cf6c98c8611c573f18176f0069c616f314eb56cbb46a549e4a08ecf89c222148",
+      "after": "8ab3ed41fd5cd6bad47f924f1e6ec2c84b455e5aa8278e067024c90bf582521f",
+      "hanzi": [
+        209,
+        209
+      ]
+    },
+    "base-data/history/tong-zhi/_index.md": {
+      "before": "585e697d8bd84c0e136773cf837f7c4825f23999b98a06b45ffd26988aa37a2d",
+      "after": "58cef43ae5f5d081ab7c5da2df3f0d23f8a43c88ceff077fe52ac720bc8abc5f",
+      "hanzi": [
+        0,
+        0
+      ],
+      "note": "收录说明改为总序与十卷，卷197仅存标题。"
+    },
+    "base-data/history/wei-shu/001-030/wei-shu-019.md": {
+      "before": "73689c3ff4df52287cd6b9450883430cb2e7a69e8d323b1bca0a848851215596",
+      "after": "4304a64e9768cf93ce49d462179bbc080632928973cace21d5201461014b7a76",
+      "hanzi": [
+        28811,
+        32945
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14167430",
+        "https://zh.wikisource.org/w/index.php?oldid=14167434",
+        "https://zh.wikisource.org/w/index.php?oldid=14167432"
+      ],
+      "note": "上卷补论赞，中卷自任城王至卷末论赞，下卷起南安王。去误拼的下卷网页目录，保留原有上下卷校勘记。上卷对照时略去电子本分节小题。"
+    },
+    "base-data/history/wei-shu/091-114/wei-shu-106.md": {
+      "before": "72e73b9494fbe902d3f92bb166dcdc905cb5317ac971fd5bcfd69a772e591a18",
+      "after": "78b627ad3a72bf276c4a5761fcde7a9217375b419785ea85e37c74aa7e9e8bdd",
+      "hanzi": [
+        46768,
+        46768
+      ]
+    },
+    "base-data/history/wen-xian-tong-kao/002/0001.md": {
+      "before": "9ff2a3e36f6caf3f8e75ef60ce497ca04867625597879fa08afdf05a941b975c",
+      "after": null,
+      "hanzi": [
+        2,
+        0
+      ],
+      "note": "合并至002/0002，原入口跳转。"
+    },
+    "base-data/history/wen-xian-tong-kao/002/0002.md": {
+      "before": "171f44a0fb5c8aed7006aa58a79afc39c2ce57dbc2de62bcdc82891ebe0950c1",
+      "after": "34f0fcf1163887509ef86c35c751b0560377934ca23f5b394e3fab3d0b2745ec",
+      "hanzi": [
+        1449,
+        1451
+      ]
+    },
+    "base-data/history/xin-tang-shu/001-030/xin-tang-shu-001.md": {
+      "before": "ffc37e53a6236f7ccdf0979b149939e1f25c410d65929d7ec1b8716bc3e91323",
+      "after": "462ab7583123d9cad9e63bd5598c169333d05d9a57790663b816fd945249bb87",
+      "hanzi": [
+        7395,
+        7396
+      ],
+      "edits": [
+        {
+          "left": "刑部尚書宇文",
+          "old": "�",
+          "new": "㢸",
+          "right": "上開府、平昌"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14168980"
+      ]
+    },
+    "base-data/history/xin-tang-shu/001-030/xin-tang-shu-016.md": {
+      "before": "b3c894bd5f5ddab3e7aa15ab7a47ed61cff026d01b159c50ee4608702e78ca7b",
+      "after": "70e3fcf17409339b5da444d12c062c3aad98b4d2e0d09c7bf660b4231c911430",
+      "hanzi": [
+        5199,
+        5199
+      ],
+      "edits": [
+        {
+          "left": "礻類。\n\n其",
+          "old": "�犮",
+          "new": "軷",
+          "right": "於國門，右校"
+        },
+        {
+          "left": "舉牲並酒瘞於",
+          "old": "�臽",
+          "new": "埳",
+          "right": "。\n"
+        }
+      ],
+      "extra": {
+        "old": "犮",
+        "new": "軷",
+        "count": 4
+      },
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161147",
+        "https://zh.wikisource.org/w/index.php?oldid=14169011"
+      ]
+    },
+    "base-data/history/xin-tang-shu/031-060/xin-tang-shu-043.md": {
+      "before": "4f383f4f7d45735ff234d89d205116ba5d0250e33955574edca4008109ca1b97",
+      "after": "6397ea6a5c107814b8e809c1863080a673c97224d39a4da07eafd8488447a047",
+      "hanzi": [
+        22616,
+        22617
+      ],
+      "edits": [
+        {
+          "left": "東北至諾真水",
+          "old": "�",
+          "new": "汊",
+          "right": "。又東南百八"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169078"
+      ]
+    },
+    "base-data/history/xin-tang-shu/031-060/xin-tang-shu-048.md": {
+      "before": "018b0dcd21d8365aaeb4a44672cfd363f334b23ddf5c4708be9988a3a341c57a",
+      "after": "f2d914b64cf22aa74e3691e685c61dabd66282e8def420087be4dee48fcb8893",
+      "hanzi": [
+        15416,
+        15417
+      ],
+      "edits": [
+        {
+          "left": "掌出納甲胄、",
+          "old": "�",
+          "new": "綅",
+          "right": "繩、筋角、雜"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169088"
+      ]
+    },
+    "base-data/history/xin-tang-shu/061-090/xin-tang-shu-062.md": {
+      "before": "a6e71abc3e442bb347209cad4d37acf3c767aa4d53e07b089fc01c0647c2ae92",
+      "after": "dabb5b87781327ad5f02ce314a064c62c1120e81dd97dda3e9f87ea1dcb121b7",
+      "hanzi": [
+        5985,
+        5986
+      ],
+      "edits": [
+        {
+          "left": "十一月庚申，",
+          "old": "�",
+          "new": "垍",
+          "right": "罷為兵部尚書"
+        }
+      ],
+      "note": "卷七同日纪事作裴垍罷，宰相表复称单名。",
+      "references": [
+        "base-data/history/xin-tang-shu/001-030/xin-tang-shu-007.md"
+      ]
+    },
+    "base-data/history/xin-tang-shu/061-090/xin-tang-shu-065.md": {
+      "before": "98c0d96729733f3c804b22514ab1c7ea8740237a57e16e8394086e411d85f568",
+      "after": "98f45f26f0bc34fed653a104977d5b36ffab8dc6157098d7acdf9c44da54deb3",
+      "hanzi": [
+        2796,
+        2797
+      ],
+      "edits": [
+        {
+          "left": "潁州。\t\t省",
+          "old": "�",
+          "new": "溵",
+          "right": "州。\n823"
+        }
+      ],
+      "note": "据方镇表，原表纪年不改。",
+      "references": [
+        "https://24histories.com/xintangshu/065"
+      ]
+    },
+    "base-data/history/xin-tang-shu/091-120/xin-tang-shu-115.md": {
+      "before": "f7358e5ab76974e0a4afaf2dc383673369993a3054c6d0b866271d373a91ac57",
+      "after": "418bd5bdbebfdc799227f163b8a8059dec55da667a4b33d39051a13eb07d0903",
+      "hanzi": [
+        6037,
+        6039
+      ],
+      "edits": [
+        {
+          "left": "為秘劑，取靈",
+          "old": "�",
+          "new": "蘤",
+          "right": "怪石，曆歲乃"
+        },
+        {
+          "left": "必先以木丸窒",
+          "old": "�雲。",
+          "new": "口云。",
+          "right": "\n\n朱敬則\n"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161364",
+        "https://zh.wikisource.org/w/index.php?oldid=14169267"
+      ]
+    },
+    "base-data/history/xin-tang-shu/091-120/xin-tang-shu-118.md": {
+      "before": "323b0c1e227d235844e8d3c86c8c0d32c3a9f84611309682b2adce13e2d1a2f8",
+      "after": "47b0aa9e0a4b2fe95f753f51882fbd78620d57b4ceb7ab42a8562a10ab44c66d",
+      "hanzi": [
+        5423,
+        12579
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14169275",
+        "https://skqs.dazhishi.com/show_mqygwrevyz.html"
+      ],
+      "note": "另校白司马阪后近现代文字误入，未收入。"
+    },
+    "base-data/history/xin-tang-shu/121-150/xin-tang-shu-138.md": {
+      "before": "46b62a005bb569f814c19d6a26d581200247f8d43b96f2d50efc7b0fbe9eaff3",
+      "after": "29fa93e6a85e443380b9b0f4ad0822060568b7e129173392811d29025c3582bc",
+      "hanzi": [
+        4074,
+        4076
+      ],
+      "edits": [
+        {
+          "left": "旗鎧照日，諸",
+          "old": "�",
+          "new": "將冘",
+          "right": "疑，未敢擊。"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161409"
+      ]
+    },
+    "base-data/history/xin-tang-shu/151-180/xin-tang-shu-153.md": {
+      "before": "7b2ba1c698cd6822625a04abbf49709d6987b2ae6ac4e8744bd6db70844631fd",
+      "after": "67a03b7081f50c5f597c6bd8b98e5faceb37979aa179ef757abddba9bfa7b6d2",
+      "hanzi": [
+        6102,
+        6103
+      ],
+      "edits": [
+        {
+          "left": "泰，以勁兵披",
+          "old": "�郭",
+          "new": "𡻳",
+          "right": "口，出官師使"
+        },
+        {
+          "left": "不敢乘，趨出",
+          "old": "�",
+          "new": "梐",
+          "right": "枑乃乘。王府"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161440"
+      ]
+    },
+    "base-data/history/xin-tang-shu/151-180/xin-tang-shu-168.md": {
+      "before": "0fb55d38de05425f2fa9774c5edc443fd0eaa75c6caee20e3919f3e488b29015",
+      "after": "d9c498f943117504f998194fa2501909e14a206fb4116def7bb7ef3913c0b93a",
+      "hanzi": [
+        8114,
+        8115
+      ],
+      "edits": [
+        {
+          "left": "伾本闒茸，貌",
+          "old": "�",
+          "new": "遳",
+          "right": "陋，楚語，無"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161469"
+      ]
+    },
+    "base-data/history/xin-tang-shu/151-180/xin-tang-shu-180.md": {
+      "before": "4d7a9b26d4d3b41f4d101b1f795dba512673aa8275adea88fc8e7cc3bc3b80f4",
+      "after": "363b3ff047b0cef9ab509e47f35aaf0318c6bfc6c606a2347cdbe81a15996282",
+      "hanzi": [
+        7667,
+        7668
+      ],
+      "edits": [
+        {
+          "left": "，間帝暗庸，",
+          "old": "�",
+          "new": "訹",
+          "right": "度使與元稹相"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161490"
+      ]
+    },
+    "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md": {
+      "before": "057d498a32222a8cc89a525ee14c391ce0a0c3d29f3c9e289048fa3ac3180a0f",
+      "after": "acfb037a9c97d16d09ea2c84e42e028575eeea8e82fa965327bf268da8f7da12",
+      "hanzi": [
+        7596,
+        7603
+      ],
+      "edits": [
+        {
+          "left": "之內，拘若檻",
+          "old": "�",
+          "new": "穽",
+          "right": "，常疑死於左"
+        },
+        {
+          "left": "哉？若趙則固",
+          "old": "�",
+          "new": "豎",
+          "right": "子耳。前日，"
+        },
+        {
+          "left": "。然則中山搏",
+          "old": "�",
+          "new": "藁",
+          "right": "城之險，太原"
+        },
+        {
+          "left": "趙以稔其釁，",
+          "old": "�",
+          "new": "羣",
+          "right": "帥築室礪兵，"
+        },
+        {
+          "left": "狐綯雅善鍇，",
+          "old": "�",
+          "new": "奨",
+          "right": "譽甚力，故擢"
+        },
+        {
+          "left": "之，復斥蓬、",
+          "old": "�",
+          "new": "緜",
+          "right": "二州刺史。收"
+        },
+        {
+          "left": "正，御南闕，",
+          "old": "�",
+          "new": "羣",
+          "right": "臣稱賀，融最"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14161527"
+      ]
+    },
+    "base-data/history/xin-wu-dai-shi/031-060/xin-wu-dai-shi-060.md": {
+      "before": "a5051766acb5cfbe6a328fb66809477803f2e5752bfd5c21253d4c218835afe7",
+      "after": "b68f549df37abcabde5d415f2ddcafc64a16b83c5379f5510e9ec0ce26dfe547",
+      "hanzi": [
+        3066,
+        5661
+      ],
+      "tableRowsColumns": [
+        [
+          286,
+          6
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153452"
+      ]
+    },
+    "base-data/history/xin-wu-dai-shi/061-074/xin-wu-dai-shi-071.md": {
+      "before": "e9d970c8d31853ec28dd6ec46eba766197183610691781f6ebf2aa294c429754",
+      "after": "38aa1101d5da890cfcc4436cc5ba5046b645b699d69393ef74d8706e2e787f7c",
+      "hanzi": [
+        1734,
+        2631
+      ],
+      "tableRowsColumns": [
+        [
+          53,
+          10
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14153474"
+      ]
+    },
+    "base-data/history/yuan-shi/031-060/yuan-shi-052.md": {
+      "before": "9a97afdccab6c84088a083821a1092d7e2b543384af2a36acab89c5c9ce7e8ad",
+      "after": "dda7ebc094a2fce476b184ac0466453e8604eecc9f88e6ea00f5339135d39ad9",
+      "hanzi": [
+        10758,
+        11340
+      ],
+      "tableRowsColumns": [
+        [
+          32,
+          6
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14171657"
+      ]
+    },
+    "base-data/history/yuan-shi/031-060/yuan-shi-054.md": {
+      "before": "173a594e7872215372ac769ff544b68681840e4bfb06c515215f68379d59a0f4",
+      "after": "a09eb0de68787302e4eed69cd7260661eaded641985e1b42539fe1b23948e6a6",
+      "hanzi": [
+        5597,
+        8613
+      ],
+      "tableRowsColumns": [
+        [
+          93,
+          6
+        ],
+        [
+          28,
+          5
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14171661"
+      ]
+    },
+    "base-data/history/yuan-shi/031-060/yuan-shi-055.md": {
+      "before": "805c529be57c70928348b5511acad046d088b89a0ebe3d953b4bf893f22b3406",
+      "after": "db3a6b9435bc6322e61579446c04fa08a8150ff221cbacda4302d6e53a5b804b",
+      "hanzi": [
+        5901,
+        11725
+      ],
+      "tableRowsColumns": [
+        [
+          93,
+          8
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14171663"
+      ]
+    },
+    "base-data/history/yuan-shi/061-090/yuan-shi-063.md": {
+      "before": "896bc2aaff16e330a450e5ebce695aa9f2fd7da63a9332f91f4277c5c8a5dc10",
+      "after": "d73a33496b69dbe95cdf8b608a41447c0d388a74a30516255835963093deb1d1",
+      "hanzi": [
+        10918,
+        10920
+      ],
+      "edits": [
+        {
+          "left": "\n緣甲。\n\n",
+          "old": "�",
+          "new": "乂安",
+          "right": "府路，漢日南"
+        }
+      ],
+      "references": [
+        "https://zh.wikisource.org/w/index.php?oldid=14171681"
+      ]
+    },
+    "base-data/history/yuan-shi/151-180/yuan-shi-159.md": {
+      "before": "e94556215795d8597e999345a10879674e03490664fc36fc1637bd326c12966d",
+      "after": "ea464107c60d9b8937bf0047a8c5b4cb95eca832d1a792fe9b98d1000d172565",
+      "hanzi": [
+        6181,
+        6181
+      ]
+    },
+    "base-data/history/zhi-zhai-shu-lu-jie-ti/001/0001.md": {
+      "before": "2b8e0c6c7bd61fe9ace16d613c49b9a7a6ae783756d5c6f38d31223b185a5600",
+      "after": "1a8404efb6de5c13ad537150c660d54b39e8147d8f602ccb93caed6e042c840f",
+      "hanzi": [
+        8070,
+        8071
+      ],
+      "edits": [
+        {
+          "left": "部侍郎永嘉葉",
+          "old": "�",
+          "new": "適",
+          "right": "正則爲《習學"
+        }
+      ],
+      "references": [
+        "https://www.shidianguji.com/zh/book/SK1198/chapter/1llo5w1fw2e5y"
+      ]
+    },
+    "base-data/history/zhi-zhai-shu-lu-jie-ti/003/0002.md": {
+      "before": "ed58dc83e11b2cb2606c82269e2b8ae1780304020afa6f23792fd90fe8d0a754",
+      "after": "a259f2e8d0362b39e86201d2c97a67bbed80274c744e730bde5aba13afefcc46",
+      "hanzi": [
+        5453,
+        5454
+      ],
+      "edits": [
+        {
+          "left": "類。此本作小",
+          "old": "�",
+          "new": "䙡",
+          "right": "冊，才十餘板"
+        }
+      ],
+      "note": "《经义考》卷引陈振孙原文作小䙡冊，本站《文献通考》引作小繢冊，存异。",
+      "references": [
+        "https://zh.wikisource.org/wiki/Page%3A文淵閣四庫全書_0674冊.djvu/568",
+        "base-data/history/wen-xian-tong-kao/095/0001.md"
+      ]
+    },
+    "base-data/history/zhi-zhai-shu-lu-jie-ti/004/0003.md": {
+      "before": "2fdd0b563dcaae240553a60b35ada501cdc18d1d7e75f4f2156d6d4957e9b328",
+      "after": "4b6428dd91fa087349890fc1f0a727b140fda3556b7802c1622b3dc3f9e85314",
+      "hanzi": [
+        640,
+        641
+      ],
+      "edits": [
+        {
+          "left": "今本用厚紙裝",
+          "old": "�",
+          "new": "褙",
+          "right": "夾面，寫多錯"
+        }
+      ],
+      "references": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/99/SSID-12339467_武英殿聚珍版叢書_91.pdf#page=34"
+      ]
+    }
+  },
+  "issues": {
+    "H001": {
+      "path": "base-data/history/hua-yang-guo-zhi/02.md",
+      "status": "已修订"
+    },
+    "H002": {
+      "path": "base-data/history/hua-yang-guo-zhi/03.md",
+      "status": "已修订"
+    },
+    "H003": {
+      "path": "base-data/history/ming-shi/151-180/ming-shi-155.md",
+      "status": "已修订"
+    },
+    "H004": {
+      "path": "base-data/history/song-shi/061-090/song-shi-064.md",
+      "status": "已修订"
+    },
+    "H005": {
+      "path": "base-data/history/song-shi/391-420/song-shi-411.md",
+      "status": "已修订"
+    },
+    "H006": {
+      "path": "base-data/history/xin-tang-shu/091-120/xin-tang-shu-118.md",
+      "status": "已修订"
+    },
+    "H007": {
+      "path": "base-data/history/song-shi/061-090/song-shi-084.md",
+      "status": "已修订"
+    },
+    "H008": {
+      "path": "base-data/history/wei-shu/001-030/wei-shu-019.md",
+      "status": "已修订"
+    },
+    "H009": {
+      "path": "base-data/history/song-shi/121-150/song-shi-121.md",
+      "status": "已修订"
+    },
+    "H010": {
+      "path": "base-data/history/song-shi/181-210/song-shi-209.md",
+      "status": "已修订"
+    },
+    "H011": {
+      "path": "base-data/history/han-shu/001-030/han-shu-013.md",
+      "status": "已修订"
+    },
+    "H012": {
+      "path": "base-data/history/han-shu/001-030/han-shu-014.md",
+      "status": "已修订"
+    },
+    "H013": {
+      "path": "base-data/history/han-shu/001-030/han-shu-015.md",
+      "status": "已修订"
+    },
+    "H014": {
+      "path": "base-data/history/han-shu/001-030/han-shu-015.md",
+      "status": "已修订"
+    },
+    "H015": {
+      "path": "base-data/history/han-shu/001-030/han-shu-016.md",
+      "status": "已修订"
+    },
+    "H016": {
+      "path": "base-data/history/han-shu/001-030/han-shu-017.md",
+      "status": "已修订"
+    },
+    "H017": {
+      "path": "base-data/history/han-shu/001-030/han-shu-018.md",
+      "status": "已修订"
+    },
+    "H018": {
+      "path": "base-data/history/liao-shi/031-060/liao-shi-042.md",
+      "status": "部分补录"
+    },
+    "H019": {
+      "path": "base-data/history/liao-shi/031-060/liao-shi-042.md",
+      "status": "部分补录"
+    },
+    "H020": {
+      "path": "base-data/history/liao-shi/031-060/liao-shi-043.md",
+      "status": "缺表",
+      "references": [
+        "https://www.donglishuzhai.net/chapter/5838.html",
+        "https://skqs.dazhishi.com/show_qpywnjnrdv.html"
+      ]
+    },
+    "H021": {
+      "path": "base-data/history/liao-shi/031-060/liao-shi-044.md",
+      "status": "缺表",
+      "references": [
+        "https://www.shidianguji.com/zh/book/LS0021/chapter/LS0021_105",
+        "https://skqs.dazhishi.com/show_kzdeoeopdn.html"
+      ]
+    },
+    "H022": {
+      "path": "base-data/history/xin-wu-dai-shi/031-060/xin-wu-dai-shi-060.md",
+      "status": "已修订"
+    },
+    "H023": {
+      "path": "base-data/history/xin-wu-dai-shi/061-074/xin-wu-dai-shi-071.md",
+      "status": "已修订"
+    },
+    "H024": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-052.md",
+      "status": "已修订"
+    },
+    "H025": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-054.md",
+      "status": "已修订"
+    },
+    "H026": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-054.md",
+      "status": "已修订"
+    },
+    "H027": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-055.md",
+      "status": "已修订"
+    },
+    "H028": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-055.md",
+      "status": "已修订"
+    },
+    "H029": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-055.md",
+      "status": "已修订"
+    },
+    "H030": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-055.md",
+      "status": "已修订"
+    },
+    "H031": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-055.md",
+      "status": "已修订"
+    },
+    "H032": {
+      "path": "base-data/history/yuan-shi/031-060/yuan-shi-055.md",
+      "status": "已修订"
+    },
+    "H033": {
+      "path": "base-data/history/han-shu/001-030/han-shu-019.md",
+      "status": "已修订"
+    },
+    "H034": {
+      "path": "base-data/history/han-shu/001-030/han-shu-020.md",
+      "status": "已修订"
+    },
+    "H035": {
+      "path": "base-data/history/tong-zhi/_index.md",
+      "status": "已修订"
+    },
+    "H036": {
+      "path": "base-data/history/wen-xian-tong-kao/002/0001.md",
+      "status": "已修订"
+    },
+    "H037": {
+      "path": "base-data/history/jiu-tang-shu/061-090/jiu-tang-shu-066.md",
+      "status": "已修订"
+    },
+    "H038": {
+      "path": "base-data/history/xu-xia-ke-you-ji/031.md",
+      "status": "保留重见",
+      "references": [
+        "https://wk.100ke.info/zh/徐霞客遊記/隨筆兩則"
+      ]
+    },
+    "H039": {
+      "path": "base-data/history/bei-shi/001-030/bei-shi-007.md",
+      "status": "已修订"
+    },
+    "H040": {
+      "path": "base-data/history/han-shu/001-030/han-shu-019.md",
+      "status": "已修订"
+    },
+    "H041": {
+      "path": "base-data/history/hou-han-shu/001-030/hou-han-shu-001.md",
+      "status": "已修订"
+    },
+    "H042": {
+      "path": "base-data/history/hou-han-shu/091-120/hou-han-shu-098.md",
+      "status": "已修订"
+    },
+    "H043": {
+      "path": "base-data/history/hou-han-shu/091-120/hou-han-shu-102.md",
+      "status": "已修订"
+    },
+    "H044": {
+      "path": "base-data/history/hou-han-shu/091-120/hou-han-shu-113.md",
+      "status": "已修订"
+    },
+    "H045": {
+      "path": "base-data/history/hou-han-shu/091-120/hou-han-shu-113.md",
+      "status": "已修订"
+    },
+    "H046": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-024.md",
+      "status": "存构形"
+    },
+    "H047": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-024.md",
+      "status": "存构形"
+    },
+    "H048": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-026.md",
+      "status": "已修订"
+    },
+    "H049": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-026.md",
+      "status": "已修订"
+    },
+    "H050": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-026.md",
+      "status": "已修订"
+    },
+    "H051": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-026.md",
+      "status": "已修订"
+    },
+    "H052": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-026.md",
+      "status": "已修订"
+    },
+    "H053": {
+      "path": "base-data/history/jin-shi/001-030/jin-shi-026.md",
+      "status": "已修订"
+    },
+    "H054": {
+      "path": "base-data/history/jin-shi/031-060/jin-shi-036.md",
+      "status": "已修订"
+    },
+    "H055": {
+      "path": "base-data/history/jin-shi/031-060/jin-shi-041.md",
+      "status": "已修订"
+    },
+    "H056": {
+      "path": "base-data/history/jin-shi/031-060/jin-shi-041.md",
+      "status": "已修订"
+    },
+    "H057": {
+      "path": "base-data/history/jiu-tang-shu/151-180/jiu-tang-shu-163.md",
+      "status": "已修订"
+    },
+    "H058": {
+      "path": "base-data/history/jun-zhai-du-shu-zhi/019/0001.md",
+      "status": "已修订"
+    },
+    "H059": {
+      "path": "base-data/history/jun-zhai-du-shu-zhi/019/0001.md",
+      "status": "已修订"
+    },
+    "H060": {
+      "path": "base-data/history/jun-zhai-du-shu-zhi/019/0001.md",
+      "status": "已修订"
+    },
+    "H061": {
+      "path": "base-data/history/luo-yang-qie-lan-ji/01.md",
+      "status": "已修订"
+    },
+    "H062": {
+      "path": "base-data/history/luo-yang-qie-lan-ji/02.md",
+      "status": "已修订"
+    },
+    "H063": {
+      "path": "base-data/history/luo-yang-qie-lan-ji/03.md",
+      "status": "已修订"
+    },
+    "H064": {
+      "path": "base-data/history/luo-yang-qie-lan-ji/04.md",
+      "status": "已修订"
+    },
+    "H065": {
+      "path": "base-data/history/luo-yang-qie-lan-ji/05.md",
+      "status": "已修订"
+    },
+    "H066": {
+      "path": "base-data/history/ming-shi/091-120/ming-shi-117.md",
+      "status": "依底本标阙"
+    },
+    "H067": {
+      "path": "base-data/history/ming-shi-ji-shi-ben-mo/028/0001.md",
+      "status": "已修订"
+    },
+    "H068": {
+      "path": "base-data/history/ming-shi-ji-shi-ben-mo/036/0001.md",
+      "status": "已修订"
+    },
+    "H069": {
+      "path": "base-data/history/ming-shi-ji-shi-ben-mo/050/0001.md",
+      "status": "已修订"
+    },
+    "H070": {
+      "path": "base-data/history/ming-shi-ji-shi-ben-mo/071/0001.md",
+      "status": "已修订"
+    },
+    "H071": {
+      "path": "base-data/history/nan-qi-shu/001-030/nan-qi-shu-007.md",
+      "status": "依底本标阙"
+    },
+    "H072": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-034.md",
+      "status": "已修订"
+    },
+    "H073": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-034.md",
+      "status": "已修订"
+    },
+    "H074": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-034.md",
+      "status": "已修订"
+    },
+    "H075": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H076": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H077": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H078": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "存构形"
+    },
+    "H079": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "存构形"
+    },
+    "H080": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H081": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H082": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H083": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H084": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H085": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H086": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H087": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H088": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H089": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H090": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H091": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H092": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H093": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-041.md",
+      "status": "已修订"
+    },
+    "H094": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-058.md",
+      "status": "已修订"
+    },
+    "H095": {
+      "path": "base-data/history/nan-qi-shu/031-059/nan-qi-shu-058.md",
+      "status": "已修订"
+    },
+    "H096": {
+      "path": "base-data/history/ri-zhi-lu/021/0003.md",
+      "status": "已修订"
+    },
+    "H097": {
+      "path": "base-data/history/ri-zhi-lu/033/0014.md",
+      "status": "已修订"
+    },
+    "H098": {
+      "path": "base-data/history/ri-zhi-lu/033/0029.md",
+      "status": "已修订"
+    },
+    "H099": {
+      "path": "base-data/history/shi-tong/01.md",
+      "status": "已修订"
+    },
+    "H100": {
+      "path": "base-data/history/shi-tong/02.md",
+      "status": "已修订"
+    },
+    "H101": {
+      "path": "base-data/history/shi-tong/03.md",
+      "status": "已修订"
+    },
+    "H102": {
+      "path": "base-data/history/shi-tong/04.md",
+      "status": "已修订"
+    },
+    "H103": {
+      "path": "base-data/history/shi-tong/05.md",
+      "status": "已修订"
+    },
+    "H104": {
+      "path": "base-data/history/shi-tong/06.md",
+      "status": "已修订"
+    },
+    "H105": {
+      "path": "base-data/history/shi-tong/07.md",
+      "status": "已修订"
+    },
+    "H106": {
+      "path": "base-data/history/shi-tong/08.md",
+      "status": "已修订"
+    },
+    "H107": {
+      "path": "base-data/history/shi-tong/09.md",
+      "status": "已修订"
+    },
+    "H108": {
+      "path": "base-data/history/shi-tong/10.md",
+      "status": "已修订"
+    },
+    "H109": {
+      "path": "base-data/history/shi-tong/11.md",
+      "status": "已修订"
+    },
+    "H110": {
+      "path": "base-data/history/shi-tong/12.md",
+      "status": "已修订"
+    },
+    "H111": {
+      "path": "base-data/history/shi-tong/13.md",
+      "status": "已修订"
+    },
+    "H112": {
+      "path": "base-data/history/shi-tong/14.md",
+      "status": "已修订"
+    },
+    "H113": {
+      "path": "base-data/history/shi-tong/15.md",
+      "status": "已修订"
+    },
+    "H114": {
+      "path": "base-data/history/shi-tong/16.md",
+      "status": "已修订"
+    },
+    "H115": {
+      "path": "base-data/history/shi-tong/17.md",
+      "status": "已修订"
+    },
+    "H116": {
+      "path": "base-data/history/shi-tong/18.md",
+      "status": "已修订"
+    },
+    "H117": {
+      "path": "base-data/history/shi-tong/19.md",
+      "status": "已修订"
+    },
+    "H118": {
+      "path": "base-data/history/shi-tong/20.md",
+      "status": "已修订"
+    },
+    "H119": {
+      "path": "base-data/history/song-shi/001-030/song-shi-008.md",
+      "status": "已修订"
+    },
+    "H120": {
+      "path": "base-data/history/song-shi/001-030/song-shi-008.md",
+      "status": "已修订"
+    },
+    "H121": {
+      "path": "base-data/history/song-shi/001-030/song-shi-030.md",
+      "status": "已修订"
+    },
+    "H122": {
+      "path": "base-data/history/song-shi/061-090/song-shi-062.md",
+      "status": "已修订"
+    },
+    "H123": {
+      "path": "base-data/history/song-shi/061-090/song-shi-062.md",
+      "status": "已修订"
+    },
+    "H124": {
+      "path": "base-data/history/song-shi/061-090/song-shi-062.md",
+      "status": "已修订"
+    },
+    "H125": {
+      "path": "base-data/history/song-shi/061-090/song-shi-062.md",
+      "status": "已修订"
+    },
+    "H126": {
+      "path": "base-data/history/song-shi/061-090/song-shi-063.md",
+      "status": "已修订"
+    },
+    "H127": {
+      "path": "base-data/history/song-shi/061-090/song-shi-063.md",
+      "status": "已修订"
+    },
+    "H128": {
+      "path": "base-data/history/song-shi/211-240/song-shi-220.md",
+      "status": "已修订"
+    },
+    "H129": {
+      "path": "base-data/history/song-shi/241-270/song-shi-257.md",
+      "status": "依底本标阙"
+    },
+    "H130": {
+      "path": "base-data/history/song-shi/361-390/song-shi-365.md",
+      "status": "已修订"
+    },
+    "H131": {
+      "path": "base-data/history/song-shi/391-420/song-shi-400.md",
+      "status": "已修订"
+    },
+    "H132": {
+      "path": "base-data/history/song-shi/451-480/song-shi-475.md",
+      "status": "存构形"
+    },
+    "H133": {
+      "path": "base-data/history/song-shi/481-496/song-shi-488.md",
+      "status": "已修订"
+    },
+    "H134": {
+      "path": "base-data/history/song-shi/481-496/song-shi-488.md",
+      "status": "已修订"
+    },
+    "H135": {
+      "path": "base-data/history/song-shi/481-496/song-shi-489.md",
+      "status": "已修订"
+    },
+    "H136": {
+      "path": "base-data/history/song-shi/481-496/song-shi-489.md",
+      "status": "已修订"
+    },
+    "H137": {
+      "path": "base-data/history/song-shi/481-496/song-shi-489.md",
+      "status": "存构形"
+    },
+    "H138": {
+      "path": "base-data/history/wei-shu/091-114/wei-shu-106.md",
+      "status": "已修订"
+    },
+    "H139": {
+      "path": "base-data/history/wei-shu/091-114/wei-shu-106.md",
+      "status": "已修订"
+    },
+    "H140": {
+      "path": "base-data/history/xin-tang-shu/001-030/xin-tang-shu-001.md",
+      "status": "已修订"
+    },
+    "H141": {
+      "path": "base-data/history/xin-tang-shu/001-030/xin-tang-shu-016.md",
+      "status": "已修订"
+    },
+    "H142": {
+      "path": "base-data/history/xin-tang-shu/001-030/xin-tang-shu-016.md",
+      "status": "已修订"
+    },
+    "H143": {
+      "path": "base-data/history/xin-tang-shu/031-060/xin-tang-shu-043.md",
+      "status": "已修订"
+    },
+    "H144": {
+      "path": "base-data/history/xin-tang-shu/031-060/xin-tang-shu-048.md",
+      "status": "已修订"
+    },
+    "H145": {
+      "path": "base-data/history/xin-tang-shu/061-090/xin-tang-shu-062.md",
+      "status": "已修订"
+    },
+    "H146": {
+      "path": "base-data/history/xin-tang-shu/061-090/xin-tang-shu-065.md",
+      "status": "已修订"
+    },
+    "H147": {
+      "path": "base-data/history/xin-tang-shu/091-120/xin-tang-shu-115.md",
+      "status": "已修订"
+    },
+    "H148": {
+      "path": "base-data/history/xin-tang-shu/091-120/xin-tang-shu-115.md",
+      "status": "已修订"
+    },
+    "H149": {
+      "path": "base-data/history/xin-tang-shu/121-150/xin-tang-shu-138.md",
+      "status": "已修订"
+    },
+    "H150": {
+      "path": "base-data/history/xin-tang-shu/151-180/xin-tang-shu-153.md",
+      "status": "已修订"
+    },
+    "H151": {
+      "path": "base-data/history/xin-tang-shu/151-180/xin-tang-shu-153.md",
+      "status": "已修订"
+    },
+    "H152": {
+      "path": "base-data/history/xin-tang-shu/151-180/xin-tang-shu-168.md",
+      "status": "已修订"
+    },
+    "H153": {
+      "path": "base-data/history/xin-tang-shu/151-180/xin-tang-shu-180.md",
+      "status": "已修订"
+    },
+    "H154": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H155": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H156": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H157": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H158": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H159": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H160": {
+      "path": "base-data/history/xin-tang-shu/181-210/xin-tang-shu-203.md",
+      "status": "已修订"
+    },
+    "H161": {
+      "path": "base-data/history/yuan-shi/061-090/yuan-shi-063.md",
+      "status": "已修订"
+    },
+    "H162": {
+      "path": "base-data/history/yuan-shi/151-180/yuan-shi-159.md",
+      "status": "已修订"
+    },
+    "H163": {
+      "path": "base-data/history/yuan-shi/151-180/yuan-shi-159.md",
+      "status": "已修订"
+    },
+    "H164": {
+      "path": "base-data/history/zhi-zhai-shu-lu-jie-ti/001/0001.md",
+      "status": "已修订"
+    },
+    "H165": {
+      "path": "base-data/history/zhi-zhai-shu-lu-jie-ti/003/0002.md",
+      "status": "据引文补，存异"
+    },
+    "H166": {
+      "path": "base-data/history/zhi-zhai-shu-lu-jie-ti/004/0003.md",
+      "status": "已修订"
+    }
+  }
+}

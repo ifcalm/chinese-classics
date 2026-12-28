@@ -10,7 +10,7 @@ tocOpen: false
 ShowShareButtons: false
 ---
 
-舊唐書卷七十
+舊唐書卷六十六
 
 列傳第十六
 

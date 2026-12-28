@@ -236,6 +236,12 @@ export default {
       return new Response(null, { status: 204 })
     }
 
+    // 《文献通考》自序的独立卷题已并入正文，保留旧书签。
+    if (/^\/read\/history\/wen-xian-tong-kao\/002\/0001\/?$/.test(url.pathname)) {
+      url.pathname = '/read/history/wen-xian-tong-kao/002/0002'
+      return Response.redirect(url.toString(), 301)
+    }
+
     // 首页随机名句
     if (url.pathname === '/api/quotes/random' && req.method === 'GET') {
       return randomQuote(env)

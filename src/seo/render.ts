@@ -49,13 +49,36 @@ export function paragraphClass(bookId: string, block: string): string {
   return keepLines ? 'reader__text reader__text--lines' : 'reader__text'
 }
 
+/** 只识别完整等宽的史表，空格保留列位。残表仍按原文输出，避免错配。 */
+export function historyTable(block: string, bookId: string) {
+  if (!bookId.startsWith('history/') || !block.startsWith('|')) return null
+  const lines = block.split('\n')
+  if (lines.length < 2 || !lines.every(line => line.startsWith('|') && line.endsWith('|'))) return null
+  const rows = lines.map(line => line.slice(1, -1).split('|').map(cell => cell.trim()))
+  const width = rows[0].length
+  if (width < 2 || !rows.every(row => row.length === width)) return null
+  if (rows.length > 2 && rows[1].every(cell => /^-{3,}$/.test(cell))) {
+    return { header: rows[0], rows: rows.slice(2) }
+  }
+  // 《宋史》赤道、黄道过宫两表原无栏题。
+  if (bookId === 'history/song-shi' && width === 4 && rows.every(row => row[0].endsWith('度'))) {
+    return { header: null, rows }
+  }
+  return null
+}
+
 export function mdToHtml(md: string, bookId = ''): string {
   const blocks = splitBlocks(md)
   const out: string[] = []
   for (let i = 0; i < blocks.length; i++) {
     const b = blocks[i].trim()
     if (!b) continue
-    if (b.startsWith('```')) {
+    const table = historyTable(b, bookId)
+    if (table) {
+      const head = table.header ? `<thead><tr>${table.header.map(c => `<th scope="col">${escapeHtml(c)}</th>`).join('')}</tr></thead>` : ''
+      const body = table.rows.map(row => `<tr>${row.map(c => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('')
+      out.push(`<div class="reader__table" role="region" aria-label="表格" tabindex="0"><table>${head}<tbody>${body}</tbody></table></div>`)
+    } else if (b.startsWith('```')) {
       // 与 Reader 一致：闭合围栏后紧跟的余文(如「坤下坎上」)单独成段
       const m = /^```[a-z]*\n?([\s\S]*?)\n?```(?:\n([\s\S]*))?$/.exec(b)
       const pre = m ? m[1] : b.replace(/^```[a-z]*\n?/, '').replace(/```$/, '')
