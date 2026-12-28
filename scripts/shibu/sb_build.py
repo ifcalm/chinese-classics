@@ -120,7 +120,7 @@ BOOKS = [
       summary='唐杜佑撰，凡二百卷，中国第一部典章制度通史，分食货、选举、职官、礼、乐、兵、刑、州郡、边防九门。'),
  dict(root='base-data/history', slug='tong-zhi', title='通志', author='郑樵',
       dynasty='南宋', w=330, src='通志',
-      summary='南宋郑樵撰纪传体通史，二十略最为精粹，与《通典》《文献通考》并称「三通」。（维基文库只录得总序与十一卷，非全书）'),
+      summary='南宋郑樵撰纪传体通史，二十略最为精粹，与《通典》《文献通考》并称「三通」。本站收录总序和十卷正文，卷一百九十七原录仅有标题，未收。'),
  dict(root='base-data/history', slug='wen-xian-tong-kao', title='文献通考',
       author='马端临', dynasty='元', w=340, src='文獻通考',
       summary='元马端临撰，续杜佑《通典》而广其门类为二十四考，制度史之集大成。（维基文库录得一百六十二卷，全书三百四十八卷）'),
@@ -361,7 +361,7 @@ def section_of(raw):
         return ''
     t = QUOT.sub('', m.group(1))
     t = re.sub(r"\[\[[^\]|]*\|", '', t).replace('[[', '').replace(']]', '')
-    return t.strip()
+    return re.sub(r' *\{\{\*\|([^{}]+)\}\}', r'（\1）', t).strip()
 
 
 NOTESPAN = re.compile(C.NOTE_S + '.*?' + C.NOTE_E, re.S)
@@ -437,6 +437,9 @@ def write_book(b, pages, index):
            author=b['author'], dynasty=b['dynasty'], summary=b['summary']))
     nvol = npiece = nchar = nodd = nsimp = nskip = 0
     written = set()          # 本次产出的文件全路径，收尾据以剪除陈旧残留
+    # 帝纪按先后展示，既有目录编号及链接保持不变。
+    volume_weights = {'顯宗孝明皇帝紀': 1, '肅宗孝章皇帝紀': 2, '穆宗孝和皇帝紀': 3,
+             '孝殤皇帝紀': 4} if b['slug'] == 'dong-guan-han-ji' else {}
     for vi, p in enumerate(b['pages'], 1):
         raw = pages.get(p, '')
         if not raw or re.match(r'\s*#\s*(重定向|REDIRECT)', raw, re.I):
@@ -455,6 +458,10 @@ def write_book(b, pages, index):
         fb = (section_of(raw) if b.get('usesection') else '') or p.split('/')[-1]
         pieces = post(P.parse(txt, fb, b.get('maxlvl')),
                       b.get('drop', ()), b.get('retitle'))
+        if (b['slug'] == 'wen-xian-tong-kao' and len(pieces) >= 2
+                and pieces[0][2].strip() == '自序' and pieces[1][1] == '自序'):
+            j, title, body = pieces[1]
+            pieces = [(j, title, '自序\n\n' + body)] + pieces[2:]
         if not pieces:
             print('  ⚠ %s / %s 無正文' % (b['title'], p))
             nskip += 1
@@ -467,7 +474,8 @@ def write_book(b, pages, index):
         # 「潛書 / 上篇上 / …」這種以書名作卷名的怪目錄，故許其改標為「卷首」。
         # 卷題是本站自擬的導航標籤（校驗器不看 _index.md），非底本文字。
         open(vix, 'w', encoding='utf-8').write(
-            fm(title=b.get('vtitle', {}).get(p, p.split('/')[-1]), weight=vi))
+            fm(title=b.get('vtitle', {}).get(p, p.split('/')[-1]),
+               weight=volume_weights.get(p.split('/')[-1], vi)))
         written.add(vix)
         for j, pt, body in pieces:
             fp = os.path.join(vdir, '%04d.md' % j)

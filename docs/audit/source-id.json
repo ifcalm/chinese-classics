@@ -1,0 +1,2578 @@
+{
+ "history/shi-ji": {
+  "wikiName": "史記",
+  "wikiSubpages": 130,
+  "siteVolumes": 130,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/shi-ji/001-030/shi-ji-002.md",
+    "wikiPages": [
+     "史記/卷002"
+    ],
+    "siteHanzi": 3202,
+    "wikiHanzi": 4227,
+    "siteInWiki": 0.2763,
+    "wikiInSite": 0.2172,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 14,
+     "jiaokan": 2,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9846,
+     "timestamp": "2015-08-16T04:09:23Z"
+    }
+   },
+   {
+    "volume": 66,
+    "file": "history/shi-ji/061-090/shi-ji-066.md",
+    "wikiPages": [
+     "史記/卷066"
+    ],
+    "siteHanzi": 3200,
+    "wikiHanzi": 3247,
+    "siteInWiki": 0.9912,
+    "wikiInSite": 0.9806,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 129,
+    "file": "history/shi-ji/121-130/shi-ji-129.md",
+    "wikiPages": [
+     "史記/卷129"
+    ],
+    "siteHanzi": 4782,
+    "wikiHanzi": 4909,
+    "siteInWiki": 0.9648,
+    "wikiInSite": 0.9386,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9971,
+     "timestamp": "2015-09-21T00:45:44Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.7441,
+  "meanWikiInSite": 0.7121
+ },
+ "history/hou-han-shu": {
+  "wikiName": "後漢書",
+  "wikiSubpages": 131,
+  "siteVolumes": 120,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/hou-han-shu/001-030/hou-han-shu-002.md",
+    "wikiPages": [
+     "後漢書/卷2"
+    ],
+    "siteHanzi": 5328,
+    "wikiHanzi": 11125,
+    "siteInWiki": 0.6167,
+    "wikiInSite": 0.2888,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.996,
+     "timestamp": "2019-06-04T04:15:45Z"
+    }
+   },
+   {
+    "volume": 61,
+    "file": "history/hou-han-shu/061-090/hou-han-shu-061.md",
+    "wikiPages": [
+     "後漢書/卷61"
+    ],
+    "siteHanzi": 12407,
+    "wikiHanzi": 12071,
+    "siteInWiki": 0.9537,
+    "wikiInSite": 0.9797,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 2,
+     "jinjugai": 2,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 1,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9955,
+     "timestamp": "2019-06-13T04:24:04Z"
+    }
+   },
+   {
+    "volume": 119,
+    "file": "history/hou-han-shu/091-120/hou-han-shu-119.md",
+    "wikiPages": [
+     "後漢書/卷119"
+    ],
+    "siteHanzi": 2748,
+    "wikiHanzi": 2850,
+    "siteInWiki": 0.9082,
+    "wikiInSite": 0.8892,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2018-06-18T13:54:12Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.8262,
+  "meanWikiInSite": 0.7192
+ },
+ "history/wei-shu": {
+  "wikiName": "魏書",
+  "wikiSubpages": 131,
+  "siteVolumes": 114,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/wei-shu/001-030/wei-shu-002.md",
+    "wikiPages": [
+     "魏書/卷2"
+    ],
+    "siteHanzi": 10786,
+    "wikiHanzi": 10909,
+    "siteInWiki": 0.9545,
+    "wikiInSite": 0.9441,
+    "site": {
+     "noteNum": 14,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 2,
+     "zhonghua": 0,
+     "gongyuan": 19,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 15,
+     "jiaokan": 1,
+     "jinjugai": 2,
+     "zhonghua": 0,
+     "gongyuan": 19,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9747,
+     "timestamp": "2022-01-08T07:07:20Z"
+    }
+   },
+   {
+    "volume": 58,
+    "file": "history/wei-shu/031-060/wei-shu-058.md",
+    "wikiPages": [
+     "魏書/卷58"
+    ],
+    "siteHanzi": 11604,
+    "wikiHanzi": 11668,
+    "siteInWiki": 0.9783,
+    "wikiInSite": 0.9676,
+    "site": {
+     "noteNum": 10,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 11,
+     "jiaokan": 1,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 113,
+    "file": "history/wei-shu/091-114/wei-shu-113.md",
+    "wikiPages": [
+     "魏書/卷113"
+    ],
+    "siteHanzi": 12921,
+    "wikiHanzi": 12981,
+    "siteInWiki": 0.9381,
+    "wikiInSite": 0.934,
+    "site": {
+     "noteNum": 44,
+     "ref": 0,
+     "jiaokan": 2,
+     "jinjugai": 3,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 45,
+     "jiaokan": 2,
+     "jinjugai": 3,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9381,
+     "timestamp": "current"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.957,
+  "meanWikiInSite": 0.9486
+ },
+ "history/han-shu": {
+  "wikiName": "漢書",
+  "wikiSubpages": 112,
+  "siteVolumes": 100,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/han-shu/001-030/han-shu-002.md",
+    "wikiPages": [
+     "漢書/卷002"
+    ],
+    "siteHanzi": 834,
+    "wikiHanzi": 872,
+    "siteInWiki": 0.9407,
+    "wikiInSite": 0.8943,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2022-06-18T13:19:50Z"
+    }
+   },
+   {
+    "volume": 51,
+    "file": "history/han-shu/031-060/han-shu-051.md",
+    "wikiPages": [
+     "漢書/卷051"
+    ],
+    "siteHanzi": 8454,
+    "wikiHanzi": 16470,
+    "siteInWiki": 0.4416,
+    "wikiInSite": 0.2241,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-11-26T11:57:56Z"
+    }
+   },
+   {
+    "volume": 99,
+    "file": "history/han-shu/091-100/han-shu-099.md",
+    "wikiPages": [
+     "漢書/卷099上"
+    ],
+    "siteHanzi": 37683,
+    "wikiHanzi": 14420,
+    "siteInWiki": 0.3187,
+    "wikiInSite": 0.8305,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.3711,
+     "timestamp": "2016-11-26T15:50:53Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.567,
+  "meanWikiInSite": 0.6496
+ },
+ "history/san-guo-zhi": {
+  "wikiName": "三國志",
+  "wikiSubpages": 67,
+  "siteVolumes": 65,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/san-guo-zhi/001-030/san-guo-zhi-002.md",
+    "wikiPages": [
+     "三國志/卷02"
+    ],
+    "siteHanzi": 19290,
+    "wikiHanzi": 19433,
+    "siteInWiki": 0.9851,
+    "wikiInSite": 0.9766,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 33,
+    "file": "history/san-guo-zhi/031-060/san-guo-zhi-033.md",
+    "wikiPages": [
+     "三國志/卷33"
+    ],
+    "siteHanzi": 4548,
+    "wikiHanzi": 4607,
+    "siteInWiki": 0.9738,
+    "wikiInSite": 0.9559,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 64,
+    "file": "history/san-guo-zhi/061-065/san-guo-zhi-064.md",
+    "wikiPages": [
+     "三國志/卷64"
+    ],
+    "siteHanzi": 10907,
+    "wikiHanzi": 10972,
+    "siteInWiki": 0.9904,
+    "wikiInSite": 0.9847,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9831,
+  "meanWikiInSite": 0.9724
+ },
+ "history/jin-shu": {
+  "wikiName": "晉書",
+  "wikiSubpages": 130,
+  "siteVolumes": 130,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/jin-shu/001-030/jin-shu-002.md",
+    "wikiPages": [
+     "晉書/卷002"
+    ],
+    "siteHanzi": 8012,
+    "wikiHanzi": 8904,
+    "siteInWiki": 0.8133,
+    "wikiInSite": 0.7449,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 1
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 19,
+     "jiaokan": 2,
+     "jinjugai": 3,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9974,
+     "timestamp": "2016-10-03T14:58:17Z"
+    }
+   },
+   {
+    "volume": 66,
+    "file": "history/jin-shu/061-090/jin-shu-066.md",
+    "wikiPages": [
+     "晉書/卷066"
+    ],
+    "siteHanzi": 8590,
+    "wikiHanzi": 8643,
+    "siteInWiki": 0.9967,
+    "wikiInSite": 0.9911,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 129,
+    "file": "history/jin-shu/121-130/jin-shu-129.md",
+    "wikiPages": [
+     "晉書/卷129"
+    ],
+    "siteHanzi": 4556,
+    "wikiHanzi": 4608,
+    "siteInWiki": 0.9969,
+    "wikiInSite": 0.9848,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9356,
+  "meanWikiInSite": 0.9069
+ },
+ "history/song-shu": {
+  "wikiName": "宋書",
+  "wikiSubpages": 100,
+  "siteVolumes": 100,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/song-shu/001-030/song-shu-002.md",
+    "wikiPages": [
+     "宋書/卷2"
+    ],
+    "siteHanzi": 9707,
+    "wikiHanzi": 9775,
+    "siteInWiki": 0.9639,
+    "wikiInSite": 0.9556,
+    "site": {
+     "noteNum": 15,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 16,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9718,
+     "timestamp": "2022-12-17T04:59:59Z"
+    }
+   },
+   {
+    "volume": 51,
+    "file": "history/song-shu/031-060/song-shu-051.md",
+    "wikiPages": [
+     "宋書/卷51"
+    ],
+    "siteHanzi": 9359,
+    "wikiHanzi": 11205,
+    "siteInWiki": 0.5843,
+    "wikiInSite": 0.5041,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 36,
+     "jiaokan": 3,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-10-20T00:05:16Z"
+    }
+   },
+   {
+    "volume": 99,
+    "file": "history/song-shu/091-100/song-shu-099.md",
+    "wikiPages": [
+     "宋書/卷99"
+    ],
+    "siteHanzi": 7702,
+    "wikiHanzi": 8110,
+    "siteInWiki": 0.7325,
+    "wikiInSite": 0.6845,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 13,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-09-26T03:28:25Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.7602,
+  "meanWikiInSite": 0.7147
+ },
+ "history/nan-qi-shu": {
+  "wikiName": "南齊書",
+  "wikiSubpages": 62,
+  "siteVolumes": 59,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/nan-qi-shu/001-030/nan-qi-shu-002.md",
+    "wikiPages": [
+     "南齊書/卷2"
+    ],
+    "siteHanzi": 3692,
+    "wikiHanzi": 4328,
+    "siteInWiki": 0.673,
+    "wikiInSite": 0.5747,
+    "site": {
+     "noteNum": 1,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 13,
+     "jiaokan": 4,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-10-14T05:04:40Z"
+    }
+   },
+   {
+    "volume": 30,
+    "file": "history/nan-qi-shu/001-030/nan-qi-shu-030.md",
+    "wikiPages": [
+     "南齊書/卷30"
+    ],
+    "siteHanzi": 4547,
+    "wikiHanzi": 4614,
+    "siteInWiki": 0.9877,
+    "wikiInSite": 0.9757,
+    "site": {
+     "noteNum": 1,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 2
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 2,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 2
+    }
+   },
+   {
+    "volume": 58,
+    "file": "history/nan-qi-shu/031-059/nan-qi-shu-058.md",
+    "wikiPages": [
+     "南齊書/卷58"
+    ],
+    "siteHanzi": 4853,
+    "wikiHanzi": 5990,
+    "siteInWiki": 0.6358,
+    "wikiInSite": 0.5246,
+    "site": {
+     "noteNum": 1,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 28,
+     "jiaokan": 2,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9957,
+     "timestamp": "2018-09-21T10:10:06Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.7655,
+  "meanWikiInSite": 0.6917
+ },
+ "history/liang-shu": {
+  "wikiName": "梁書",
+  "wikiSubpages": 56,
+  "siteVolumes": 56,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/liang-shu/001-030/liang-shu-002.md",
+    "wikiPages": [
+     "梁書/卷02"
+    ],
+    "siteHanzi": 9513,
+    "wikiHanzi": 9634,
+    "siteInWiki": 0.9793,
+    "wikiInSite": 0.9694,
+    "site": {
+     "noteNum": 1,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 2,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 29,
+    "file": "history/liang-shu/001-030/liang-shu-029.md",
+    "wikiPages": [
+     "梁書/卷29"
+    ],
+    "siteHanzi": 4337,
+    "wikiHanzi": 4415,
+    "siteInWiki": 0.9855,
+    "wikiInSite": 0.9651,
+    "site": {
+     "noteNum": 1,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 2,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 55,
+    "file": "history/liang-shu/031-056/liang-shu-055.md",
+    "wikiPages": [
+     "梁書/卷55"
+    ],
+    "siteHanzi": 3131,
+    "wikiHanzi": 3203,
+    "siteInWiki": 0.9843,
+    "wikiInSite": 0.9672,
+    "site": {
+     "noteNum": 1,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 2,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.983,
+  "meanWikiInSite": 0.9672
+ },
+ "history/chen-shu": {
+  "wikiName": "陳書",
+  "wikiSubpages": 37,
+  "siteVolumes": 36,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/chen-shu/001-030/chen-shu-002.md",
+    "wikiPages": [
+     "陳書/卷2"
+    ],
+    "siteHanzi": 5055,
+    "wikiHanzi": 5090,
+    "siteInWiki": 0.9196,
+    "wikiInSite": 0.9157,
+    "site": {
+     "noteNum": 21,
+     "ref": 0,
+     "jiaokan": 5,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 1
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 22,
+     "jiaokan": 5,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 1
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9279,
+     "timestamp": "2017-08-05T15:29:54Z"
+    }
+   },
+   {
+    "volume": 19,
+    "file": "history/chen-shu/001-030/chen-shu-019.md",
+    "wikiPages": [
+     "陳書/卷19"
+    ],
+    "siteHanzi": 5507,
+    "wikiHanzi": 5545,
+    "siteInWiki": 0.9542,
+    "wikiInSite": 0.9456,
+    "site": {
+     "noteNum": 13,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 4
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 14,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 4
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9542,
+     "timestamp": "current"
+    }
+   },
+   {
+    "volume": 35,
+    "file": "history/chen-shu/031-036/chen-shu-035.md",
+    "wikiPages": [
+     "陳書/卷35"
+    ],
+    "siteHanzi": 6058,
+    "wikiHanzi": 6111,
+    "siteInWiki": 0.9537,
+    "wikiInSite": 0.9414,
+    "site": {
+     "noteNum": 14,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 3
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 15,
+     "jiaokan": 1,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 3
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9537,
+     "timestamp": "current"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9425,
+  "meanWikiInSite": 0.9342
+ },
+ "history/bei-qi-shu": {
+  "wikiName": "北齊書",
+  "wikiSubpages": 50,
+  "siteVolumes": 50,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/bei-qi-shu/001-030/bei-qi-shu-002.md",
+    "wikiPages": [
+     "北齊書/卷2"
+    ],
+    "siteHanzi": 5151,
+    "wikiHanzi": 5279,
+    "siteInWiki": 1.0,
+    "wikiInSite": 0.9761,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 26,
+    "file": "history/bei-qi-shu/001-030/bei-qi-shu-026.md",
+    "wikiPages": [
+     "北齊書/卷26"
+    ],
+    "siteHanzi": 1334,
+    "wikiHanzi": 1409,
+    "siteInWiki": 0.9842,
+    "wikiInSite": 0.935,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 49,
+    "file": "history/bei-qi-shu/031-050/bei-qi-shu-049.md",
+    "wikiPages": [
+     "北齊書/卷49"
+    ],
+    "siteHanzi": 2993,
+    "wikiHanzi": 3039,
+    "siteInWiki": 0.9578,
+    "wikiInSite": 0.9492,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 1,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2018-06-04T09:31:05Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9807,
+  "meanWikiInSite": 0.9534
+ },
+ "history/zhou-shu": {
+  "wikiName": "周書",
+  "wikiSubpages": 50,
+  "siteVolumes": 50,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/zhou-shu/001-030/zhou-shu-002.md",
+    "wikiPages": [
+     "周書/卷02"
+    ],
+    "siteHanzi": 6069,
+    "wikiHanzi": 8670,
+    "siteInWiki": 0.8661,
+    "wikiInSite": 0.6055,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 27,
+     "jiaokan": 1,
+     "jinjugai": 2,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2011-01-13T17:34:44Z"
+    }
+   },
+   {
+    "volume": 26,
+    "file": "history/zhou-shu/001-030/zhou-shu-026.md",
+    "wikiPages": [
+     "周書/卷26"
+    ],
+    "siteHanzi": 2406,
+    "wikiHanzi": 4517,
+    "siteInWiki": 0.7872,
+    "wikiInSite": 0.4208,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 24,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2011-01-14T16:04:25Z"
+    }
+   },
+   {
+    "volume": 49,
+    "file": "history/zhou-shu/031-050/zhou-shu-049.md",
+    "wikiPages": [
+     "周書/卷49"
+    ],
+    "siteHanzi": 6667,
+    "wikiHanzi": 9148,
+    "siteInWiki": 0.7886,
+    "wikiInSite": 0.5904,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 52,
+     "jiaokan": 0,
+     "jinjugai": 13,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2011-01-25T15:37:23Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.814,
+  "meanWikiInSite": 0.5389
+ },
+ "history/sui-shu": {
+  "wikiName": "隋書",
+  "wikiSubpages": 86,
+  "siteVolumes": 85,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/sui-shu/001-030/sui-shu-002.md",
+    "wikiPages": [
+     "隋書/卷02"
+    ],
+    "siteHanzi": 10525,
+    "wikiHanzi": 10629,
+    "siteInWiki": 0.9434,
+    "wikiInSite": 0.9328,
+    "site": {
+     "noteNum": 25,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 2,
+     "zhonghua": 0,
+     "gongyuan": 1,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 26,
+     "jiaokan": 1,
+     "jinjugai": 2,
+     "zhonghua": 0,
+     "gongyuan": 1,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9534,
+     "timestamp": "2019-05-13T16:43:07Z"
+    }
+   },
+   {
+    "volume": 43,
+    "file": "history/sui-shu/031-060/sui-shu-043.md",
+    "wikiPages": [
+     "隋書/卷43"
+    ],
+    "siteHanzi": 3030,
+    "wikiHanzi": 3058,
+    "siteInWiki": 0.9884,
+    "wikiInSite": 0.9817,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 84,
+    "file": "history/sui-shu/061-085/sui-shu-084.md",
+    "wikiPages": [
+     "隋書/卷84"
+    ],
+    "siteHanzi": 9614,
+    "wikiHanzi": 10069,
+    "siteInWiki": 0.6706,
+    "wikiInSite": 0.6347,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 21,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2018-05-28T06:56:06Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.8675,
+  "meanWikiInSite": 0.8497
+ },
+ "history/nan-shi": {
+  "wikiName": "南史",
+  "wikiSubpages": 80,
+  "siteVolumes": 80,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/nan-shi/001-030/nan-shi-002.md",
+    "wikiPages": [
+     "南史/卷02"
+    ],
+    "siteHanzi": 10635,
+    "wikiHanzi": 10666,
+    "siteInWiki": 0.9974,
+    "wikiInSite": 0.9941,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 41,
+    "file": "history/nan-shi/031-060/nan-shi-041.md",
+    "wikiPages": [
+     "南史/卷41"
+    ],
+    "siteHanzi": 7295,
+    "wikiHanzi": 7359,
+    "siteInWiki": 0.9904,
+    "wikiInSite": 0.9829,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 79,
+    "file": "history/nan-shi/061-080/nan-shi-079.md",
+    "wikiPages": [
+     "南史/卷79"
+    ],
+    "siteHanzi": 7268,
+    "wikiHanzi": 8419,
+    "siteInWiki": 0.9421,
+    "wikiInSite": 0.8175,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 41,
+     "jiaokan": 2,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9913,
+     "timestamp": "2016-09-22T08:46:40Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9766,
+  "meanWikiInSite": 0.9315
+ },
+ "history/bei-shi": {
+  "wikiName": "北史",
+  "wikiSubpages": 100,
+  "siteVolumes": 100,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/bei-shi/001-030/bei-shi-002.md",
+    "wikiPages": [
+     "北史/卷002"
+    ],
+    "siteHanzi": 12771,
+    "wikiHanzi": 12870,
+    "siteInWiki": 0.9973,
+    "wikiInSite": 0.9897,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 51,
+    "file": "history/bei-shi/031-060/bei-shi-051.md",
+    "wikiPages": [
+     "北史/卷051"
+    ],
+    "siteHanzi": 10292,
+    "wikiHanzi": 10346,
+    "siteInWiki": 0.9864,
+    "wikiInSite": 0.9797,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 99,
+    "file": "history/bei-shi/091-100/bei-shi-099.md",
+    "wikiPages": [
+     "北史/卷099"
+    ],
+    "siteHanzi": 9225,
+    "wikiHanzi": 9276,
+    "siteInWiki": 0.981,
+    "wikiInSite": 0.9758,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9882,
+  "meanWikiInSite": 0.9817
+ },
+ "history/jiu-tang-shu": {
+  "wikiName": "舊唐書",
+  "wikiSubpages": 216,
+  "siteVolumes": 200,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/jiu-tang-shu/001-030/jiu-tang-shu-002.md",
+    "wikiPages": [
+     "舊唐書/卷2"
+    ],
+    "siteHanzi": 7103,
+    "wikiHanzi": 7145,
+    "siteInWiki": 0.9231,
+    "wikiInSite": 0.9206,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 5
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2020-01-09T15:15:55Z"
+    }
+   },
+   {
+    "volume": 101,
+    "file": "history/jiu-tang-shu/091-120/jiu-tang-shu-101.md",
+    "wikiPages": [
+     "舊唐書/卷101"
+    ],
+    "siteHanzi": 11291,
+    "wikiHanzi": 11418,
+    "siteInWiki": 0.9901,
+    "wikiInSite": 0.9791,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 199,
+    "file": "history/jiu-tang-shu/181-200/jiu-tang-shu-199.md",
+    "wikiPages": [
+     "舊唐書/卷199上"
+    ],
+    "siteHanzi": 19333,
+    "wikiHanzi": 9880,
+    "siteInWiki": 0.5036,
+    "wikiInSite": 0.9851,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.5036,
+     "timestamp": "current"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.8056,
+  "meanWikiInSite": 0.9616
+ },
+ "history/xin-tang-shu": {
+  "wikiName": "新唐書",
+  "wikiSubpages": 250,
+  "siteVolumes": 225,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/xin-tang-shu/001-030/xin-tang-shu-002.md",
+    "wikiPages": [
+     "新唐書/卷002"
+    ],
+    "siteHanzi": 7931,
+    "wikiHanzi": 8052,
+    "siteInWiki": 0.9364,
+    "wikiInSite": 0.9252,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 2,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2019-07-17T09:27:42Z"
+    }
+   },
+   {
+    "volume": 113,
+    "file": "history/xin-tang-shu/091-120/xin-tang-shu-113.md",
+    "wikiPages": [
+     "新唐書/卷113"
+    ],
+    "siteHanzi": 3951,
+    "wikiHanzi": 4124,
+    "siteInWiki": 0.9591,
+    "wikiInSite": 0.9218,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9947,
+     "timestamp": "2016-07-14T10:47:00Z"
+    }
+   },
+   {
+    "volume": 224,
+    "file": "history/xin-tang-shu/211-225/xin-tang-shu-224.md",
+    "wikiPages": [
+     "新唐書/卷224下"
+    ],
+    "siteHanzi": 18818,
+    "wikiHanzi": 10325,
+    "siteInWiki": 0.5415,
+    "wikiInSite": 0.9864,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.5415,
+     "timestamp": "current"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.8123,
+  "meanWikiInSite": 0.9445
+ },
+ "history/jiu-wu-dai-shi": {
+  "wikiName": "舊五代史",
+  "wikiSubpages": 151,
+  "siteVolumes": 150,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/jiu-wu-dai-shi/001-030/jiu-wu-dai-shi-002.md",
+    "wikiPages": [
+     "舊五代史/卷2"
+    ],
+    "siteHanzi": 6388,
+    "wikiHanzi": 6448,
+    "siteInWiki": 0.9912,
+    "wikiInSite": 0.9826,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 76,
+    "file": "history/jiu-wu-dai-shi/061-090/jiu-wu-dai-shi-076.md",
+    "wikiPages": [
+     "舊五代史/卷76"
+    ],
+    "siteHanzi": 8401,
+    "wikiHanzi": 8432,
+    "siteInWiki": 0.9983,
+    "wikiInSite": 0.995,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 149,
+    "file": "history/jiu-wu-dai-shi/121-150/jiu-wu-dai-shi-149.md",
+    "wikiPages": [
+     "舊五代史/卷149"
+    ],
+    "siteHanzi": 7449,
+    "wikiHanzi": 7488,
+    "siteInWiki": 0.9981,
+    "wikiInSite": 0.9925,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9959,
+  "meanWikiInSite": 0.99
+ },
+ "history/xin-wu-dai-shi": {
+  "wikiName": "新五代史",
+  "wikiSubpages": 74,
+  "siteVolumes": 74,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/xin-wu-dai-shi/001-030/xin-wu-dai-shi-002.md",
+    "wikiPages": [
+     "新五代史/卷02"
+    ],
+    "siteHanzi": 1943,
+    "wikiHanzi": 3010,
+    "siteInWiki": 0.0578,
+    "wikiInSite": 0.042,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 1,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-09-23T02:37:25Z"
+    }
+   },
+   {
+    "volume": 38,
+    "file": "history/xin-wu-dai-shi/031-060/xin-wu-dai-shi-038.md",
+    "wikiPages": [
+     "新五代史/卷38"
+    ],
+    "siteHanzi": 2429,
+    "wikiHanzi": 2461,
+    "siteInWiki": 0.9971,
+    "wikiInSite": 0.9829,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 73,
+    "file": "history/xin-wu-dai-shi/061-074/xin-wu-dai-shi-073.md",
+    "wikiPages": [
+     "新五代史/卷73"
+    ],
+    "siteHanzi": 3531,
+    "wikiHanzi": 3622,
+    "siteInWiki": 0.9384,
+    "wikiInSite": 0.9109,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 1,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-10-15T14:23:52Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.6644,
+  "meanWikiInSite": 0.6453
+ },
+ "history/song-shi": {
+  "wikiName": "宋史",
+  "wikiSubpages": 500,
+  "siteVolumes": 496,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/song-shi/001-030/song-shi-002.md",
+    "wikiPages": [
+     "宋史/卷002"
+    ],
+    "siteHanzi": 4714,
+    "wikiHanzi": 4771,
+    "siteInWiki": 0.9881,
+    "wikiInSite": 0.975,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 249,
+    "file": "history/song-shi/241-270/song-shi-249.md",
+    "wikiPages": [
+     "宋史/卷249"
+    ],
+    "siteHanzi": 6306,
+    "wikiHanzi": 6357,
+    "siteInWiki": 0.9967,
+    "wikiInSite": 0.989,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 495,
+    "file": "history/song-shi/481-496/song-shi-495.md",
+    "wikiPages": [
+     "宋史/卷495"
+    ],
+    "siteHanzi": 7353,
+    "wikiHanzi": 7657,
+    "siteInWiki": 0.8656,
+    "wikiInSite": 0.8271,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 8,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.999,
+     "timestamp": "2018-06-04T15:22:58Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9501,
+  "meanWikiInSite": 0.9304
+ },
+ "history/liao-shi": {
+  "wikiName": "遼史",
+  "wikiSubpages": 117,
+  "siteVolumes": 116,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/liao-shi/001-030/liao-shi-002.md",
+    "wikiPages": [
+     "遼史/卷2"
+    ],
+    "siteHanzi": 3400,
+    "wikiHanzi": 3511,
+    "siteInWiki": 0.7355,
+    "wikiInSite": 0.6926,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 6,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-10-01T07:27:27Z"
+    }
+   },
+   {
+    "volume": 59,
+    "file": "history/liao-shi/031-060/liao-shi-059.md",
+    "wikiPages": [
+     "遼史/卷59"
+    ],
+    "siteHanzi": 1573,
+    "wikiHanzi": 1962,
+    "siteInWiki": 0.7143,
+    "wikiInSite": 0.5935,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 12,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-10-01T07:41:13Z"
+    }
+   },
+   {
+    "volume": 115,
+    "file": "history/liao-shi/091-116/liao-shi-115.md",
+    "wikiPages": [
+     "遼史/卷115"
+    ],
+    "siteHanzi": 4395,
+    "wikiHanzi": 5358,
+    "siteInWiki": 0.7687,
+    "wikiInSite": 0.6417,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 1,
+     "pua": 1
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 25,
+     "jiaokan": 2,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 1,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2017-06-24T13:29:16Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.7395,
+  "meanWikiInSite": 0.6426
+ },
+ "history/jin-shi": {
+  "wikiName": "金史",
+  "wikiSubpages": 136,
+  "siteVolumes": 135,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/jin-shi/001-030/jin-shi-002.md",
+    "wikiPages": [
+     "金史/卷2"
+    ],
+    "siteHanzi": 9612,
+    "wikiHanzi": 9637,
+    "siteInWiki": 0.9978,
+    "wikiInSite": 0.9949,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 68,
+    "file": "history/jin-shi/061-090/jin-shi-068.md",
+    "wikiPages": [
+     "金史/卷68"
+    ],
+    "siteHanzi": 3760,
+    "wikiHanzi": 3779,
+    "siteInWiki": 0.9944,
+    "wikiInSite": 0.9889,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 134,
+    "file": "history/jin-shi/121-135/jin-shi-134.md",
+    "wikiPages": [
+     "金史/卷134"
+    ],
+    "siteHanzi": 5211,
+    "wikiHanzi": 5999,
+    "siteInWiki": 0.7887,
+    "wikiInSite": 0.6924,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 15,
+     "jiaokan": 1,
+     "jinjugai": 11,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2018-06-21T02:01:27Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.927,
+  "meanWikiInSite": 0.8921
+ },
+ "history/yuan-shi": {
+  "wikiName": "元史",
+  "wikiSubpages": 211,
+  "siteVolumes": 210,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/yuan-shi/001-030/yuan-shi-002.md",
+    "wikiPages": [
+     "元史/卷002"
+    ],
+    "siteHanzi": 3255,
+    "wikiHanzi": 3682,
+    "siteInWiki": 0.7909,
+    "wikiInSite": 0.701,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 10,
+     "jiaokan": 1,
+     "jinjugai": 1,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-09-30T15:03:40Z"
+    }
+   },
+   {
+    "volume": 106,
+    "file": "history/yuan-shi/091-120/yuan-shi-106.md",
+    "wikiPages": [
+     "元史/卷106"
+    ],
+    "siteHanzi": 1633,
+    "wikiHanzi": 2417,
+    "siteInWiki": 0.5411,
+    "wikiInSite": 0.3994,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 19,
+     "jiaokan": 7,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-09-30T15:27:13Z"
+    }
+   },
+   {
+    "volume": 209,
+    "file": "history/yuan-shi/181-210/yuan-shi-209.md",
+    "wikiPages": [
+     "元史/卷209"
+    ],
+    "siteHanzi": 8616,
+    "wikiHanzi": 9066,
+    "siteInWiki": 0.9341,
+    "wikiInSite": 0.8903,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 3
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 10,
+     "jiaokan": 2,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2016-09-30T15:48:57Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.7554,
+  "meanWikiInSite": 0.6636
+ },
+ "history/ming-shi": {
+  "wikiName": "明史",
+  "wikiSubpages": 332,
+  "siteVolumes": 332,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/ming-shi/001-030/ming-shi-002.md",
+    "wikiPages": [
+     "明史/卷2"
+    ],
+    "siteHanzi": 7187,
+    "wikiHanzi": 7842,
+    "siteInWiki": 0.8723,
+    "wikiInSite": 0.8059,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 9,
+     "jiaokan": 1,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2018-10-15T01:51:07Z"
+    }
+   },
+   {
+    "volume": 167,
+    "file": "history/ming-shi/151-180/ming-shi-167.md",
+    "wikiPages": [
+     "明史/卷167"
+    ],
+    "siteHanzi": 4099,
+    "wikiHanzi": 4179,
+    "siteInWiki": 0.9932,
+    "wikiInSite": 0.9715,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 331,
+    "file": "history/ming-shi/331-332/ming-shi-331.md",
+    "wikiPages": [
+     "明史/卷331"
+    ],
+    "siteHanzi": 10142,
+    "wikiHanzi": 10178,
+    "siteInWiki": 0.9544,
+    "wikiInSite": 0.9484,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 7
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 0,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 1.0,
+     "timestamp": "2018-05-29T06:51:30Z"
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.94,
+  "meanWikiInSite": 0.9086
+ },
+ "history/zi-zhi-tong-jian": {
+  "wikiName": "資治通鑑",
+  "wikiSubpages": 295,
+  "siteVolumes": 294,
+  "samples": [
+   {
+    "volume": 2,
+    "file": "history/zi-zhi-tong-jian/001-030/zi-zhi-tong-jian-002.md",
+    "wikiPages": [
+     "資治通鑑/卷002"
+    ],
+    "siteHanzi": 8235,
+    "wikiHanzi": 9803,
+    "siteInWiki": 0.9438,
+    "wikiInSite": 0.793,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 41,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 54,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 41,
+     "pua": 0
+    },
+    "bestRevision": {
+     "siteInWiki": 0.9438,
+     "timestamp": "current"
+    }
+   },
+   {
+    "volume": 148,
+    "file": "history/zi-zhi-tong-jian/121-150/zi-zhi-tong-jian-148.md",
+    "wikiPages": [
+     "資治通鑑/卷148"
+    ],
+    "siteHanzi": 9275,
+    "wikiHanzi": 9329,
+    "siteInWiki": 0.9992,
+    "wikiInSite": 0.9932,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 4,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 4,
+     "pua": 0
+    }
+   },
+   {
+    "volume": 293,
+    "file": "history/zi-zhi-tong-jian/271-294/zi-zhi-tong-jian-293.md",
+    "wikiPages": [
+     "資治通鑑/卷293"
+    ],
+    "siteHanzi": 8884,
+    "wikiHanzi": 8939,
+    "siteInWiki": 0.9992,
+    "wikiInSite": 0.9929,
+    "site": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 2,
+     "pua": 0
+    },
+    "wiki": {
+     "noteNum": 0,
+     "ref": 0,
+     "jiaokan": 0,
+     "jinjugai": 0,
+     "zhonghua": 0,
+     "gongyuan": 2,
+     "pua": 0
+    }
+   }
+  ],
+  "meanSiteInWiki": 0.9807,
+  "meanWikiInSite": 0.9264
+ }
+}

@@ -1,0 +1,188 @@
+{
+  "generatedAt": "2026-10-15T15:39:05Z",
+  "categories": [
+    {
+      "id": "confucius",
+      "name": "经部",
+      "books": 16,
+      "chapters": 583
+    },
+    {
+      "id": "buddha",
+      "name": "佛学",
+      "books": 359,
+      "chapters": 4165
+    },
+    {
+      "id": "taoism",
+      "name": "道家",
+      "books": 83,
+      "chapters": 3222
+    },
+    {
+      "id": "medicine",
+      "name": "医家",
+      "books": 18,
+      "chapters": 481
+    },
+    {
+      "id": "history",
+      "name": "史部",
+      "books": 48,
+      "chapters": 7766
+    },
+    {
+      "id": "literature",
+      "name": "集部",
+      "books": 155,
+      "chapters": 89211
+    },
+    {
+      "id": "masters",
+      "name": "子部",
+      "books": 68,
+      "chapters": 3921
+    },
+    {
+      "id": "biji",
+      "name": "笔记",
+      "books": 12,
+      "chapters": 495
+    },
+    {
+      "id": "mythology",
+      "name": "神话",
+      "books": 9,
+      "chapters": 598
+    },
+    {
+      "id": "xiaoshuo",
+      "name": "小说",
+      "books": 26,
+      "chapters": 1971
+    },
+    {
+      "id": "butterfly",
+      "name": "庄子",
+      "books": 1,
+      "chapters": 33
+    },
+    {
+      "id": "mengxue",
+      "name": "蒙学",
+      "books": 9,
+      "chapters": 9
+    },
+    {
+      "id": "xiaoxue",
+      "name": "小学",
+      "books": 5,
+      "chapters": 84
+    },
+    {
+      "id": "shushu",
+      "name": "术数",
+      "books": 27,
+      "chapters": 1180
+    },
+    {
+      "id": "keji",
+      "name": "科技",
+      "books": 28,
+      "chapters": 1845
+    },
+    {
+      "id": "yishu",
+      "name": "艺术",
+      "books": 27,
+      "chapters": 935
+    }
+  ],
+  "bookCount": 891,
+  "catalogChapterCount": 116499,
+  "sourceTextFiles": 116499,
+  "sourceIndexFiles": 3821,
+  "sourceBodyChars": {
+    "literature": 12313876,
+    "mengxue": 63175,
+    "shushu": 1827758,
+    "buddha": 44152214,
+    "masters": 7043860,
+    "xiaoshuo": 13182967,
+    "history": 43645901,
+    "medicine": 3618523,
+    "taoism": 2712429,
+    "mythology": 2748552,
+    "yishu": 726043,
+    "xiaoxue": 296543,
+    "biji": 1683195,
+    "confucius": 884825,
+    "keji": 1223674,
+    "butterfly": 81949
+  },
+  "problems": [],
+  "unindexedSource": [],
+  "missingSource": [],
+  "missingDistText": [],
+  "empty": [
+    "base-data/shushu/xiangshu/liu-zhuang-xiang-fa/001/0102.md",
+    "base-data/history/nian-er-shi-zha-ji/023/0010.md",
+    "base-data/history/nian-er-shi-zha-ji/021/0005.md"
+  ],
+  "noFrontmatter": [],
+  "replacementCharsByCategory": {
+    "literature": 6,
+    "mengxue": 0,
+    "shushu": 0,
+    "buddha": 0,
+    "masters": 0,
+    "xiaoshuo": 0,
+    "history": 87,
+    "medicine": 0,
+    "taoism": 1,
+    "mythology": 0,
+    "yishu": 1,
+    "xiaoxue": 0,
+    "biji": 0,
+    "confucius": 0,
+    "keji": 0,
+    "butterfly": 0
+  },
+  "KTByCategory": {
+    "literature": 0,
+    "mengxue": 0,
+    "shushu": 0,
+    "buddha": 0,
+    "masters": 0,
+    "xiaoshuo": 0,
+    "history": 0,
+    "medicine": 445,
+    "taoism": 0,
+    "mythology": 0,
+    "yishu": 0,
+    "xiaoxue": 0,
+    "biji": 0,
+    "confucius": 0,
+    "keji": 0,
+    "butterfly": 0
+  },
+  "metadata": {
+    "author": 273,
+    "dynasty": 273,
+    "summary": 889
+  },
+  "sameTitle": {},
+  "checkedAt": "2026-10-24",
+  "scope": "Local base-data, dist-content catalog/book trees and referenced output file existence. No full source/output byte comparison or live R2 audit.",
+  "semanticDuplicates": [
+    {
+      "books": [
+        "taoism/classics/tongxuan-zhenjing",
+        "masters/wen-zi"
+      ],
+      "normalization": "Remove frontmatter, body Markdown heading lines, and whitespace; preserve all other characters including punctuation. Concatenate 文子 in relative-path order.",
+      "equal": true,
+      "normalizedChars": 47743
+    }
+  ]
+}

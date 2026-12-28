@@ -1,0 +1,312 @@
+{
+ "_readme": {
+  "notes": "人工结论，按书 id 覆盖台账同名字段（source / secondWitness / scope / tier / auditStatus / notes 等）。build-ledger.py 重跑时并入。只写查实的，不写推测。 sourceBasis=log 表示据 docs/collation-log.md 或当时的收录记录所载，非本轮复核查实。 sourceBasis=audit 表示本轮复核比对查实。"
+ },
+ "history/tong-zhi": {
+  "scope": "非全本",
+  "notes": "总序加十一卷，原书二百卷（known-issues §18）。"
+ },
+ "history/wen-xian-tong-kao": {
+  "scope": "非全本",
+  "notes": "实录一百六十二卷，原书三百四十八卷（known-issues §18）。"
+ },
+ "history/dong-guan-han-ji": {
+  "scope": "非全本",
+  "notes": "仅明、章、和、殇四帝纪。"
+ },
+ "shushu/xiangshu/shen-xiang-quan-bian": {
+  "scope": "非全本",
+  "notes": "殆知阁本约当通行十二卷本的前四卷（known-issues §25a）。"
+ },
+ "shushu/xiangshu/liu-zhuang-xiang-fa": {
+  "auditStatus": "in_progress",
+  "secondWitness": "识典古籍 NA09051《新刻袁柳庄先生秘传相法》卷上",
+  "notes": "据明刻本辨明问答边界，已将 001/0103.md 尾部的「凡武将」答语逐字移回 001/0102.md。字形复核仍待续。"
+ },
+ "history/nian-er-shi-zha-ji": {
+  "auditStatus": "in_progress",
+  "secondWitness": "维基文库《廿二史劄记》卷二十、二十二及超星《廿二史札记》印本文本",
+  "notes": "已恢复 021/0005.md、023/0010.md 的原篇题「方镇兵出境即仰度支供馈」「一军中有五帝」，并将原字段中的整段文字逐字移回正文。"
+ },
+ "buddha/jingzang/bore/da-bore": {
+  "auditStatus": "in_progress",
+  "secondWitness": "CBETA《大正新脩大藏经》T0220，T05–T07",
+  "scope": "非全本",
+  "notes": "卷次 1–600 齐备。对照 CBETA XML 的 14 段偈颂全部未录，分布在卷 572、573、576、577。站内采集源待考，其余异文待核。"
+ },
+ "literature/wen-xuan": {
+  "source": "维基文库·《昭明文选》",
+  "sourceBasis": "audit",
+  "auditStatus": "in_progress",
+  "scope": "序及正文六十卷（附唐注，含六臣注系统文字，删考异校记）",
+  "notes": "抓取脚本及收录记录确认录入源为维基《昭明文选》。卷十《西征赋》有 77 个 U+0002 且正文、夹注界线混乱。传本细节与精确修订待影像抽校。"
+ },
+ "literature/yuan-qu": {
+  "source": "chinese-poetry·元曲/yuanqu.json",
+  "sourceBasis": "audit",
+  "auditStatus": "in_progress",
+  "scope": "辑录",
+  "notes": "233 个作者或作品组、10,913 条逐条匹配上游篇题和汉字流。上游另有 143 条空记录及 1 条纯标点记录。独立选本与曲牌、换行的复核继续进行。"
+ },
+ "buddha/zongpai/chan/jing-de-chuan-deng-lu": {
+  "secondWitness": "《景德传灯录》四部丛刊本卷第十四及 CBETA T2076",
+  "scope": "非全本",
+  "notes": "本地 013、015 之间没有卷十四。四部丛刊本和大正藏均有本卷；待查本书录入源及其余卷是否有错配。"
+ },
+ "literature/liu-he-dong-ji": {
+  "secondWitness": "维基文库《柳河东全集》目录及中华书局聚珍仿宋版第八册",
+  "notes": "源目录文件 032.md 实标卷三十三，卷三十二待用集注本篇目核对。"
+ },
+ "taoism/classics/daojiao-yishu": {
+  "secondWitness": "道教文化中心《道藏综合索引》第 1120 号",
+  "scope": "传世残本",
+  "notes": "原书十卷，卷六及卷五部分篇目在传本已佚。"
+ },
+ "taoism/yunji-qiqian": {
+  "notes": "既有探针所报卷二十六、二十八在 26.md、28.md 均有。缺号源于卷号与部名连续排写。"
+ },
+ "masters/zhu-zi-yu-lei": {
+  "notes": "卷 63 篇题跳过第五、七、十五章的结构与维基文库页面一致；是否并入相邻章或上游缺文待对校。"
+ },
+ "taoism/classics/tongxuan-zhenjing": {
+  "notes": "与子部《文子》（masters/wen-zi）正文逐字相同（47,743 字符，连标点），同书重复收录，待定主入口（2026-10-24 盘点）。"
+ },
+ "masters/wen-zi": {
+  "notes": "与道家《通玄真经》（taoism/classics/tongxuan-zhenjing）正文逐字相同，同书重复收录，待定主入口（2026-10-24 盘点）。"
+ },
+ "masters/li-wei-gong-wen-dui": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/liu-tao": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/san-lue": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/si-ma-fa": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/wei-liao-zi": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/wu-zi": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/xiao-chuang-you-ji": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/xin-xin-ming": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/wu-men-guan": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/chuan-xin-fa-yao": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/lin-ji-lu": {
+  "source": "维基文库",
+  "sourceBasis": "log"
+ },
+ "masters/liao-fan-si-xun": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "masters/lun-heng": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/jing-de-chuan-deng-lu": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/wu-deng-hui-yuan": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/bi-yan-lu": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/yong-jia-zheng-dao-ge": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "buddha/zongpai/chan/shi-niu-tu-song": {
+  "source": "殆知阁",
+  "sourceBasis": "log",
+  "notes": "殆知阁佛藏·续藏经·诸宗著述部。"
+ },
+ "literature/tao-yuan-ming-ji": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "literature/luan-cheng-ji": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "literature/yuan-feng-lei-gao": {
+  "source": "殆知阁",
+  "sourceBasis": "log"
+ },
+ "literature/cao-cao-shi-ji": {
+  "source": "chinese-poetry",
+  "sourceBasis": "log"
+ },
+ "literature/qian-jia-shi": {
+  "source": "chinese-poetry",
+  "sourceBasis": "log"
+ },
+ "literature/na-lan-ci": {
+  "source": "chinese-poetry",
+  "sourceBasis": "log"
+ },
+ "shushu/mingli/san-ming-tong-hui": {
+  "source": "四库全书本",
+  "sourceBasis": "log",
+  "notes": "弃维基节录本取四库本白文，句读系本站所加（scripts/sanming-c*-punct.md，CI 基线锁定）。"
+ },
+ "mythology/zhiguai/you-ming-wen-da-lu": {
+  "source": "善书网",
+  "sourceBasis": "log",
+  "notes": "民国口述，用户拍板的特例收录。"
+ },
+ "history/shi-ji": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 98% / 99% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/hou-han-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/wei-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 97% / 98% / 94%，见 docs/audit/source-id-history.md。"
+ },
+ "history/han-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "auditStatus": "in_progress",
+  "secondWitness": "维基文库现行《汉书》及识典古籍所收毛氏本、四库本",
+  "scope": "非全本",
+  "notes": "卷号 1–100 均有。卷 13–18 七处显式缺表，卷 19、20 亦缺现行维基页面所见表体。卷 99 含上、中、下三个分节；逐表逐卷对校待续。"
+ },
+ "history/san-guo-zhi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 99% / 97% / 99%，见 docs/audit/source-id-history.md。"
+ },
+ "history/jin-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/song-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 97% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/nan-qi-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/liang-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 98% / 99% / 98%，见 docs/audit/source-id-history.md。"
+ },
+ "history/chen-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 93% / 95% / 95%，见 docs/audit/source-id-history.md。"
+ },
+ "history/bei-qi-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 98% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/zhou-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/sui-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 95% / 99% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/nan-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 99%，见 docs/audit/source-id-history.md。"
+ },
+ "history/bei-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 98%，见 docs/audit/source-id-history.md。"
+ },
+ "history/jiu-tang-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 50%，见 docs/audit/source-id-history.md。"
+ },
+ "history/xin-tang-shu": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 54%，见 docs/audit/source-id-history.md。"
+ },
+ "history/jiu-wu-dai-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 99% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/xin-wu-dai-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/song-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 99% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/liao-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/jin-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/yuan-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/ming-shi": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 100% / 99% / 100%，见 docs/audit/source-id-history.md。"
+ },
+ "history/zi-zhi-tong-jian": {
+  "source": "维基文库·旧快照",
+  "sourceBasis": "audit",
+  "notes": "2026-11-11 鉴别：样卷与维基文库历史版本的十连字包含度 94% / 100% / 100%，见 docs/audit/source-id-history.md。"
+ }
+}

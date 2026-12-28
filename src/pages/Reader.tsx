@@ -5,7 +5,7 @@ import type { BookDetail, BookText } from '../data/types'
 import { useTheme } from '../theme/ThemeProvider'
 import { ChevronLeftIcon } from '../components/Icons'
 import Footer from '../components/Footer'
-import { isVerse, paragraphClass, splitBlocks } from '../seo/render'
+import { historyTable, isVerse, paragraphClass, splitBlocks } from '../seo/render'
 import { chapterCrumb, chapterDisplayTitle, chapterPageTitle, SITE_TITLE } from '../seo/meta'
 
 const FONT_MIN = 16
@@ -18,7 +18,21 @@ function renderText(md: string, bookId: string) {
   for (let i = 0; i < blocks.length; i++) {
     const b = blocks[i].trim()
     if (!b) continue
-    if (b.startsWith('```')) {
+    const table = historyTable(b, bookId)
+    if (table) {
+      out.push(
+        <div key={i} className="reader__table" role="region" aria-label="表格" tabIndex={0}>
+          <table>
+            {table.header && <thead><tr>{table.header.map((cell, j) => <th key={j} scope="col">{cell}</th>)}</tr></thead>}
+            <tbody>
+              {table.rows.map((row, k) => (
+                <tr key={k}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+    } else if (b.startsWith('```')) {
       // 易经卦象等处，闭合围栏后紧跟正文(如「坤下坎上」)且源本无空行相隔，与围栏同属一段。
       // 故显式切出围栏内容与其后余文；不可只剥段尾围栏(段尾是余文，围栏会漏出且余文被吞进 pre)。
       const m = /^```[a-z]*\n?([\s\S]*?)\n?```(?:\n([\s\S]*))?$/.exec(b)
