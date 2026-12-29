@@ -3639,10 +3639,10 @@
   "history/ming-shi": {
    "emptyFiles": 0,
    "files": 332,
-   "hanzi": 2892914,
-   "hanziHash": "8f653d3b12c95f5d06c4629e9bd47a1e",
+   "hanzi": 2892925,
+   "hanziHash": "bccc464ed4c4552342749ecf44ef6ef4",
    "path": "history/ming-shi",
-   "rawHash": "37f26aabaf8fd6bc7024d4525d351dde",
+   "rawHash": "16b494be3ba1ca9a970b3e51282fe68a",
    "titlesHash": "c622875924757ef55271d8914c6c52dd"
   },
   "history/ming-shi-ji-shi-ben-mo": {
@@ -3828,10 +3828,10 @@
   "history/xin-tang-shu": {
    "emptyFiles": 0,
    "files": 225,
-   "hanzi": 1786019,
-   "hanziHash": "2843c86183d6acd9fc1d7f99b25aa8f1",
+   "hanzi": 1786044,
+   "hanziHash": "bf8b40b1ca11148d1a3b7cf0bc7560f0",
    "path": "history/xin-tang-shu",
-   "rawHash": "1462d8ff6b4c12215481860197660bb6",
+   "rawHash": "6f38dd214173ab92e3fe387239a311c0",
    "titlesHash": "17aed7a9ca9793a5a4d253fa69a7e026"
   },
   "history/xin-wu-dai-shi": {
@@ -3864,10 +3864,10 @@
   "history/yuan-shi": {
    "emptyFiles": 0,
    "files": 210,
-   "hanzi": 1621532,
-   "hanziHash": "97dd63ec0b10073b90b7ec687b968aef",
+   "hanzi": 1621574,
+   "hanziHash": "0163ca90029552f452a01ff090ccaf3f",
    "path": "history/yuan-shi",
-   "rawHash": "85b00b0c90696dd6bf70fc51c22b5f9e",
+   "rawHash": "923cb5eda42857de0a2497529ba07f9b",
    "titlesHash": "bb8c57f0106a84e137f7d8b97cc5edf7"
   },
   "history/yue-jue-shu": {
@@ -8024,6 +8024,6 @@
  "totals": {
   "books": 891,
   "files": 116498,
-  "hanzi": 108778918
+  "hanzi": 108778996
  }
 }
