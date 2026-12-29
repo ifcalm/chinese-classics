@@ -3558,10 +3558,10 @@
   "history/hua-yang-guo-zhi": {
    "emptyFiles": 0,
    "files": 12,
-   "hanzi": 111636,
-   "hanziHash": "566fb57e4c9bc91c255c6a6c51f95401",
+   "hanzi": 111653,
+   "hanziHash": "7c7c142c9272820f24e54026e17f9c3c",
    "path": "history/hua-yang-guo-zhi",
-   "rawHash": "4522b5526f540101295e5ddfab44709e",
+   "rawHash": "4b2673a6f17e9bbe531a98501c24b648",
    "titlesHash": "eeb3d5422317167fc54fa5344195bd09"
   },
   "history/jin-shi": {
@@ -3585,10 +3585,10 @@
   "history/jiu-tang-shu": {
    "emptyFiles": 0,
    "files": 200,
-   "hanzi": 1969814,
-   "hanziHash": "3674b9c939a4d1ba25f1263c65b7cbc2",
+   "hanzi": 1969840,
+   "hanziHash": "e2bba704da89bcc23bc2b672f5769e7b",
    "path": "history/jiu-tang-shu",
-   "rawHash": "c3aeb689618ec8ccbcc23bb54e030b40",
+   "rawHash": "063c4a1d9081ab46236d2ca231c4fb51",
    "titlesHash": "fe48c1d99621e6d0c5391c4b1e851bce"
   },
   "history/jiu-wu-dai-shi": {
@@ -3675,10 +3675,10 @@
   "history/nian-er-shi-zha-ji": {
    "emptyFiles": 0,
    "files": 583,
-   "hanzi": 391887,
-   "hanziHash": "0b86be586d1194d98d6661335c93510f",
+   "hanzi": 391934,
+   "hanziHash": "a1e7d8b6147c2e978b3568724d4bf057",
    "path": "history/nian-er-shi-zha-ji",
-   "rawHash": "69af9ceb8af355f23e63fb149a1f3cbe",
+   "rawHash": "ba60bde5a2cdf823cd9bbb15f0841d3a",
    "titlesHash": "9e89c2242590433bf876d75baf0bf3e7"
   },
   "history/ri-zhi-lu": {
@@ -3729,10 +3729,10 @@
   "history/song-shi": {
    "emptyFiles": 0,
    "files": 496,
-   "hanzi": 4132264,
-   "hanziHash": "2089f98d299a7abc046cb6b5679aa4b6",
+   "hanzi": 4132279,
+   "hanziHash": "988093e3e5ebf0a5ca35fc71558d0363",
    "path": "history/song-shi",
-   "rawHash": "0aaf900846efe62261ec0d9152d52457",
+   "rawHash": "91413ac2e7b234ca73c4aa3c4594eaf0",
    "titlesHash": "8fbfc683f7a6493cad2f05aed4cc9403"
   },
   "history/song-shu": {
@@ -3774,10 +3774,10 @@
   "history/tong-dian": {
    "emptyFiles": 0,
    "files": 929,
-   "hanzi": 1600633,
-   "hanziHash": "0e2b9d1cc84ab700b862ad0168d78703",
+   "hanzi": 1600744,
+   "hanziHash": "c920f8ffa6dacd048c230843f1e6292a",
    "path": "history/tong-dian",
-   "rawHash": "27549630471d86c7c2e415ed51bac9bd",
+   "rawHash": "3e42f5c733036d81f9b34318f1837943",
    "titlesHash": "099f2a9346fb0272424823f7c6bf0bc0"
   },
   "history/tong-zhi": {
@@ -8024,6 +8024,6 @@
  "totals": {
   "books": 891,
   "files": 116498,
-  "hanzi": 108778702
+  "hanzi": 108778918
  }
 }
