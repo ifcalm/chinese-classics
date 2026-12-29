@@ -3513,10 +3513,10 @@
   "history/chen-shu": {
    "emptyFiles": 0,
    "files": 36,
-   "hanzi": 181195,
-   "hanziHash": "74d08d8771e78e4635acb6a63e7affd3",
+   "hanzi": 181206,
+   "hanziHash": "36514f8b401a588b9a2f75adf486348b",
    "path": "history/chen-shu",
-   "rawHash": "409337e2dee4915654b06c7432829bbb",
+   "rawHash": "34397c851d14d7d2e31628ca928b52ba",
    "titlesHash": "6bbed15a97ad7f4b574c5fd860eb589e"
   },
   "history/da-tang-xin-yu": {
@@ -3549,10 +3549,10 @@
   "history/hou-han-shu": {
    "emptyFiles": 0,
    "files": 120,
-   "hanzi": 906465,
-   "hanziHash": "46aed601c67b1d297348c82337788ac8",
+   "hanzi": 906475,
+   "hanziHash": "2fa3f57422ac3a7fd82d4c7747794f6b",
    "path": "history/hou-han-shu",
-   "rawHash": "d71ee9a030ec5c9f2e4351625ae85e54",
+   "rawHash": "1228b54591586ee12b6122caf077247e",
    "titlesHash": "0828316fd9588e34b88b4b24745ebdb5"
   },
   "history/hua-yang-guo-zhi": {
@@ -3576,10 +3576,10 @@
   "history/jin-shu": {
    "emptyFiles": 0,
    "files": 130,
-   "hanzi": 1162602,
-   "hanziHash": "03d9e762bfb80a0b73a2be36dbf6182c",
+   "hanzi": 1162619,
+   "hanziHash": "91ac3fe15539b544f7174e2c4a61ed99",
    "path": "history/jin-shu",
-   "rawHash": "38960f8790aacdfe6567fc966a689943",
+   "rawHash": "30e06bb1fdbb25954b91fac77fbbc8d5",
    "titlesHash": "1e742bef21b15ccd0f6808bc485bc1e5"
   },
   "history/jiu-tang-shu": {
@@ -3657,10 +3657,10 @@
   "history/nan-qi-shu": {
    "emptyFiles": 0,
    "files": 59,
-   "hanzi": 298664,
-   "hanziHash": "c2a49b4332407fafad259ff9e10d1a92",
+   "hanzi": 298680,
+   "hanziHash": "257da2d31708b4a1ecf4cd4afa24345a",
    "path": "history/nan-qi-shu",
-   "rawHash": "f666eee9362c643037ab0382a00e176a",
+   "rawHash": "1f1166797b91abdd6686370b10db1651",
    "titlesHash": "020b3eeec217a5dac7346f67d29f8f4e"
   },
   "history/nan-shi": {
@@ -3684,19 +3684,19 @@
   "history/ri-zhi-lu": {
    "emptyFiles": 0,
    "files": 813,
-   "hanzi": 394352,
-   "hanziHash": "d4c562e1d707f94a10d0d510ec272832",
+   "hanzi": 394364,
+   "hanziHash": "82c2bfb6392acb188660edd7c903d8fa",
    "path": "history/ri-zhi-lu",
-   "rawHash": "7c427311667dbfe17cdc789ece385014",
+   "rawHash": "85015be9f18b9a560a1373ef060486ae",
    "titlesHash": "8e32843efbd369690b277ca85dd61872"
   },
   "history/san-guo-zhi": {
    "emptyFiles": 0,
    "files": 65,
-   "hanzi": 690464,
-   "hanziHash": "c01192930338190253571c9a14074103",
+   "hanzi": 690470,
+   "hanziHash": "275aec224179c15d1284bac25cc6f3dd",
    "path": "history/san-guo-zhi",
-   "rawHash": "7c460729ec6f59b24098a10d649663a9",
+   "rawHash": "4629f0a310e2346c29aeb6e929043cfb",
    "titlesHash": "a5ca6744a5749049436c18c8af3e689a"
   },
   "history/shi-ji": {
@@ -3738,19 +3738,19 @@
   "history/song-shu": {
    "emptyFiles": 0,
    "files": 100,
-   "hanzi": 831417,
-   "hanziHash": "61c5b763c7cb99e1fbd1a4069aecd21a",
+   "hanzi": 831420,
+   "hanziHash": "bdaab84b33af3c749be541a5ae6c01e6",
    "path": "history/song-shu",
-   "rawHash": "11ed5da1fdd5b15ecdc804b965864c11",
+   "rawHash": "22dd9d2187b05539a0f43311b48aca13",
    "titlesHash": "ff18b712c7c1826baa09ad31ba24cf4b"
   },
   "history/sui-shu": {
    "emptyFiles": 0,
    "files": 85,
-   "hanzi": 712171,
-   "hanziHash": "3d29a90f511918adcaed81065d6cba98",
+   "hanzi": 712182,
+   "hanziHash": "3d30089346085049fa19d9456adf532d",
    "path": "history/sui-shu",
-   "rawHash": "4951ea8cb431040f44d0516fe7ed7a2e",
+   "rawHash": "e5e2408b4627416f8a5a9d4f46ede550",
    "titlesHash": "d3b1b4f2f613a662e063887abe02bf66"
   },
   "history/tang-cai-zi-zhuan": {
@@ -3765,10 +3765,10 @@
   "history/tang-hui-yao": {
    "emptyFiles": 0,
    "files": 369,
-   "hanzi": 800917,
-   "hanziHash": "f74f7ce1279c49202a1cd89f741503ce",
+   "hanzi": 800949,
+   "hanziHash": "4e992bf838f04bcace15f2ca54761a6d",
    "path": "history/tang-hui-yao",
-   "rawHash": "26c99f025f8e331978fe89024d6c21f2",
+   "rawHash": "70fe9dd5c939b9728c9a798d23a37fb8",
    "titlesHash": "07cc5b4e2b6d591bbff6e2e5ccc07e14"
   },
   "history/tong-dian": {
@@ -3810,10 +3810,10 @@
   "history/wen-xian-tong-kao": {
    "emptyFiles": 0,
    "files": 678,
-   "hanzi": 1585790,
-   "hanziHash": "15ed773a28fd6c647782adf074633b55",
+   "hanzi": 1585808,
+   "hanziHash": "993548cc9a19e96a245f8cf4a6b38d52",
    "path": "history/wen-xian-tong-kao",
-   "rawHash": "b1f2dd8e2091590955a1aaef95fbb3f1",
+   "rawHash": "4990ba3b9d5a9af4bcc2cf1e86b58846",
    "titlesHash": "26609c5fe0ba89f4eb8e53f4585543c4"
   },
   "history/wu-yue-chun-qiu": {
@@ -8024,6 +8024,6 @@
  "totals": {
   "books": 891,
   "files": 116498,
-  "hanzi": 108778996
+  "hanzi": 108779132
  }
 }
