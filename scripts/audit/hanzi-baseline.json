@@ -3639,10 +3639,10 @@
   "history/ming-shi": {
    "emptyFiles": 0,
    "files": 332,
-   "hanzi": 2892930,
-   "hanziHash": "5556bf3fb4ddd2249ec275a34538cb65",
+   "hanzi": 2892932,
+   "hanziHash": "a8cb0841230dd27e61d6e2f4d486b7b2",
    "path": "history/ming-shi",
-   "rawHash": "e1a06f2b06a3883018be2eb22a8d9563",
+   "rawHash": "5665ef1e4f2bd622719c8ca9c1d7d359",
    "titlesHash": "c622875924757ef55271d8914c6c52dd"
   },
   "history/ming-shi-ji-shi-ben-mo": {
@@ -3741,7 +3741,7 @@
    "hanzi": 831420,
    "hanziHash": "bdaab84b33af3c749be541a5ae6c01e6",
    "path": "history/song-shu",
-   "rawHash": "22dd9d2187b05539a0f43311b48aca13",
+   "rawHash": "5b19e47e1b3726c5cc69d7c66b2b38a6",
    "titlesHash": "ff18b712c7c1826baa09ad31ba24cf4b"
   },
   "history/sui-shu": {
@@ -3865,9 +3865,9 @@
    "emptyFiles": 0,
    "files": 210,
    "hanzi": 1621574,
-   "hanziHash": "0163ca90029552f452a01ff090ccaf3f",
+   "hanziHash": "6a536870f79e6ca028bc1701e80304fd",
    "path": "history/yuan-shi",
-   "rawHash": "923cb5eda42857de0a2497529ba07f9b",
+   "rawHash": "8a44723073fc972d88912fbf5a0366cd",
    "titlesHash": "bb8c57f0106a84e137f7d8b97cc5edf7"
   },
   "history/yue-jue-shu": {

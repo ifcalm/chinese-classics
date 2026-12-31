@@ -8,10 +8,15 @@ const root = new URL('../../', import.meta.url)
 const read = path => readFileSync(new URL(path, root), 'utf8')
 const audit = JSON.parse(read('docs/audit/history/repairs.json'))
 const round17 = JSON.parse(read('docs/audit/history/round17.json'))
+const round18 = JSON.parse(read('docs/audit/history/round18.json'))
+const round19 = JSON.parse(read('docs/audit/history/round19.json'))
+const round20 = JSON.parse(read('docs/audit/history/round20.json'))
+const round21 = JSON.parse(read('docs/audit/history/round21.json'))
 
 test('史表列位与校勘记录一致，空单元格也参与计数', () => {
   let count = 0
-  for (const [path, { tableRowsColumns }] of Object.entries({ ...audit.files, ...round17.files })) {
+  const files = { ...audit.files, ...round17.files, ...round18.files, ...round19.files, ...round20.files, ...round21.files }
+  for (const [path, { tableRowsColumns }] of Object.entries(files)) {
     if (!tableRowsColumns) continue
     const book = path.split('/').slice(1, 3).join('/')
     const blocks = splitBlocks(read(path)).filter(block => block.startsWith('|'))
@@ -29,7 +34,152 @@ test('史表列位与校勘记录一致，空单元格也参与计数', () => {
       count++
     })
   }
-  assert.equal(count, 79)
+  assert.equal(count, 134)
+})
+
+const ming33 = splitBlocks(read('base-data/history/ming-shi/031-060/ming-shi-033.md'))
+  .filter(block => block.startsWith('|'))
+
+test('明史卷三十三日月五星表按段排列，保留差值栏末尾空位', () => {
+  const tables = ming33.slice(0, -1).map(block => historyTable(block, 'history/ming-shi'))
+  assert.equal(tables.length, 25)
+  for (const { header, rows } of tables) {
+    assert.equal(header[0], '')
+    assert.deepEqual(rows.map(row => row[0]), [...'一二三四五六七八'].slice(0, rows.length).map(n => '第' + n + '段'))
+    if (header.length === 4) {
+      assert.equal(rows.at(-2)[3], '')
+      assert.notEqual(rows.at(-2)[2], '')
+      assert.deepEqual(rows.at(-1).slice(2), ['', ''])
+    }
+  }
+  assert.deepEqual(tables[5].header, ['', '限平差', '一差', '二差'])
+  assert.deepEqual(tables[16].header, ['', '汎平較', '汎立較'])
+  assert.deepEqual(tables[16].rows.at(-1), ['第七段', '二分五○七五七六五六二五', ''])
+})
+
+test('明史昼夜表按冬夏对栏，逐行承接省写的整数位，昼夜合百刻', () => {
+  const book = 'history/ming-shi'
+  const block = ming33.at(-1)
+  const { header, rows } = historyTable(block, book)
+  assert.deepEqual(header, [
+    '黃道積度〈十度十分〉', '出入半弧背〈十度十分十秒〉', '日行百刻度〈百十度十分十秒〉',
+    '出入差刻分〈刻十分十秒〉', '冬至前後晝、夏至前後夜〈十刻十分十秒〉', '冬至前後夜、夏至前後晝〈十刻十分十秒〉',
+  ])
+  assert.equal(rows[0][0], '初')
+  assert.deepEqual(rows.at(-1), ['九一三一', '○○○○', '三六六二五○○', '○○○○', '五○○○○○', '五○○○○○'])
+  assert.deepEqual([77, 80, 83].map(i => rows[i][3]), ['〔二〕八四六', '〔○〕一四六', '〔七〕四四九'])
+  let pair = ['', '']
+  for (const row of rows) {
+    pair = row.slice(4).map((s, i) => pair[i].slice(0, 6 - s.length) + s)
+    assert.ok(pair.every(s => /^[○一二三四五六七八九]{6}$/.test(s)))
+    const [day, night] = pair.map(s => Number([...s].map(c => '○一二三四五六七八九'.indexOf(c)).join('')))
+    assert.equal(day + night, 1000000, row[0])
+    if (row[0] === '四四') assert.deepEqual([day, night], [417250, 582750])
+  }
+  assert.equal(historyTable(block.replace('百十度十分十秒', '十度十分十秒'), book).rows[0][0], '十度十分')
+  assert.equal(historyTable(block, 'history/yuan-shi').rows[0][0], '十度十分')
+})
+
+test('明史星表保留十二宫续行，黄赤宿度及宫界按赤道、黄道配对', () => {
+  const book = 'history/ming-shi'
+  const [stars, mansions, boundaries] = splitBlocks(read(`base-data/${book}/001-030/ming-shi-025.md`))
+    .filter(block => block.startsWith('|'))
+    .map(block => historyTable(block, book))
+  assert.equal(stars.header[4], '赤道經度〈從春分起算〉')
+  assert.deepEqual(stars.rows.map(row => row[0]).filter(Boolean),
+    '降婁 大梁 實沈 鶉首 鶉火 鶉尾 壽星 大火 析木 星紀 玄枵 娵訾'.split(' '))
+  assert.deepEqual(stars.rows[1].slice(0, 2), ['', '壁宿二'])
+  assert.deepEqual(mansions.header, ['赤道宿度〈周天三百六十度，每度六十分。黃道同。〉', '黃道宿度'])
+  // 依本卷「黃赤宿度」原表，參在觜前。
+  assert.equal(mansions.rows.map(row => row[0][0]).join(''), '角亢氐房心尾箕斗牛女虛危室壁奎婁胃昴畢參觜井鬼柳星張翼軫')
+  assert.deepEqual(boundaries.header, ['赤道交宮宿度', '黃道交宮宿度'])
+  for (const [red, yellow] of boundaries.rows) assert.equal(red.slice(-4), yellow.slice(-4))
+  assert.deepEqual(boundaries.rows.at(-1), ['心，初度二十二分，入析木。', '房，二度一十二分，入析木。'])
+})
+
+test('明史立成表的单位随栏题显示，初行及度率不丢失', () => {
+  const book = 'history/ming-shi'
+  const blocks = splitBlocks(read(`base-data/${book}/031-060/ming-shi-032.md`))
+    .filter(block => block.startsWith('|'))
+  const tables = blocks.map(block => historyTable(block, book))
+  for (const [i, { header, rows }] of tables.entries()) {
+    assert.equal(header[0], i === 2 ? '黃道積度〈十度分〉' : '至後黃分後赤道積度〈十度十分〉')
+    assert.ok(header.slice(1).every(label => label.endsWith('〈十度十分十秒〉')))
+    assert.equal(rows[0][0], '初')
+    assert.equal(rows.at(-1)[0], '一三一')
+    assert.match(mdToHtml(blocks[i], book), /<tbody><tr><td>初<\/td>/)
+  }
+  assert.deepEqual(tables[0].rows[0], ['初', '', '', '', '', ''])
+  assert.deepEqual(tables[1].rows[0], ['初', '', '', '', '一○八六五', ''])
+  assert.equal(tables[2].rows[0][1], '○四八四八二')
+  assert.equal(historyTable(blocks[0], 'history/song-shi').rows[0][0], '十度十分')
+  assert.equal(historyTable(blocks[0].replace('十度十分十秒', '十分'), book).rows[0][0], '十度十分')
+})
+
+test('元史二十四气各有二十四行，转定分表保留一日至二十八日', () => {
+  const book = 'history/yuan-shi'
+  const blocks = splitBlocks(read(`base-data/${book}/031-060/yuan-shi-056.md`))
+    .filter(block => block.startsWith('|'))
+  for (const block of blocks.slice(0, 4)) {
+    const { header, rows } = historyTable(block, book)
+    assert.ok(header)
+    assert.match(rows[0][0], /^冬至/)
+    assert.match(rows.at(-1)[0], /^大雪/)
+  }
+  const motion = blocks[4]
+  const { header, rows } = historyTable(motion, book)
+  assert.equal(header, null)
+  assert.deepEqual(rows[0], ['一日', '一千四百六十八', '度初', '疾初', '益五百一十三', '朓初'])
+  assert.equal(rows[6][4], '〈初益四十三〉 〈末損四〉')
+  assert.equal(rows[15][5], '朒六百二十二')
+  assert.equal(rows[18][5], '朒一千七百八十八')
+  assert.equal(rows.at(-1)[0], '二十八日')
+  assert.equal(historyTable(motion, 'history/song-shu'), null)
+  assert.equal(historyTable(motion.split('\n').slice(1).join('\n'), book), null)
+  assert.equal(historyTable(motion.replace('疾初', '度初'), book), null)
+})
+
+test('元史五星的段目、策数各有栏题，晨留和夕留的空格保留', () => {
+  const book = 'history/yuan-shi'
+  const tables = splitBlocks(read(`base-data/${book}/031-060/yuan-shi-057.md`))
+    .filter(block => block.startsWith('|'))
+    .map(block => historyTable(block, book))
+  assert.equal(tables.length, 10)
+  for (let i = 0; i < tables.length; i += 2) {
+    const phase = tables[i]
+    const cycle = tables[i + 1]
+    assert.deepEqual(phase.header, ['段目', '段日', '平度', '限度', '初行率'])
+    assert.equal(phase.rows[0][0], '合伏')
+    for (const name of ['晨留', '夕留']) {
+      assert.deepEqual(phase.rows.find(row => row[0] === name)?.slice(2), ['', '', ''])
+    }
+    assert.deepEqual(cycle.header, ['策數', '損益率', '盈積度', '損益率', '縮積度'])
+    assert.deepEqual(cycle.rows.map(row => row[0]), '一 二 三 四 五 六 七 八 九 十 十一 十二'.split(' '))
+  }
+})
+
+test('宋书卷十三节气表不吞首行，周日列差留空，差法夹注完整', () => {
+  const book = 'history/song-shu'
+  const blocks = splitBlocks(read(`base-data/${book}/001-030/song-shu-013.md`))
+    .filter(block => block.startsWith('|'))
+  const [terms, motion, seasons, planets, yinYang, laterMotion, laterYinYang, laterSeasons] =
+    blocks.map(block => historyTable(block, book))
+  assert.equal(terms.header, null)
+  assert.deepEqual(terms.rows[0], ['立春正月節〈限數一百九十四　間數一百九十〉', '雨水正月中〈限數一百八十六　間數一百八十二〉'])
+  assert.match(terms.rows.at(-1)[1], /^大寒十二月中/)
+  assert.deepEqual(motion.header.slice(-2), ['列差', '差法'])
+  assert.deepEqual(motion.rows.at(-1).slice(-2), ['', '二百六十〈定意差法二千三百九〉'])
+  assert.deepEqual(planets.rows.map(row => row[0]), ['木', '火', '土', '金', '水'])
+  assert.equal(seasons.rows[0][0], '雨水')
+  assert.equal(laterSeasons.rows[0][0], '冬至')
+  assert.match(yinYang.rows.at(-1)[0], /^分日/)
+  assert.equal(laterYinYang.rows.at(-1)[0], '十四日')
+  assert.equal(laterMotion.rows[19][4], '四千七百九')
+
+  // 缺行、错栏或其他书中的相似文本不触发无栏题特例。
+  assert.equal(historyTable(blocks[0].split('\n').slice(1).join('\n'), book), null)
+  assert.equal(historyTable(blocks[0].replace('雨水正月中', '雨水正月節'), book), null)
+  assert.equal(historyTable(blocks[0], 'history/song-shi'), null)
 })
 
 test('辽史卷四十二按原栏分开行分、漏刻和中星度，标出差法补文', () => {

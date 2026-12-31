@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-31",
+  "revision": "115b20bf66cc5fc23fbd240756c732c209a558f4",
+  "previous": "round19.json",
+  "before": {
+    "files": 332,
+    "hanzi": 2892930,
+    "emptyFiles": 0,
+    "hanziHash": "5556bf3fb4ddd2249ec275a34538cb65",
+    "titlesHash": "c622875924757ef55271d8914c6c52dd",
+    "rawHash": "e1a06f2b06a3883018be2eb22a8d9563"
+  },
+  "sources": {
+    "251": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/251",
+    "255": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/255",
+    "256": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/256",
+    "377": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/377",
+    "378": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/378",
+    "382": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/382",
+    "dzg25": "https://daizhige.org/史藏/正史/明史/卷025.html",
+    "dzg32": "https://daizhige.org/史藏/正史/明史/卷032.html",
+    "dzs25": "https://skqs.dazhishi.com/show_rwdpazjpyj.html",
+    "dzs32": "https://skqs.dazhishi.com/show_qmdkxbbnyv.html"
+  },
+  "files": {
+    "base-data/history/ming-shi/001-030/ming-shi-025.md": {
+      "beforeSHA256": "e6e69cf025cbe6b4db6a989acec058db51d07c8d45b8619db2f4f677276d72af",
+      "afterSHA256": "8ee3670beda180575757e61932b6e7351988b1581dd051c1b881971ada92e600",
+      "tableRowsColumns": [
+        [
+          109,
+          6
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          12,
+          2
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 49,
+          "line": 49,
+          "header": true,
+          "emptyCells": 97,
+          "tableSHA256": "b64359eee935f55048729bf617390c5f9950c2d3424d28d4c41f9c2a62de3c27",
+          "pending": [
+            {
+              "row": 2,
+              "column": 5,
+              "text": "三百七十五度少強",
+              "sources": [
+                "251",
+                "dzg25",
+                "dzs25"
+              ]
+            }
+          ]
+        },
+        {
+          "previousLine": 164,
+          "line": 165,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "56a92562cded2ed346e691710ec8a20769359a828d73e0c480c98dcf017cb936"
+        },
+        {
+          "previousLine": 199,
+          "line": 200,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "5d84b78ead717958bf507d9879820292b4e805507ab4ce6b4f2ef56a15a6f545"
+        }
+      ]
+    },
+    "base-data/history/ming-shi/031-060/ming-shi-032.md": {
+      "beforeSHA256": "fdb580b2062dfc4294b68610d4e62f99777afcedcfd3aad1d9c71faddca461a1",
+      "afterSHA256": "69542d624bf5ec6c4da436f5a31fa1915a1178854410f860bb0c0a5da83da175",
+      "tableRowsColumns": [
+        [
+          93,
+          6
+        ],
+        [
+          93,
+          6
+        ],
+        [
+          93,
+          6
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 52,
+          "line": 52,
+          "header": true,
+          "emptyCells": 5,
+          "tableSHA256": "1358772fe5d693c4336e8ce539babe9b3b121cf2e3c1c23d6ce1fb142d829953",
+          "units": [
+            "十度十分",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒"
+          ],
+          "variants": [
+            {
+              "row": 32,
+              "column": 1,
+              "text": "一",
+              "dzg32": "三一"
+            },
+            {
+              "row": 55,
+              "column": 1,
+              "text": "四",
+              "dzg32": "五四"
+            },
+            {
+              "row": 78,
+              "column": 1,
+              "text": "七",
+              "dzg32": "七七"
+            }
+          ]
+        },
+        {
+          "previousLine": 150,
+          "line": 151,
+          "header": true,
+          "emptyCells": 4,
+          "tableSHA256": "17b6bd041355308fb38dd7d4c988210cbfdc7d380e1f1f5bb614ed9785e1e865",
+          "units": [
+            "十度十分",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒"
+          ],
+          "variants": [
+            {
+              "row": 27,
+              "column": 1,
+              "text": "六",
+              "dzg32": "二六"
+            },
+            {
+              "row": 50,
+              "column": 1,
+              "text": "九",
+              "dzg32": "四九"
+            },
+            {
+              "row": 73,
+              "column": 1,
+              "text": "二",
+              "dzg32": "七二"
+            }
+          ]
+        },
+        {
+          "previousLine": 270,
+          "line": 272,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "d51dfa96444f2d156c9c7b50b3d6b0cc4fd489e6f2cb34169043591e5acb4085",
+          "units": [
+            "十度分",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒",
+            "十度十分十秒"
+          ],
+          "variants": [
+            {
+              "row": 17,
+              "column": 1,
+              "text": "六",
+              "dzg32": "一六"
+            },
+            {
+              "row": 40,
+              "column": 1,
+              "text": "九",
+              "dzg32": "三九"
+            },
+            {
+              "row": 63,
+              "column": 1,
+              "text": "二",
+              "dzg32": "六二"
+            },
+            {
+              "row": 86,
+              "column": 1,
+              "text": "五",
+              "dzg32": "八五"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "after": {
+    "files": 332,
+    "hanzi": 2892930,
+    "emptyFiles": 0,
+    "hanziHash": "5556bf3fb4ddd2249ec275a34538cb65",
+    "titlesHash": "c622875924757ef55271d8914c6c52dd",
+    "rawHash": "f73c3fbcfe7857f573549af2b906cdc1"
+  }
+}
