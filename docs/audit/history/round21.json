@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-31",
+  "revision": "115b20bf66cc5fc23fbd240756c732c209a558f4",
+  "previous": "round20.json",
+  "before": {
+    "files": 332,
+    "hanzi": 2892930,
+    "emptyFiles": 0,
+    "hanziHash": "5556bf3fb4ddd2249ec275a34538cb65",
+    "titlesHash": "c622875924757ef55271d8914c6c52dd",
+    "rawHash": "f73c3fbcfe7857f573549af2b906cdc1"
+  },
+  "sources": {
+    "384": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/384",
+    "386": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/386",
+    "399": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/399",
+    "400": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/400",
+    "401": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/401",
+    "dzg": "https://daizhige.org/史藏/正史/明史/卷033.html",
+    "dzs": "https://skqs.dazhishi.com/show_ondxxzzrdg.html",
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/5/53/SSID-14059739_%E6%98%8E%E5%8F%B2_%E5%8D%B7%E4%B8%89%E4%B8%80%E8%87%B3%E5%8D%B7%E4%B8%89%E4%B9%9D%EF%BC%88%E7%B4%80%E5%BF%97%EF%BC%89_%E7%AC%AC%E4%B8%89%E5%86%8A.pdf"
+  },
+  "files": {
+    "base-data/history/ming-shi/031-060/ming-shi-033.md": {
+      "beforeSHA256": "b2e240eea00a250a9e2c6dc0438eb6b5c6483a99b2a7de4a571fde0ebbb4b86e",
+      "afterSHA256": "aca8c29c16b04b06cef672734a27781eb44a25e90db3549402e76ade80b74ee8",
+      "tableRowsColumns": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          93,
+          6
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 21,
+          "line": 21,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "9dc3fe33bb590acafb3166f886af9d56e539701b332db235ec5ef46559c30d08"
+        },
+        {
+          "previousLine": 31,
+          "line": 32,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "5eaa028cdd35b23bed267e349695f160601556cfcecdff044865c58b2d6a1546"
+        },
+        {
+          "previousLine": 43,
+          "line": 45,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "28fe00fec8b6ae6de983d025d8146f3448fc00c6c5509a7679370749bd999c3e"
+        },
+        {
+          "previousLine": 53,
+          "line": 56,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "aa695ee48a33cc497f270c6303b5bbe8159791bb24113d91af20f74be08e907f"
+        },
+        {
+          "previousLine": 87,
+          "line": 91,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "5fb0cf301a1a30252ecd5ff2f49aa1d6fe5ad5091d4f5934385089436d0057f3"
+        },
+        {
+          "previousLine": 98,
+          "line": 103,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "a2fb910ed3220715ca876c97f1c0d8962d392667e19516d9bbeab58f2657efd8"
+        },
+        {
+          "previousLine": 119,
+          "line": 125,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "dd645b54d8cd08db0e51a140d3a50b6d5e99f31d258623ce44d0cc4e11b34562"
+        },
+        {
+          "previousLine": 129,
+          "line": 136,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "46e62ec77230e60c6e8ec7a2d6b7159fa374729ee4bcc7ecb4d0add732f41169"
+        },
+        {
+          "previousLine": 145,
+          "line": 153,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "f02daca2d28df8497baf05adfbda0f77be341ce11f188101fecc816744004d67"
+        },
+        {
+          "previousLine": 155,
+          "line": 164,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "dd3b6a652474fcbfa8be271f6fbeafb108fc0571ed26f5231ff26b17f569cd0e"
+        },
+        {
+          "previousLine": 165,
+          "line": 175,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "f4a53355e97a5067821542b5e13c16a9bdd67af74f09fd2842d23463f3923c0a"
+        },
+        {
+          "previousLine": 175,
+          "line": 186,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "d66501b1c5e7c454d599ebada222435719671fca738b2381a083f4b37fa5de95"
+        },
+        {
+          "previousLine": 184,
+          "line": 196,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "43b13dd5989eb85fa94e621d021aa994565324be15d9cc2c524c7599510093db"
+        },
+        {
+          "previousLine": 196,
+          "line": 209,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "b2fa5504011b950b121248bd8851f6267a79d3b06683c6fcab96ac578c352510"
+        },
+        {
+          "previousLine": 206,
+          "line": 220,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "ecf3a9714993e5fb0a440a9742c35dd042e6d4217b7b265fa959b3b4e1a9de85"
+        },
+        {
+          "previousLine": 216,
+          "line": 231,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "e564ee511f87dd15b8dc019dddf3052f3aec02eb0aaf52eb7a478444b37477fa"
+        },
+        {
+          "previousLine": 226,
+          "line": 242,
+          "header": true,
+          "emptyCells": 1,
+          "tableSHA256": "90188aa5873c45805b861394b17e97eb590d2e79b3820e2eb0d0164c5a758eab"
+        },
+        {
+          "previousLine": 241,
+          "line": 258,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "75e492586bd3a8e01cf2dae840ef5bf23578c3d9bbe867e4c1cfe3084474c7a6"
+        },
+        {
+          "previousLine": 251,
+          "line": 269,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "ed43b2f152c8373c8b5926e849b6e8cdee256f8e1b32febf3eb2a9bb7090dcf7"
+        },
+        {
+          "previousLine": 265,
+          "line": 284,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "cf5a835257f268ecb8ac01e4cf953a621c8849f025039fa0ee0871d06041ff12"
+        },
+        {
+          "previousLine": 275,
+          "line": 295,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "9ba408d825e61fc071681cdde8cbaf2a0822f88567d8d4f394a41f96c71e6140"
+        },
+        {
+          "previousLine": 291,
+          "line": 312,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "4878d7de7b8b2d9bbcefa189c9b8f1fdc531b793a7b062888fda890e39680450"
+        },
+        {
+          "previousLine": 301,
+          "line": 323,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "7d48573b9b4e1633b0056ca62fada35c897efd2d1579aaf53c506bf2533cc1a5"
+        },
+        {
+          "previousLine": 317,
+          "line": 340,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "cdcb0ef6b7d9151248a42c363624315ab8a12030f22a3a47bdc4483c08cdbcde"
+        },
+        {
+          "previousLine": 327,
+          "line": 351,
+          "header": true,
+          "emptyCells": 3,
+          "tableSHA256": "eb0705868acd8ffa3eea3d207011364b1483d3b945d7d6108571960c6761e409"
+        },
+        {
+          "previousLine": 355,
+          "line": 380,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "2dde1d5e42ac7b0ae284d075d9e269de5724fd876abdb89b3e5a0b9b24200757",
+          "units": [
+            "十度十分",
+            "十度十分十秒",
+            "百十度十分十秒",
+            "刻十分十秒",
+            "十刻十分十秒",
+            "十刻十分十秒"
+          ],
+          "pending": [
+            {
+              "row": 32,
+              "column": 4,
+              "degree": "三一",
+              "text": "○一七四",
+              "differenceFromDayNight": 27
+            },
+            {
+              "row": 49,
+              "column": 4,
+              "degree": "四八",
+              "text": "八二四○",
+              "differenceFromDayNight": -2
+            },
+            {
+              "row": 71,
+              "column": 4,
+              "degree": "七○",
+              "text": "一九一五一",
+              "differenceFromDayNight": -1
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "table": 26,
+          "row": 78,
+          "column": 4,
+          "degree": "七七",
+          "old": "八四六",
+          "new": "〔二〕八四六",
+          "sources": [
+            "400",
+            "pdf"
+          ]
+        },
+        {
+          "table": 26,
+          "row": 81,
+          "column": 4,
+          "degree": "八○",
+          "old": "一四六",
+          "new": "〔○〕一四六",
+          "sources": [
+            "400",
+            "pdf"
+          ]
+        },
+        {
+          "table": 26,
+          "row": 84,
+          "column": 4,
+          "degree": "八三",
+          "old": "四四九",
+          "new": "〔七〕四四九",
+          "sources": [
+            "400",
+            "pdf"
+          ]
+        }
+      ]
+    }
+  },
+  "after": {
+    "files": 332,
+    "hanzi": 2892932,
+    "emptyFiles": 0,
+    "hanziHash": "a8cb0841230dd27e61d6e2f4d486b7b2",
+    "titlesHash": "c622875924757ef55271d8914c6c52dd",
+    "rawHash": "5665ef1e4f2bd622719c8ca9c1d7d359"
+  }
+}

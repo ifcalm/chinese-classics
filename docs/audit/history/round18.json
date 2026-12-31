@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-31",
+  "revision": "115b20bf66cc5fc23fbd240756c732c209a558f4",
+  "before": {
+    "files": 100,
+    "hanzi": 831420,
+    "emptyFiles": 0,
+    "hanziHash": "bdaab84b33af3c749be541a5ae6c01e6",
+    "titlesHash": "ff18b712c7c1826baa09ad31ba24cf4b",
+    "rawHash": "22dd9d2187b05539a0f43311b48aca13"
+  },
+  "after": {
+    "files": 100,
+    "hanzi": 831420,
+    "emptyFiles": 0,
+    "hanziHash": "bdaab84b33af3c749be541a5ae6c01e6",
+    "titlesHash": "ff18b712c7c1826baa09ad31ba24cf4b",
+    "rawHash": "5b19e47e1b3726c5cc69d7c66b2b38a6"
+  },
+  "sources": {
+    "grid": "https://zh.wikisource.org/zh-hant/%E5%AE%8B%E6%9B%B8_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B713",
+    "173": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0257%E5%86%8A.djvu/173",
+    "174": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0257%E5%86%8A.djvu/174",
+    "176": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0257%E5%86%8A.djvu/176",
+    "177": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0257%E5%86%8A.djvu/177"
+  },
+  "files": {
+    "base-data/history/song-shu/001-030/song-shu-013.md": {
+      "beforeSHA256": "f1a0973da440588ec6acdc569ebffaa5eca876eef3843efb401ca3e087a971c4",
+      "afterSHA256": "88b4f1b47268cca9c6536c2b9389fc18812f0a75af77751b0590301eccb5980c",
+      "tableRowsColumns": [
+        [
+          12,
+          2
+        ],
+        [
+          28,
+          6
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          28,
+          5
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          24,
+          6
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 96,
+          "line": 96,
+          "header": false,
+          "tableSHA256": "27d5850d605e4a813dae2f93d3f2d77f9f9b5de76499314586325507d2fbc81e"
+        },
+        {
+          "previousLine": 135,
+          "line": 135,
+          "header": true,
+          "tableSHA256": "45b01da7d609e830c8d19d7f86f010d7a2becd47d5169bfe261181033f6aafc6"
+        },
+        {
+          "previousLine": 168,
+          "line": 169,
+          "header": true,
+          "tableSHA256": "e6c37a97d7143f9d173bafd3f0e8caa05b1094816aed4761b2c24a7aa370d504"
+        },
+        {
+          "previousLine": 196,
+          "line": 198,
+          "header": true,
+          "tableSHA256": "0c754d121f6294ed7553ced3df52d197d9588fe56b7f583d767fdafb3d65152f"
+        },
+        {
+          "previousLine": 244,
+          "line": 247,
+          "header": true,
+          "tableSHA256": "0426af51547bee190874c1d43d1887604323f7e0ceba404d9fbe72d873b4d584"
+        },
+        {
+          "previousLine": 381,
+          "line": 385,
+          "header": true,
+          "tableSHA256": "6adc6454970426fae3c47d8cb35fabf5daf60baddcec6e003b66f75ec1f1c7ba"
+        },
+        {
+          "previousLine": 419,
+          "line": 424,
+          "header": true,
+          "tableSHA256": "67d201a1b5d518b8947d63e91089af4cd7843b2b7c1865f0f7b5f2bd33484e74"
+        },
+        {
+          "previousLine": 452,
+          "line": 458,
+          "header": true,
+          "tableSHA256": "c58baf9b8e423dccf887a8d3d0b3d3d779045d3be4d713fce1e17174278b8f54"
+        }
+      ],
+      "cellEdit": {
+        "table": 2,
+        "row": 28,
+        "columns": [
+          5,
+          6
+        ],
+        "before": [
+          "二百六十〈定意差〉法二千三百九",
+          ""
+        ],
+        "after": [
+          "",
+          "二百六十〈定意差法二千三百九〉"
+        ],
+        "source": [
+          "176",
+          "177"
+        ]
+      }
+    }
+  }
+}

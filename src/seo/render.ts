@@ -58,10 +58,31 @@ export function historyTable(block: string, bookId: string) {
   const width = rows[0].length
   if (width < 2 || !rows.every(row => row.length === width)) return null
   if (rows.length > 2 && rows[1].every(cell => /^-{3,}$/.test(cell))) {
+    // 《明史》卷三十二、三十三立成表的单位另占一行，随栏题固定，数据从「初」开始。
+    const units = rows[2]
+    if (bookId === 'history/ming-shi' && width === 6 && rows[3]?.[0] === '初') {
+      const arc = ['十度十分', '十度分'].includes(units[0]) && units.slice(1).every(cell => cell === '十度十分十秒')
+      const dayNight = rows[0][0] === '黃道積度' && rows[0][3] === '出入差刻分' &&
+        units.join('|') === '十度十分|十度十分十秒|百十度十分十秒|刻十分十秒|十刻十分十秒|十刻十分十秒'
+      if (arc || dayNight) {
+        return { header: rows[0].map((name, i) => `${name}〈${units[i]}〉`), rows: rows.slice(3) }
+      }
+    }
     return { header: rows[0], rows: rows.slice(2) }
   }
   // 《宋史》赤道、黄道过宫两表原无栏题。
   if (bookId === 'history/song-shi' && width === 4 && rows.every(row => row[0].endsWith('度'))) {
+    return { header: null, rows }
+  }
+  // 《宋书》元嘉历限数、间数表每月一行，首行立春、雨水也是数据。
+  if (bookId === 'history/song-shu' && width === 2 && rows.length === 12 &&
+      rows.every(([jie, zhong]) => jie.includes('月節〈限數') && zhong.includes('月中〈限數'))) {
+    return { header: null, rows }
+  }
+  // 《元史》卷五十六转定分表从一日直接起排，无栏题。
+  if (bookId === 'history/yuan-shi' && width === 6 && rows.length === 28 &&
+      rows[0][0] === '一日' && rows[27][0] === '二十八日' &&
+      rows.every(row => row[0].endsWith('日') && /^[疾遲]/.test(row[3]) && /^[朓朒]/.test(row[5]))) {
     return { header: null, rows }
   }
   return null

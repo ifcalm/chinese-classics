@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-31",
+  "revision": "115b20bf66cc5fc23fbd240756c732c209a558f4",
+  "previous": "round18.json",
+  "before": {
+    "files": 210,
+    "hanzi": 1621574,
+    "emptyFiles": 0,
+    "hanziHash": "0163ca90029552f452a01ff090ccaf3f",
+    "titlesHash": "bb8c57f0106a84e137f7d8b97cc5edf7",
+    "rawHash": "923cb5eda42857de0a2497529ba07f9b"
+  },
+  "sources": {
+    "150": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0293%E5%86%8A.djvu/150",
+    "151": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0293%E5%86%8A.djvu/151",
+    "167": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0293%E5%86%8A.djvu/167",
+    "w56": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7056",
+    "w57": "https://zh.wikisource.org/zh-hant/%E5%85%83%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7057",
+    "shidian": "https://www.shidianguji.com/zh/book/SK0733/chapter/1l8yee817bvok",
+    "jicheng": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%9B%86%E8%B1%A1%E5%BD%99%E7%B7%A8/%E6%9B%86%E6%B3%95%E5%85%B8/%E7%AC%AC039%E5%8D%B7"
+  },
+  "files": {
+    "base-data/history/yuan-shi/031-060/yuan-shi-056.md": {
+      "beforeSHA256": "83fa7668724a973ef0a655f137c8f7880d7fb9f7e1ae4c418fd532d8b9ebbdba",
+      "afterSHA256": "2996b786a532f3252cc465fbafd4c427dd2ab20e8b43f44725f14d6b93369f09",
+      "tableRowsColumns": [
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          28,
+          6
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 117,
+          "line": 117,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "ff8159403a592d7da7022f338f21b7e975fb97500c4bab5b90adb877f7091f2e"
+        },
+        {
+          "previousLine": 159,
+          "line": 160,
+          "header": true,
+          "emptyCells": 1,
+          "tableSHA256": "0c4056decd8e1bd190b58b9b9a24144f5e74df3bc374bf50665312421acf29d2"
+        },
+        {
+          "previousLine": 187,
+          "line": 189,
+          "header": true,
+          "emptyCells": 1,
+          "tableSHA256": "78530b19ee215842ab3deb2daefc0c274cf6d4e4667edf2a35987d201c99eab1"
+        },
+        {
+          "previousLine": 424,
+          "line": 427,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "196924b4b9d93b95981a1f277a8e7ad96d5b80bc7a6c6f56a92a47e3051f8704"
+        },
+        {
+          "previousLine": 543,
+          "line": 547,
+          "header": false,
+          "emptyCells": 0,
+          "tableSHA256": "609541901d1ab4f59e2ceba178c5238a3210bd1059f0c286790ad744d56e16e2"
+        }
+      ],
+      "edits": [
+        {
+          "table": 5,
+          "row": 16,
+          "column": 6,
+          "old": "朓六百二十二",
+          "new": "朒六百二十二",
+          "sources": [
+            "150",
+            "shidian",
+            "jicheng"
+          ]
+        },
+        {
+          "table": 5,
+          "row": 19,
+          "column": 6,
+          "old": "朓一千七百八十八",
+          "new": "朒一千七百八十八",
+          "sources": [
+            "151",
+            "shidian",
+            "jicheng"
+          ]
+        }
+      ]
+    },
+    "base-data/history/yuan-shi/031-060/yuan-shi-057.md": {
+      "beforeSHA256": "1201b6403ca116d2e8014392cc718e98c2c7f80dc71590fe3b30b875e0e4e34c",
+      "afterSHA256": "28657fc85bfa4f73cecc77e82b0d72a4e2b2cb941d902328ab0711a524cef852",
+      "tableRowsColumns": [
+        [
+          14,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 168,
+          "line": 168,
+          "header": true,
+          "emptyCells": 8,
+          "tableSHA256": "acd3da62e9d2e9652917e0d55a9e0de70ef9a1ad27fe92ff0adacfc5d31d536a"
+        },
+        {
+          "previousLine": 183,
+          "line": 185,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "14a74dd7a96d60163427751e082060e2d8059416c354880bb5e162283d03634d"
+        },
+        {
+          "previousLine": 215,
+          "line": 218,
+          "header": true,
+          "emptyCells": 8,
+          "tableSHA256": "dae20275139846d3a631700c19d71fd7799533f86f2d048e580b47c223ffffe4"
+        },
+        {
+          "previousLine": 234,
+          "line": 239,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "18ed5d0e995cf9595f66883eb277f5ca601e9e29541c3703a74877420965bdd3"
+        },
+        {
+          "previousLine": 266,
+          "line": 272,
+          "header": true,
+          "emptyCells": 8,
+          "tableSHA256": "5b25ac7bc02d5d998c8558563bb7f2157de29da2892bb1f09356b168af014ede"
+        },
+        {
+          "previousLine": 279,
+          "line": 287,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "9d67bae6129e5f747e8ed71908d378c32ac77087034d4fbbf815de1916d414df"
+        },
+        {
+          "previousLine": 313,
+          "line": 322,
+          "header": true,
+          "emptyCells": 8,
+          "tableSHA256": "2344688e72395e5b20c1d7b945a59a98c88fa54b023212e1e4736cc60393c31a"
+        },
+        {
+          "previousLine": 334,
+          "line": 345,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "abdda566f849879cac225400be16d7cf2f4311169d605a620d0b2ca44ad733aa"
+        },
+        {
+          "previousLine": 370,
+          "line": 382,
+          "header": true,
+          "emptyCells": 8,
+          "tableSHA256": "4f23b268014f29129983de6eca1fc0e8493e131a01d8bf590334294ae6db48af"
+        },
+        {
+          "previousLine": 381,
+          "line": 395,
+          "header": true,
+          "emptyCells": 0,
+          "tableSHA256": "0c1692a94330e1db182740781ccca2a0fd068c2d0f753704b721c2bd3ade777c"
+        }
+      ],
+      "edits": []
+    }
+  },
+  "after": {
+    "files": 210,
+    "hanzi": 1621574,
+    "emptyFiles": 0,
+    "hanziHash": "6a536870f79e6ca028bc1701e80304fd",
+    "titlesHash": "bb8c57f0106a84e137f7d8b97cc5edf7",
+    "rawHash": "8a44723073fc972d88912fbf5a0366cd"
+  }
+}
