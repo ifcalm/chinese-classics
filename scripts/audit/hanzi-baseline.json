@@ -3585,10 +3585,10 @@
   "history/jiu-tang-shu": {
    "emptyFiles": 0,
    "files": 200,
-   "hanzi": 1969840,
-   "hanziHash": "e2bba704da89bcc23bc2b672f5769e7b",
+   "hanzi": 1969843,
+   "hanziHash": "34e4137d228847100670cb680ea6d43f",
    "path": "history/jiu-tang-shu",
-   "rawHash": "063c4a1d9081ab46236d2ca231c4fb51",
+   "rawHash": "bda78d30a3ae64be2ce5297a89df8ad0",
    "titlesHash": "fe48c1d99621e6d0c5391c4b1e851bce"
   },
   "history/jiu-wu-dai-shi": {
@@ -3639,10 +3639,10 @@
   "history/ming-shi": {
    "emptyFiles": 0,
    "files": 332,
-   "hanzi": 2892925,
-   "hanziHash": "bccc464ed4c4552342749ecf44ef6ef4",
+   "hanzi": 2892930,
+   "hanziHash": "5556bf3fb4ddd2249ec275a34538cb65",
    "path": "history/ming-shi",
-   "rawHash": "16b494be3ba1ca9a970b3e51282fe68a",
+   "rawHash": "e1a06f2b06a3883018be2eb22a8d9563",
    "titlesHash": "c622875924757ef55271d8914c6c52dd"
   },
   "history/ming-shi-ji-shi-ben-mo": {
@@ -3729,10 +3729,10 @@
   "history/song-shi": {
    "emptyFiles": 0,
    "files": 496,
-   "hanzi": 4132279,
-   "hanziHash": "988093e3e5ebf0a5ca35fc71558d0363",
+   "hanzi": 4132281,
+   "hanziHash": "83018dea6a7db255bc94e9a86d535af7",
    "path": "history/song-shi",
-   "rawHash": "91413ac2e7b234ca73c4aa3c4594eaf0",
+   "rawHash": "bbb2a3303ca90d020b688ef8ac7c3eea",
    "titlesHash": "8fbfc683f7a6493cad2f05aed4cc9403"
   },
   "history/song-shu": {
@@ -8024,6 +8024,6 @@
  "totals": {
   "books": 891,
   "files": 116498,
-  "hanzi": 108779218
+  "hanzi": 108779228
  }
 }
