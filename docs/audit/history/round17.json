@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-31",
+  "previous": "round16.json",
+  "before": {
+    "files": 116,
+    "hanzi": 314431,
+    "emptyFiles": 0,
+    "hanziHash": "b555046d6ed5383acaa15d8f87a43604",
+    "titlesHash": "a4910d25491467dc114fb17b13043999",
+    "rawHash": "96f85c6e8c6a428d0062eccdab88a726"
+  },
+  "after": {
+    "files": 116,
+    "hanzi": 314439,
+    "emptyFiles": 0,
+    "hanziHash": "3cd50e9d31b45bd603cbaa551f1fe540",
+    "titlesHash": "a4910d25491467dc114fb17b13043999",
+    "rawHash": "c2091d11522dcb9de7578d7b9127eeb0"
+  },
+  "sources": {
+    "291": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0289%E5%86%8A.djvu/291",
+    "294": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0289%E5%86%8A.djvu/294",
+    "grid": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E8%BE%BD%E5%8F%B2/%E5%8D%B7042.html",
+    "calibration": [
+      "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E8%BE%BD%E5%8F%B2/%E5%8D%B7042.html",
+      "base-data/history/song-shu/001-030/song-shu-013.md#L401",
+      "https://skqs.dazhishi.com/show_axdqjmmvyq.html"
+    ]
+  },
+  "files": {
+    "base-data/history/liao-shi/031-060/liao-shi-042.md": {
+      "issues": [
+        "H018",
+        "H019"
+      ],
+      "beforeSHA256": "93b345aa503af2fd1742f0748b61bd29ecab62c6897df72398d03eb8741e5b95",
+      "afterSHA256": "a81c3a0e28efa200a8819c11912fe49c3fcde964948291403def2131d279c9af",
+      "previousRowsColumns": [
+        [
+          28,
+          5
+        ],
+        [
+          24,
+          3
+        ]
+      ],
+      "tableRowsColumns": [
+        [
+          28,
+          5
+        ],
+        [
+          24,
+          6
+        ]
+      ],
+      "tables": [
+        {
+          "beforeSHA256": "6fb5645fd82d303d071deeb60e221544fc17be103223cb7946fe23cb5899e2b9",
+          "afterSHA256": "20d28a0cff6dfe987e60efad333b232dc701332987b733ecdd92eb468e2a3f75",
+          "beforeHanzi": 796,
+          "afterHanzi": 801
+        },
+        {
+          "beforeSHA256": "105b8ec081db2f4623b65b05b2a019d0c945605e5c00fcb31be3cb12868eb7ae",
+          "afterSHA256": "a72dc002054e811821c51347353ae7e9857b14913102839ea1c7bb8fd868a33d",
+          "beforeHanzi": 651,
+          "afterHanzi": 654
+        }
+      ],
+      "editColumns": [
+        "table",
+        "row",
+        "column",
+        "from",
+        "to",
+        "source"
+      ],
+      "edits": [
+        [
+          1,
+          2,
+          4,
+          "百八十四萬二十三百一十六",
+          "百八十四萬二千三百一十六",
+          "291"
+        ],
+        [
+          1,
+          20,
+          5,
+          "",
+          "〔四千七百九〕",
+          "calibration"
+        ],
+        [
+          2,
+          13,
+          2,
+          "尺五寸",
+          "一尺五寸",
+          "294"
+        ],
+        [
+          2,
+          14,
+          4,
+          "三十五",
+          "三十五一",
+          "294"
+        ],
+        [
+          2,
+          14,
+          6,
+          "二百四十七",
+          "二百四十七一",
+          "294"
+        ]
+      ]
+    }
+  }
+}

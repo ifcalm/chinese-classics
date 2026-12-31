@@ -1,0 +1,40 @@
+{
+  "root": "base-data/history",
+  "columns": ["line","column","from","to","type","sources"],
+  "sources": {
+    "L1": "base-data/history/zhen-guan-zheng-yao/zhen-guan-zheng-yao-002.md#L99",
+    "L2": "base-data/history/tang-hui-yao/007/0001.md#L14",
+    "L3": "base-data/history/da-tang-xin-yu/013/0003.md#L8",
+    "L4": "base-data/history/jiu-tang-shu/091-120/jiu-tang-shu-095.md#L55",
+    "L5": "base-data/history/tong-dian/158/0001.md#L34",
+    "mg1.0": "https://hc.jsecs.org/irg/ws2024/app/index.php?find=UK-30091",
+    "mg2.0": "https://hc.jsecs.org/irg/ws2024/app/?find=UTC-03278",
+    "mg3.0": "https://hc.jsecs.org/irg/ws2024/app/index.php?find=UK-30405",
+    "p1.0": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0268%E5%86%8A.djvu/377",
+    "ta1.1": "https://www.shidianguji.com/zh/book/NGJ89241200000288715107/chapter/1lvx1jnvfxqmi",
+    "ta2.1": "https://www.shidianguji.com/zh/book/SK0723/chapter/1kf9v2q417a5v",
+    "tb1.2": "https://www.shidianguji.com/zh/book/SK0724/chapter/1l9yzqo7fnn6v",
+    "tb33.0": "https://www.shidianguji.com/zh/book/CADAL01026192/chapter/1l1xdzlk6gzzd",
+    "tf4.0": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E6%96%87/%E5%8D%B70011",
+    "tff2.0": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7071",
+    "tg1.1": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%98%8E%E5%80%AB%E5%BD%99%E7%B7%A8/%E5%AE%98%E5%B8%B8%E5%85%B8/%E7%AC%AC752%E5%8D%B7",
+    "tg2.0": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2/%E5%8D%B7309",
+    "tg2.1": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7309.html",
+    "tn3.0": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7186%E4%B8%8B",
+    "tn4.0": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7095",
+    "uk.1": "https://www.unicode.org/irg/docs/n2686r-UK_2024_sub_001.pdf#page=13",
+    "uk.3": "https://iiif.lib.harvard.edu/manifests/view/drs:428271758$25i"
+  },
+  "books": {
+    "history/jiu-tang-shu": {"before":{"files":200,"hanzi":1969840,"emptyFiles":0,"hanziHash":"e2bba704da89bcc23bc2b672f5769e7b","titlesHash":"fe48c1d99621e6d0c5391c4b1e851bce","rawHash":"063c4a1d9081ab46236d2ca231c4fb51"},"after":{"files":200,"hanzi":1969843,"emptyFiles":0,"hanziHash":"34e4137d228847100670cb680ea6d43f","titlesHash":"fe48c1d99621e6d0c5391c4b1e851bce","rawHash":"bda78d30a3ae64be2ce5297a89df8ad0"}},
+    "history/ming-shi": {"before":{"files":332,"hanzi":2892925,"emptyFiles":0,"hanziHash":"bccc464ed4c4552342749ecf44ef6ef4","titlesHash":"c622875924757ef55271d8914c6c52dd","rawHash":"16b494be3ba1ca9a970b3e51282fe68a"},"after":{"files":332,"hanzi":2892930,"emptyFiles":0,"hanziHash":"5556bf3fb4ddd2249ec275a34538cb65","titlesHash":"c622875924757ef55271d8914c6c52dd","rawHash":"e1a06f2b06a3883018be2eb22a8d9563"}}
+  },
+  "files": {
+    "jiu-tang-shu/001-030/jiu-tang-shu-017.md": {"before":"b157f1d8f1f64ad7368641fd141569ac145759f02cecaa5f561d9d9e84e1407b","after":"d8eafada1bed2349dc8a937ae9fae6445a4312e21be442b06e1e7923a69bf17f","puaRemoved":1,"kanaRemoved":0,"squareRemoved":0,"hanziDelta":1,"edits":[[127,421,"","𥰭","异","p1.0 ta1.1 tb1.2"]]},
+    "jiu-tang-shu/061-090/jiu-tang-shu-071.md": {"before":"6f2a2b727be130a65a151f932a2c13d82f321baded6feac662749ab121a87413","after":"4cdb8c81bf092e58b57335ecddd69413328781df336101df5fac3fc00cdf9ccd","puaRemoved":1,"kanaRemoved":0,"squareRemoved":0,"hanziDelta":1,"edits":[[49,425,"","罻","校","tff2.0 ta2.1 L1 L2 L3"]]},
+    "jiu-tang-shu/181-200/jiu-tang-shu-186.md": {"before":"453277ac93a708d5bf84dbaeb1c138cd5faf7944148c8babdcb6741cccae9035","after":"66b3cea2ca3c2181660121b73897fd275a50e410703267acb70d52b539dab5f9","puaRemoved":1,"kanaRemoved":0,"squareRemoved":0,"hanziDelta":1,"edits":[[167,113,"","岊","异","tn3.0 tf4.0 tn4.0 L4 tb33.0"]]},
+    "ming-shi/271-300/ming-shi-294.md": {"before":"3a144887bbdd66106a93df9f308d6460d19037bd7f851e8e2f7c2b7e4fb67f93","after":"c0010f8770715e84a9cf4ff94a5069258d0b55787c27599cf17fecb1d1569239","puaRemoved":1,"kanaRemoved":0,"squareRemoved":0,"hanziDelta":3,"edits":[[13,102,"{川}","〔⿱雨川〕","构","mg1.0 tg1.1 uk.1 L5"],[69,2,"同邑熊，字渭公","同邑熊〔⿱雨川〕，字渭公","补","mg1.0 tg1.1 uk.1 L5"]]},
+    "ming-shi/301-330/ming-shi-309.md": {"before":"1178041174bb1c717b67a9b7e476888ebedc7721bf04d8d47f1dcc88ac366ca1","after":"9dd8ee4dc6c54a75f7c80873b0ab74f9a1dd3b93c7dfdd1eaa1ae5a2a84c90f6","puaRemoved":1,"kanaRemoved":0,"squareRemoved":0,"hanziDelta":1,"edits":[[72,179,"受","〔⿰木受〕","构","mg2.0 tg2.0 tg2.1 L5"]]},
+    "ming-shi/301-330/ming-shi-317.md": {"before":"54133f98ac856750ad5274fb6d90bfef8e07de3ca8ac2290f4c42763a8d08913","after":"565566afebc1f5c3a057ddc4f30f79dd8fecbab272343db6efa57afd95e773c4","puaRemoved":1,"kanaRemoved":0,"squareRemoved":0,"hanziDelta":1,"edits":[[99,271,"窄","〔⿰石窄〕","构","mg3.0 uk.3 L5"]]}
+  }
+}
