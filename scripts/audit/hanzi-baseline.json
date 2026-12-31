@@ -3621,10 +3621,10 @@
   "history/liao-shi": {
    "emptyFiles": 0,
    "files": 116,
-   "hanzi": 304765,
-   "hanziHash": "6b5c04a592ccc312e148acd9e37fbbd6",
+   "hanzi": 314439,
+   "hanziHash": "3cd50e9d31b45bd603cbaa551f1fe540",
    "path": "history/liao-shi",
-   "rawHash": "e2f5921c76ecc74e2a9d9e5bc46e6e7b",
+   "rawHash": "c2091d11522dcb9de7578d7b9127eeb0",
    "titlesHash": "a4910d25491467dc114fb17b13043999"
   },
   "history/luo-yang-qie-lan-ji": {
@@ -8024,6 +8024,6 @@
  "totals": {
   "books": 891,
   "files": 116498,
-  "hanzi": 108779228
+  "hanzi": 108788902
  }
 }

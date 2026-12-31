@@ -1,0 +1,123 @@
+{
+  "root": "base-data/history",
+  "revision": "1b6df788ca0dca6199ced82b8d28ffdc266a2ce2",
+  "date": "2026-12-31",
+  "before": {
+    "files": 116,
+    "hanzi": 304765,
+    "emptyFiles": 0,
+    "hanziHash": "6b5c04a592ccc312e148acd9e37fbbd6",
+    "titlesHash": "a4910d25491467dc114fb17b13043999",
+    "rawHash": "e2f5921c76ecc74e2a9d9e5bc46e6e7b"
+  },
+  "files": {
+    "liao-shi/031-060/liao-shi-043.md": {
+      "issue": "H020",
+      "removed": "〈（書540－564頁有表）〉",
+      "grid": "https://daizhige.org/史藏/正史/辽史/卷043.html",
+      "comparison": "https://skqs.dazhishi.com/show_qpywnjnrdv.html",
+      "beforeSHA256": "4a6a9a4b72708f9655364ceab5f9a695050d6816a9105bdf36a357452f212172",
+      "afterSHA256": "172fcfc61d58be79fdee1469a6b63c872109ab3c4b053c3392dec2bff9474e9e",
+      "tableSHA256": "de553bb09ab63b595f7a815c060c7457296b8dbf286d30717e759a8cb36114cc",
+      "tableRowsColumns": [
+        [
+          72,
+          13
+        ]
+      ],
+      "years": 72,
+      "filledMonthCells": 74,
+      "emptyMonthCells": 790,
+      "comparisonMissingBlanksByRow": {
+        "5": 10,
+        "21": 1,
+        "37": 4,
+        "53": 5,
+        "68": 7,
+        "72": 9
+      },
+      "tableHanzi": 521,
+      "netHanzi": 517,
+      "edits": [
+        {
+          "row": 32,
+          "column": 1,
+          "where": "聖宗開泰元年",
+          "was": "閏泰",
+          "now": "開泰",
+          "evidence": "liao-shi/001-030/liao-shi-015.md#L19"
+        }
+      ]
+    },
+    "liao-shi/031-060/liao-shi-044.md": {
+      "issue": "H021",
+      "removed": "〈（見書568－677頁有表）〉",
+      "grid": "https://daizhige.org/史藏/正史/辽史/卷044.html",
+      "comparison": "https://skqs.dazhishi.com/show_kzdeoeopdn.html",
+      "beforeSHA256": "ae5528bd696c8c59f6e934bd9cd986517213ddc461e7ed24cb70b87c90494743",
+      "afterSHA256": "109b17cc539ac8c086c14851a48fa0da860f991ec3147e512ddaf04c67f58960",
+      "tableSHA256": "cbf6db2bac7bd4249de53e4ee7b1a0a8a0a6bf73f89874fbf8079a7b2e38b748",
+      "tableRowsColumns": [
+        [
+          876,
+          4
+        ]
+      ],
+      "years": 219,
+      "filledMonthCells": 2352,
+      "emptyMonthCells": 276,
+      "comparisonMissingBlanksByRow": {
+        "71": 1,
+        "174": 4,
+        "175": 3,
+        "320": 1,
+        "327": 1,
+        "454": 1
+      },
+      "tableHanzi": 9154,
+      "netHanzi": 9149,
+      "edits": [
+        {
+          "row": 5,
+          "column": 4,
+          "where": "太祖二年三月",
+          "was": "任申",
+          "now": "壬申",
+          "evidence": "xin-wu-dai-shi/001-030/xin-wu-dai-shi-002.md#L17"
+        },
+        {
+          "row": 26,
+          "column": 4,
+          "where": "太祖七年六月",
+          "was": "任申",
+          "now": "壬申",
+          "evidence": "jiu-wu-dai-shi/001-030/jiu-wu-dai-shi-028.md#L33"
+        },
+        {
+          "row": 159,
+          "column": 4,
+          "where": "會同九年九月",
+          "was": "戌子",
+          "now": "戊子",
+          "evidence": "https://ctext.org/date.pl?entityid=38410&if=en&month=9&remap=gb&year=3"
+        },
+        {
+          "row": 311,
+          "column": 3,
+          "where": "統和二年八月",
+          "was": "戌寅",
+          "now": "戊寅",
+          "evidence": "https://ytliu0.github.io/ChineseCalendar/LiaoJinYuan_calendars_chinese.html"
+        }
+      ]
+    }
+  },
+  "after": {
+    "files": 116,
+    "hanzi": 314431,
+    "emptyFiles": 0,
+    "hanziHash": "b555046d6ed5383acaa15d8f87a43604",
+    "titlesHash": "a4910d25491467dc114fb17b13043999",
+    "rawHash": "96f85c6e8c6a428d0062eccdab88a726"
+  }
+}
