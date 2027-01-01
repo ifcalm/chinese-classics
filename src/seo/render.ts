@@ -134,9 +134,14 @@ export function historyTable(block: string, bookId: string) {
   if (bookId === 'history/ming-shi' && mingWithoutHeader(rows)) {
     return { header: null, rows }
   }
-  // 《宋史》赤道、黄道过宫两表原无栏题。
-  if (bookId === 'history/song-shi' && width === 4 && rows.every(row => row[0].endsWith('度'))) {
-    return { header: null, rows }
+  if (bookId === 'history/song-shi') {
+    // 赤道、黄道过宫两表原无栏题。
+    if (width === 4 && rows.every(row => row[0].endsWith('度'))) return { header: null, rows }
+    // 宗室世系按辈次排十三栏。续表可从第二至第四栏起，首行的爵号、人名也是数据。
+    if (width === 13 && rows.length >= 10 && rows[0].slice(0, 4).some(c => /[王公侯]/.test(c)) &&
+        rows.every(row => row.some(Boolean))) {
+      return { header: null, rows }
+    }
   }
   // 《宋书》元嘉历限数、间数表每月一行，首行立春、雨水也是数据。
   if (bookId === 'history/song-shu' && width === 2 && rows.length === 12 &&

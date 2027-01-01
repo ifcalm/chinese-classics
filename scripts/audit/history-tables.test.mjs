@@ -14,10 +14,11 @@ const round20 = JSON.parse(read('docs/audit/history/round20.json'))
 const round21 = JSON.parse(read('docs/audit/history/round21.json'))
 const round22 = JSON.parse(read('docs/audit/history/round22.json'))
 const round23 = JSON.parse(read('docs/audit/history/round23.json'))
+const round24 = JSON.parse(read('docs/audit/history/round24.json'))
 
 test('史表列位与校勘记录一致，空单元格也参与计数', () => {
   let count = 0
-  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23].map(r => r.files))
+  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23, round24].map(r => r.files))
   for (const [path, { tableRowsColumns }] of Object.entries(files)) {
     if (!tableRowsColumns) continue
     const book = path.split('/').slice(1, 3).join('/')
@@ -36,7 +37,43 @@ test('史表列位与校勘记录一致，空单元格也参与计数', () => {
       count++
     })
   }
-  assert.equal(count, 200)
+  assert.equal(count, 236)
+})
+
+test('宋史宗室世系保留首行爵号及空格，残行、短段和他书不套用', () => {
+  const book = 'history/song-shi'
+  let count = 0
+  for (const [path, { tables }] of Object.entries(round24.files)) {
+    if (!tables) continue
+    const blocks = splitBlocks(read(path)).filter(block => block.startsWith('|'))
+    blocks.forEach((block, index) => {
+      const table = historyTable(block, book)
+      assert.equal(table.header, null, path)
+      const rows = block.split('\n')
+      assert.deepEqual(table.rows[0], rows[0].split('|').slice(1, -1).map(s => s.trim()))
+      assert.equal(table.rows.flat().filter(c => !c).length, tables[index].emptyCells, path)
+      assert.equal(historyTable(block, 'history/yuan-shi'), null)
+      assert.equal(historyTable(rows.slice(0, 9).join('\n'), book), null)
+      rows[1] = rows[1].replace(/^\|[^|]*/, '')
+      assert.equal(historyTable(rows.join('\n'), book), null)
+      count++
+    })
+  }
+  assert.equal(count, 36)
+})
+
+test('宋史卷二百二十至二百二十二各归本卷，分房和世次不串栏', () => {
+  const tables = volume => splitBlocks(read(`base-data/history/song-shi/211-240/song-shi-${volume}.md`))
+    .filter(block => block.startsWith('|')).map(block => historyTable(block, 'history/song-shi').rows)
+  const [[a], [b], [c], [d]] = [220, 221, 222, 234].map(tables)
+  assert.equal(a[969][9], '與櫳')
+  assert.equal(a.at(-1)[6], '伯達')
+  assert.equal(b[371][9], '與墓')
+  assert.equal(b.at(-1)[4], '東頭供奉官令檄')
+  assert.equal(c[377][9], '與瀚')
+  assert.deepEqual(tables(233).map(rows => rows.length), [543, 146, 327, 81, 10, 29])
+  assert.equal(d[803][10], '嗣瑃')
+  assert.deepEqual(d[809].slice(8, 11), ['時㣽', '若宣', '嗣鍒'])
 })
 
 function mingBlocks(volume) {
