@@ -10,7 +10,7 @@ tocOpen: false
 ShowShareButtons: false
 ---
 
-岳飛子:雲
+岳飛子：雲
 
 1	岳飛
 1.1	子 雲

@@ -3639,10 +3639,10 @@
   "history/ming-shi": {
    "emptyFiles": 0,
    "files": 332,
-   "hanzi": 2892932,
-   "hanziHash": "a8cb0841230dd27e61d6e2f4d486b7b2",
+   "hanzi": 2902605,
+   "hanziHash": "0b0adfa7eed42821ae70a8a883c3aa4e",
    "path": "history/ming-shi",
-   "rawHash": "5665ef1e4f2bd622719c8ca9c1d7d359",
+   "rawHash": "3eeb2f6797dae33c05fe53c2b34d5e2b",
    "titlesHash": "c622875924757ef55271d8914c6c52dd"
   },
   "history/ming-shi-ji-shi-ben-mo": {
@@ -3729,10 +3729,10 @@
   "history/song-shi": {
    "emptyFiles": 0,
    "files": 496,
-   "hanzi": 4132281,
-   "hanziHash": "83018dea6a7db255bc94e9a86d535af7",
+   "hanzi": 4145634,
+   "hanziHash": "43850a020abb695a6708d3311a587970",
    "path": "history/song-shi",
-   "rawHash": "bbb2a3303ca90d020b688ef8ac7c3eea",
+   "rawHash": "8064de4e8826eac368c2caeb5bf51f91",
    "titlesHash": "8fbfc683f7a6493cad2f05aed4cc9403"
   },
   "history/song-shu": {

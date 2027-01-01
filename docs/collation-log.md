@@ -2,6 +2,14 @@
 
 > 本文记录已经执行的底本交叉校验与正文修正。正文只保留原书文本；来源页脚、影印题注、网页脚注、后出校订块等移出正文，并在这里保留处理依据。
 
+## 2027-01-01 史部 · 宋史
+
+[第二十四轮](audit/history/round24.md)扫描全部 496 卷，修订正文 187 卷。校正卷二百二十至二百二十二的世系串卷，补回九张表，整理宗室世系共 36 表。另校乐器名、残损人名、夹注及引语。全书尚有 199 个缺字符号，疑难字与纪年见[待核清单](audit/history/pending-round24.md)及[逐卷记录](audit/history/round24.json)。
+
+## 2026-12-31 史部 · 明史
+
+[第二十二轮](audit/history/round22.md)恢复卷三十四的 10 张立成表。[第二十三轮](audit/history/round23.md)扫描全部 332 卷，修订 194 卷，补回卷三十八缺失的 13 张表，整理历表共 56 张。另校诸王名讳、拆字、缺字、注码及引语，移出卷六十一等处的现代夹文。全书余三个缺字符号，版本异文和数值疑点见报告及[逐卷记录](audit/history/round23.json)。
+
 ## 2026-12-23 唯识学 · 真谛译《摄大乘论》
 
 [《摄大乘论·真谛译》](../base-data/buddha/weishi/yujia/she-da-cheng-lun-zhen-di/_index.md)独立收于瑜伽行派论典，保留上、中、下三卷及卷首慧恺序，共 26,702 个汉字，含序、分题。陈隋摄论师依真谛译本讲习，参见[《摄论师的师承及其哲理》](https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-BJ001/bj089705.htm)。原有[玄奘译《摄大乘论本》](../base-data/buddha/weishi/yujia/she-da-cheng-lun-ben/_index.md)及各家释论均未改动。

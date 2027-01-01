@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-31",
+  "revision": "79d3a1272c795ba049b841d7ce6b439d5ab72795",
+  "previous": "round21.json",
+  "before": {
+    "files": 332,
+    "hanzi": 2892932,
+    "emptyFiles": 0,
+    "hanziHash": "a8cb0841230dd27e61d6e2f4d486b7b2",
+    "titlesHash": "c622875924757ef55271d8914c6c52dd",
+    "rawHash": "5665ef1e4f2bd622719c8ca9c1d7d359"
+  },
+  "sources": {
+    "402": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/402",
+    "409": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0297冊.djvu/409",
+    "dzg": "https://daizhige.org/史藏/正史/明史/卷034.html",
+    "dzs": "https://skqs.dazhishi.com/show_pwynjnnmyo.html",
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/5/53/SSID-14059739_%E6%98%8E%E5%8F%B2_%E5%8D%B7%E4%B8%89%E4%B8%80%E8%87%B3%E5%8D%B7%E4%B8%89%E4%B9%9D%EF%BC%88%E7%B4%80%E5%BF%97%EF%BC%89_%E7%AC%AC%E4%B8%89%E5%86%8A.pdf"
+  },
+  "files": {
+    "base-data/history/ming-shi/031-060/ming-shi-034.md": {
+      "beforeSHA256": "b1f3fc438c2218304192612154d3119e4e26c100d9968997e16597b58a2af92e",
+      "afterSHA256": "b2c6958387e77941f6a76d8f7f48113e7dfb66931b35f7429fc74da0f645dea5",
+      "tableRowsColumns": [
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          5
+        ],
+        [
+          183,
+          5
+        ],
+        [
+          170,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "tables": [
+        {
+          "previousLine": 21,
+          "line": 21,
+          "header": true,
+          "units": [
+            "十日",
+            "分十秒十微",
+            "百十分十秒十微",
+            "萬千百十分十秒十微",
+            "度千百十分十秒"
+          ],
+          "emptyCells": 1,
+          "tableSHA256": "0b8f04b203c7c41ae0b52523a46d48f4bbaa70fea11ee6c368a9fd30c03e64fe",
+          "pending": [
+            {
+              "row": 26,
+              "column": 4,
+              "text": "一二二四七○六二五",
+              "check": "solarAccumulation",
+              "delta": 10000000
+            },
+            {
+              "row": 33,
+              "column": 4,
+              "text": "一二八○五六一九二",
+              "check": "solarAccumulation",
+              "delta": -10000000
+            }
+          ]
+        },
+        {
+          "previousLine": 116,
+          "line": 117,
+          "header": true,
+          "units": [
+            "十日",
+            "分十秒十微",
+            "百十分十秒十微",
+            "萬千百十分十秒十微",
+            "度千百十分十秒"
+          ],
+          "emptyCells": 1,
+          "tableSHA256": "39797215857434a5293172fa0ff8f03fb3534304b2d8f3456edfa8f7e5362c0a"
+        },
+        {
+          "previousLine": 216,
+          "line": 218,
+          "header": true,
+          "units": [
+            "百十日",
+            "千百十分十秒",
+            "千百十分十秒",
+            "千百十分十秒",
+            "千百十分十秒"
+          ],
+          "emptyCells": 0,
+          "tableSHA256": "c190d69ac9ea5165ca986de088253e9e7d45f36aa3d8f4868cc296ea9a788f7b",
+          "pending": [
+            {
+              "row": 58,
+              "columns": [
+                4,
+                5
+              ],
+              "text": [
+                "一三五五",
+                "四六四五"
+              ],
+              "check": "dawnDuskSum",
+              "delta": -4000
+            },
+            {
+              "row": 81,
+              "columns": [
+                2,
+                3
+              ],
+              "text": [
+                "○八四三",
+                "九二五七"
+              ],
+              "check": "dawnDuskSum",
+              "delta": 100
+            },
+            {
+              "row": 83,
+              "columns": [
+                4,
+                5
+              ],
+              "text": [
+                "六三六六",
+                "二六三四"
+              ],
+              "check": "dawnDuskSum",
+              "delta": -1000
+            },
+            {
+              "row": 84,
+              "columns": [
+                2,
+                3
+              ],
+              "text": [
+                "八八六九",
+                "一一三二"
+              ],
+              "check": "dawnDuskSum",
+              "delta": 1
+            }
+          ]
+        },
+        {
+          "previousLine": 406,
+          "line": 409,
+          "header": true,
+          "units": [
+            "百十限",
+            "十日千百十分",
+            "十分十秒十微十纖",
+            "度十分十秒十微十纖",
+            "度十分十秒",
+            "度十分十秒"
+          ],
+          "emptyCells": 11,
+          "tableSHA256": "0b0f916ff8c638f675be88bdcd330a43f3a132dc82597657eb66d8cd63f3d46f",
+          "markerRow": 85,
+          "numberedRows": 169,
+          "pending": [
+            {
+              "row": 19,
+              "column": 6,
+              "text": "九九八九",
+              "check": "lunarMirror",
+              "delta": 4
+            },
+            {
+              "row": 36,
+              "column": 5,
+              "text": "一一七五一",
+              "check": "lunarMirror",
+              "delta": -1
+            },
+            {
+              "row": 28,
+              "column": 4,
+              "text": "二七三○八八一五二",
+              "check": "lunarAccumulationMirror",
+              "delta": 27
+            }
+          ]
+        },
+        {
+          "previousLine": 581,
+          "line": 585,
+          "header": true,
+          "units": [
+            "",
+            "百十度十分十秒十微十纖",
+            "",
+            "百十度十分十秒十微十纖",
+            "",
+            "百十度十分十秒十微十纖"
+          ],
+          "emptyCells": 2,
+          "tableSHA256": "9329cca9bb77b461a89f8914cfa11a4babf912b9ebd4116008eda283603d7183"
+        },
+        {
+          "previousLine": 590,
+          "line": 595,
+          "header": true,
+          "units": [
+            "策",
+            "度十分十秒十微十纖",
+            "度十分十秒十微十纖",
+            "十度十分十秒十微十纖",
+            "百十度十分十秒十微十纖"
+          ],
+          "emptyCells": 0,
+          "tableSHA256": "34d42a41a63288f6b63fc6ae399e9746d64d8ce4003653e734ecf538ff098167",
+          "pending": [
+            {
+              "row": 4,
+              "column": 5,
+              "text": "六六○一七二三五九○",
+              "check": "planetAccumulation",
+              "delta": -2
+            }
+          ]
+        },
+        {
+          "previousLine": 619,
+          "line": 625,
+          "header": true,
+          "units": [
+            "策",
+            "度十分十秒十微十纖",
+            "十度十分十秒十微十纖",
+            "十度十分十秒十微十纖",
+            "百十度十分十秒十微十纖"
+          ],
+          "emptyCells": 0,
+          "tableSHA256": "11531e51cbfd4e3cb1ca301ba7ed4fe0bf0307fd15c23280610e99e7b8c5f57c",
+          "pending": [
+            {
+              "row": 3,
+              "column": 5,
+              "text": "六九八○九三九四六九",
+              "check": "planetAccumulation",
+              "delta": 200000
+            }
+          ]
+        },
+        {
+          "previousLine": 649,
+          "line": 655,
+          "header": true,
+          "units": [
+            "策",
+            "度十分十秒十微十纖",
+            "度十分十秒十微十纖",
+            "十度十分十秒十微十纖",
+            "百十度十分十秒十微十纖"
+          ],
+          "emptyCells": 0,
+          "tableSHA256": "dfb870530ca69b35a08277f91cd47900e690ad47ce29968cd3addad713edde3f",
+          "pending": [
+            {
+              "row": 23,
+              "column": 5,
+              "text": "三四八五○八三七九九九",
+              "check": "planetAccumulation",
+              "delta": 10000000
+            }
+          ]
+        },
+        {
+          "previousLine": 678,
+          "line": 685,
+          "header": true,
+          "units": [
+            "策",
+            "度十分十秒十微十纖",
+            "度十分十秒十微十纖",
+            "十度十分十秒十微十纖",
+            "百十度十分十秒十微十纖"
+          ],
+          "emptyCells": 0,
+          "tableSHA256": "1a34192b6549c1c64dd365182f506f5b91c936a028fb636c4048aa25e9677571",
+          "pending": [
+            {
+              "row": 1,
+              "column": 5,
+              "text": "一五七四九一一一三五",
+              "check": "planetAccumulation",
+              "delta": -4
+            }
+          ]
+        },
+        {
+          "previousLine": 707,
+          "line": 715,
+          "header": true,
+          "units": [
+            "策",
+            "度十分十秒十微十纖",
+            "度十分十秒十微十纖",
+            "十度十分十秒十微十纖",
+            "百十度十分十秒十微十纖"
+          ],
+          "emptyCells": 0,
+          "tableSHA256": "8e065e9e4f9f5b45ed3843a39ef2fb1f1a44e1ab9fbfa642b9f66ba0363d9636"
+        }
+      ],
+      "edits": []
+    }
+  },
+  "after": {
+    "files": 332,
+    "hanzi": 2892932,
+    "emptyFiles": 0,
+    "hanziHash": "a8cb0841230dd27e61d6e2f4d486b7b2",
+    "titlesHash": "c622875924757ef55271d8914c6c52dd",
+    "rawHash": "568e1c9dcc50595912adb30485a91552"
+  }
+}

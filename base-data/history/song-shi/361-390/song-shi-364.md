@@ -10,7 +10,7 @@ tocOpen: false
 ShowShareButtons: false
 ---
 
-韓世忠子:彥直
+韓世忠子：彥直
 
 1	韓世忠
 1.1	子 彥直
