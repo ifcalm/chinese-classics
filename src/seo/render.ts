@@ -49,6 +49,67 @@ export function paragraphClass(bookId: string, block: string): string {
   return keepLines ? 'reader__text reader__text--lines' : 'reader__text'
 }
 
+// 《明史》立成表的单位行随栏题固定。只匹配已核过的单位组合，度率表从一策起。
+function mingTableHeader(labels: string[], units: string[], first: string) {
+  if (first === '一' && labels.join('|') === '入曆策|度率|入曆策|度率|入曆策|度率') {
+    if (!units.every((unit, i) => unit === (i % 2 ? '百十度十分十秒十微十纖' : ''))) return null
+  } else if (first === '初') {
+    const pattern = units.join('|')
+    const arc = labels.length === 6 && ['十度十分', '十度分'].includes(units[0]) &&
+      units.slice(1).every(cell => cell === '十度十分十秒')
+    const dayNight = labels[0] === '黃道積度' && labels[3] === '出入差刻分' &&
+      pattern === '十度十分|十度十分十秒|百十度十分十秒|刻十分十秒|十刻十分十秒|十刻十分十秒'
+    const sun = labels[0] === '積日' && labels[1] === '平立合差' &&
+      pattern === '十日|分十秒十微|百十分十秒十微|萬千百十分十秒十微|度千百十分十秒'
+    const twilight = labels[0] === '積日' && labels[1] === '冬至後晨分' &&
+      pattern === '百十日|千百十分十秒|千百十分十秒|千百十分十秒|千百十分十秒'
+    const moon = labels[0] === '限數' && labels[2] === '益分' &&
+      pattern === '百十限|十日千百十分|十分十秒十微十纖|度十分十秒十微十纖|度十分十秒|度十分十秒'
+    const planets = labels.join('|') === '入曆|損益率|盈縮積|行定度|行積度' &&
+      /^策\|度十分十秒十微十纖\|十?度十分十秒十微十纖\|十度十分十秒十微十纖\|百十度十分十秒十微十纖$/.test(pattern)
+    if (!(arc || dayNight || sun || twilight || moon || planets)) return null
+  } else {
+    return null
+  }
+  return labels.map((name, i) => units[i] ? `${name}〈${units[i]}〉` : name)
+}
+
+// 卷三十五、三十六的无栏题小表。首行也是数据，须核对整组宿次、日序或宫序。
+function mingWithoutHeader(rows: string[][]) {
+  const width = rows[0].length
+  const cells = rows.flat()
+  const initials = cells.map(s => s[0]).join('')
+  const mansions = '箕斗牛女虛危室壁奎婁胃昴畢觜參井鬼柳星張翼軫角亢氐房心尾'
+  if (width === 7 && rows.length === 4) {
+    return (initials === mansions || initials === mansions.slice(4) + mansions.slice(0, 4)) &&
+      cells.every(s => /^.[初○一二三四五六七八九十]+$/.test(s))
+  }
+  if (width === 3 && rows.length === 4) {
+    return initials === '亥戌酉申未午巳辰卯寅丑子' &&
+      cells.every(s => mansions.includes(s[1]) && s.includes('度'))
+  }
+  if (width !== 4) return false
+  if (rows.length === 4) {
+    return cells.join('|') === '經望|盈縮曆|盈縮差|遲疾曆|遲疾差|加減差|定望|入交汎分|定入遲疾曆|定限|定限行度|晨分|日出分|昏分|日入分|限數'
+  }
+  if (rows.length === 2) {
+    return cells.filter((_, i) => i % 2 === 0).join('|') === '十七日|十六日|十五日|十四日' &&
+      rows.every(r => r[1].includes('秒') && r[3].includes('秒'))
+  }
+  if (rows.length !== 7) return false
+  if (initials === mansions) return cells.every(s => s.includes('度'))
+  if (cells[0].startsWith('初日')) {
+    const days = '初 一 二 三 四 五 六 七 八 九 十 十一 十二 十三 十四 十五 十六 十七 十八 十九 二十 二十一 二十二 二十三 二十四 二十五 二十六 二十七'.split(' ')
+    return rows.every((row, i) => row.every((s, j) => s.startsWith(days[j * 7 + i] + '日') && s.includes('度')))
+  }
+  // 交宫积日钤每行两组，末行右半留空，末宫复归首宫。
+  const reverse = cells[1].includes('退入')
+  const cycle = reverse ? '卯辰巳午未申酉戌亥子丑寅卯' : '丑子亥戌酉申未午巳辰卯寅丑'
+  return cells.slice(-2).every(s => !s) && cells.slice(0, -2).every((s, i) => i % 2
+    ? s.endsWith((reverse ? '度退入' : '度入') + cycle[(i - 1) / 2])
+    : mansions.includes(s[0]) && s.includes('日'))
+}
+
 /** 只识别完整等宽的史表，空格保留列位。残表仍按原文输出，避免错配。 */
 export function historyTable(block: string, bookId: string) {
   if (!bookId.startsWith('history/') || !block.startsWith('|')) return null
@@ -58,17 +119,20 @@ export function historyTable(block: string, bookId: string) {
   const width = rows[0].length
   if (width < 2 || !rows.every(row => row.length === width)) return null
   if (rows.length > 2 && rows[1].every(cell => /^-{3,}$/.test(cell))) {
-    // 《明史》卷三十二、三十三立成表的单位另占一行，随栏题固定，数据从「初」开始。
-    const units = rows[2]
-    if (bookId === 'history/ming-shi' && width === 6 && rows[3]?.[0] === '初') {
-      const arc = ['十度十分', '十度分'].includes(units[0]) && units.slice(1).every(cell => cell === '十度十分十秒')
-      const dayNight = rows[0][0] === '黃道積度' && rows[0][3] === '出入差刻分' &&
-        units.join('|') === '十度十分|十度十分十秒|百十度十分十秒|刻十分十秒|十刻十分十秒|十刻十分十秒'
-      if (arc || dayNight) {
-        return { header: rows[0].map((name, i) => `${name}〈${units[i]}〉`), rows: rows.slice(3) }
+    if (bookId === 'history/ming-shi' && rows.length > 3) {
+      const header = mingTableHeader(rows[0], rows[2], rows[3][0])
+      if (header) {
+        // 太阴表八十四限起改用损分，保留原表的分界行。
+        if (rows[0][2] === '益分' && rows.some(row => row.join('|') === '||損分|||')) {
+          header[2] = `益分／損分〈${rows[2][2]}〉`
+        }
+        return { header, rows: rows.slice(3) }
       }
     }
     return { header: rows[0], rows: rows.slice(2) }
+  }
+  if (bookId === 'history/ming-shi' && mingWithoutHeader(rows)) {
+    return { header: null, rows }
   }
   // 《宋史》赤道、黄道过宫两表原无栏题。
   if (bookId === 'history/song-shi' && width === 4 && rows.every(row => row[0].endsWith('度'))) {

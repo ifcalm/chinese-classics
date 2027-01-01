@@ -10,7 +10,7 @@ tocOpen: false
 ShowShareButtons: false
 ---
 
-于謙子:冕 附:吳寧 王偉
+于謙子：冕 附：吳寧 王偉
 
 1	于謙
 1.1	子 冕

@@ -10,7 +10,7 @@ tocOpen: false
 ShowShareButtons: false
 ---
 
-李成梁子:如松 如柏 如楨 如樟 如梅 麻貴兄:錦
+李成梁子：如松 如柏 如楨 如樟 如梅 麻貴兄：錦
 
 1	李成梁
 1.1	子 如松

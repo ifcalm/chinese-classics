@@ -12,10 +12,12 @@ const round18 = JSON.parse(read('docs/audit/history/round18.json'))
 const round19 = JSON.parse(read('docs/audit/history/round19.json'))
 const round20 = JSON.parse(read('docs/audit/history/round20.json'))
 const round21 = JSON.parse(read('docs/audit/history/round21.json'))
+const round22 = JSON.parse(read('docs/audit/history/round22.json'))
+const round23 = JSON.parse(read('docs/audit/history/round23.json'))
 
 test('史表列位与校勘记录一致，空单元格也参与计数', () => {
   let count = 0
-  const files = { ...audit.files, ...round17.files, ...round18.files, ...round19.files, ...round20.files, ...round21.files }
+  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23].map(r => r.files))
   for (const [path, { tableRowsColumns }] of Object.entries(files)) {
     if (!tableRowsColumns) continue
     const book = path.split('/').slice(1, 3).join('/')
@@ -34,7 +36,118 @@ test('史表列位与校勘记录一致，空单元格也参与计数', () => {
       count++
     })
   }
-  assert.equal(count, 134)
+  assert.equal(count, 200)
+})
+
+function mingBlocks(volume) {
+  return splitBlocks(read(`base-data/history/ming-shi/031-060/ming-shi-0${volume}.md`))
+    .filter(block => block.startsWith('|'))
+}
+
+test('明史宿次、月行和交宫小表不把首行当栏题，残表和其他书不套用', () => {
+  const book = 'history/ming-shi'
+  const a = mingBlocks(35)
+  const b = mingBlocks(36)
+  for (const block of [...a.slice(0, 5), a[6], b[0], b[6], b[8], b[10], b[12]]) {
+    const table = historyTable(block, book)
+    assert.equal(table.header, null)
+    assert.equal(table.rows.length, block.split('\n').length)
+    assert.equal(historyTable(block, 'history/yuan-shi'), null)
+    assert.equal(historyTable(block.split('\n').slice(1).join('\n'), book), null)
+  }
+  assert.equal(historyTable(a[0].replace('虛', '危'), book), null)
+  assert.equal(historyTable(a[4].replace('十四日', '十五日'), book), null)
+  assert.equal(historyTable(b[12].replace('退入卯', '退入辰'), book), null)
+  assert.equal(historyTable(a[5], book).rows[0][0], '初日')
+  for (const i of [7, 9, 11]) {
+    assert.deepEqual(historyTable(b[i], book).header.slice(2, 5), ['宿零分', '日分', '全日分'])
+    assert.deepEqual(historyTable(b[i + 1], book).rows.at(-1).slice(2), ['', ''])
+  }
+  for (const block of b.slice(1, 6)) {
+    const stops = historyTable(block, book).rows.filter(row => row[0].endsWith('留'))
+    assert.equal(stops.length, 2)
+    assert.ok(stops.every(row => row[1] && !row.slice(2).some(Boolean)))
+  }
+})
+
+test('明史卷三十八的十三张表均保留正逆两行引数和首尾宫位', () => {
+  const blocks = mingBlocks(38)
+  assert.equal(blocks.length, 13)
+  for (const block of blocks) {
+    const { header, rows } = historyTable(block, 'history/ming-shi')
+    assert.ok(rows.slice(0, -1).every(r => ['度', '分', '秒'].includes(r[2])))
+    assert.equal(header[2], '順')
+    assert.equal(rows.at(-1)[2], '逆')
+    assert.deepEqual(header.slice(3, -1).reverse(), rows.at(-1).slice(3, -1))
+    assert.deepEqual(rows.slice(0, -1).filter(r => r[0]).map(r => r[0]), ['初宮', '一宮', '二宮', '三宮', '四宮', '五宮'])
+    assert.deepEqual(rows.filter(r => r.at(-1)).map(r => r.at(-1)), ['十一宮', '十宮', '九宮', '八宮', '七宮', '六宮'])
+  }
+})
+
+test('明史卷三十九纬度表的度分配对，顺留第五宫没有错位，凌犯三表分别起排', () => {
+  const tables = mingBlocks(39).map(b => historyTable(b, 'history/ming-shi'))
+  for (const { header, rows } of tables.slice(0, 10)) {
+    assert.equal(header[1], '自行定度')
+    for (let i = 3; i < header.length - 1; i += 2) {
+      assert.ok(header[i] && !header[i + 1])
+      assert.deepEqual(rows[0].slice(i, i + 2), ['度', '分'])
+      assert.ok(rows.slice(1).every(row => row[i + 1]))
+    }
+  }
+  assert.deepEqual(tables[2].rows[6].slice(25, 27), ['', '二三'])
+  assert.equal(tables[3].rows[12][24], '三三')
+  assert.deepEqual(tables[13].rows[26].slice(0, 4), ['五', '○', '七', '○○'])
+  assert.equal(tables[13].rows[26].at(-1), '○八')
+  assert.deepEqual(tables.slice(-3).map(t => t.header[2]), ['辰初', '', '丑正'])
+  for (const { rows } of tables.slice(-3)) {
+    assert.equal(rows[0][1], '刻　分')
+    assert.equal(rows[1][0], '午　後')
+    assert.ok(rows.slice(3).every(r => /^度　?分$/.test(r[0])))
+  }
+  assert.deepEqual(tables.at(-1).rows.at(-1).slice(-4), ['七三○', '', '', ''])
+})
+
+const ming34 = splitBlocks(read('base-data/history/ming-shi/031-060/ming-shi-034.md'))
+  .filter(block => block.startsWith('|'))
+
+test('明史卷三十四日月立成表保留积日、晨昏配对和益损分界', () => {
+  const [winter, summer, twilight, moon] = ming34.map(block => historyTable(block, 'history/ming-shi'))
+  for (const [table, last] of [[winter, '八九'], [summer, '九四'], [twilight, '一八二'], [moon, '一六八']]) {
+    assert.equal(table.rows[0][0], '初')
+    assert.equal(table.rows.at(-1)[0], last)
+  }
+  assert.equal(winter.header[3], '盈積度〈萬千百十分十秒十微〉')
+  assert.equal(summer.header[3], '縮積度〈萬千百十分十秒十微〉')
+  assert.equal(winter.rows[0][3], '')
+  assert.equal(summer.rows[0][3], '')
+  assert.deepEqual(twilight.header.map(s => s.split('〈')[0]),
+    ['積日', '冬至後晨分', '冬至後昏分', '夏至後晨分', '夏至後昏分'])
+  assert.deepEqual(twilight.rows[0], ['初', '二六八一七○', '七三一八三○', '一八一八三○', '八一八一七○'])
+  assert.ok(twilight.rows.every(row => row.every(Boolean)))
+  assert.equal(moon.header[2], '益分／損分〈十分十秒十微十纖〉')
+  assert.deepEqual(moon.rows.slice(83, 86).map(r => r[0]), ['八三', '', '八四'])
+  assert.deepEqual(moon.rows[84], ['', '', '損分', '', '', ''])
+  assert.deepEqual(moon.rows.at(-1), ['一六八', '一三七七七三', '', '', '', ''])
+})
+
+test('明史五星度率十一策及各星盈缩两组齐全，火星首格没有断行', () => {
+  const book = 'history/ming-shi'
+  const [rates, ...planets] = ming34.slice(4).map(block => historyTable(block, book))
+  assert.deepEqual(rates.header, Array(3).fill(['入曆策', '度率〈百十度十分十秒十微十纖〉']).flat())
+  assert.deepEqual(rates.rows.flatMap(row => [row[0], row[2], row[4]]),
+    ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '一一', ''])
+  assert.deepEqual(rates.rows.at(-1).slice(-2), ['', ''])
+  const cycle = '初 一 二 三 四 五 六 七 八 九 十 十一'.split(' ')
+  for (const [i, { header, rows }] of planets.entries()) {
+    assert.equal(header[2], i === 1 ? '盈縮積〈十度十分十秒十微十纖〉' : '盈縮積〈度十分十秒十微十纖〉')
+    assert.deepEqual(rows.map(row => row[0]), [...cycle, ...cycle])
+    assert.match(rows[0][2], /^盈/)
+    assert.match(rows[12][2], /^縮/)
+    assert.equal(rows.at(-1)[4], '三六五二五七五○○○○')
+  }
+  assert.equal(planets[1].rows[0][1], '益一一五八○三九三三四')
+  assert.equal(historyTable(ming34[6].replace('策 | 度', '策 | 十度'), book).rows[0][0], '策')
+  assert.equal(historyTable(ming34[6], 'history/yuan-shi').rows[0][0], '策')
 })
 
 const ming33 = splitBlocks(read('base-data/history/ming-shi/031-060/ming-shi-033.md'))
