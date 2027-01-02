@@ -16,10 +16,11 @@ const round22 = JSON.parse(read('docs/audit/history/round22.json'))
 const round23 = JSON.parse(read('docs/audit/history/round23.json'))
 const round24 = JSON.parse(read('docs/audit/history/round24.json'))
 const round28 = JSON.parse(read('docs/audit/history/round28.json'))
+const round29 = JSON.parse(read('docs/audit/history/round29.json'))
 
 test('史表列位与校勘记录一致，空单元格也参与计数', () => {
   let count = 0
-  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23, round24, round28].map(r => r.files))
+  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23, round24, round28, round29].map(r => r.files))
   for (const [path, { tableRowsColumns }] of Object.entries(files)) {
     if (!tableRowsColumns) continue
     const book = path.split('/').slice(1, 3).join('/')
@@ -38,7 +39,26 @@ test('史表列位与校勘记录一致，空单元格也参与计数', () => {
       count++
     })
   }
-  assert.equal(count, 240)
+  assert.equal(count, 244)
+})
+
+test('宋书律表保留末行小分，历表小寒、大寒跨行的数值各归原列', () => {
+  const book = 'history/song-shu'
+  const tables = volume => splitBlocks(read(`base-data/${book}/001-030/song-shu-0${volume}.md`))
+    .filter(block => block.startsWith('|'))
+    .map(block => historyTable(block, book))
+  const [pitch] = tables(11)
+  const [limits, moon, stars] = tables(12)
+  assert.equal(pitch.rows.at(-1)[2], '十七萬四千七百六十二〈三分之二，不足二千三百八十四，三分之一〉')
+  assert.deepEqual(moon.header, ['', '月行遲疾度', '損益率', '盈縮積分', '月行分'])
+  assert.equal(moon.rows.at(-1)[0], '周日')
+  const terms = '冬至 小寒 大寒 立春 雨水 驚蟄 春分 清明 穀雨 立夏 小滿 芒種 夏至 小暑 大暑 立秋 處暑 白露 秋分 寒露 霜降 立冬 小雪 大雪'.split(' ')
+  assert.deepEqual(limits.rows.map(row => row[0]), [terms.at(-1), ...terms.slice(0, -1)])
+  assert.deepEqual(stars.rows.map(row => row[0].slice(0, 2)), terms)
+  assert.deepEqual(stars.rows.slice(1, 3), [
+    ['小寒〈十二月節〉', '女二〈少〉', '百一十三〈強〉', '丈二尺三寸', '四十五〈八分〉', '五十四〈二分〉', '婁六〈半強〉', '氐七〈強〉'],
+    ['大寒〈十二月中〉', '虛五〈半弱〉', '百一十〈太弱〉', '丈一尺', '四十六〈八分〉', '五十三〈二分〉', '胃十一〈太強〉', '心〈半〉'],
+  ])
 })
 
 test('晋书卷十八两表依各自起点列满二十四气，立春至穀雨无缺行或重行', () => {
