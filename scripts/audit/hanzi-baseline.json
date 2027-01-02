@@ -3540,10 +3540,10 @@
   "history/han-shu": {
    "emptyFiles": 0,
    "files": 100,
-   "hanzi": 811728,
-   "hanziHash": "73d43d9fe82b0d0029ce0c3688d4d960",
+   "hanzi": 819740,
+   "hanziHash": "153d50a4616ccae10e62c8e0f72bc249",
    "path": "history/han-shu",
-   "rawHash": "561ce4dfd564fba9e563fa14bfa3e21d",
+   "rawHash": "a266bcba8ba9c3f6b3944fee9f05f6ef",
    "titlesHash": "7e10408e470746845cf5e0a6ea182740"
   },
   "history/hou-han-shu": {
