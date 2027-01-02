@@ -1,0 +1,6927 @@
+{
+  "date": "2027-01-02",
+  "previous": "round26.json",
+  "revision": "e215d876914264d401eb9f0eae92fe083dbdbc3f",
+  "before": {
+    "files": 65,
+    "hanzi": 690470,
+    "emptyFiles": 0,
+    "hanziHash": "275aec224179c15d1284bac25cc6f3dd",
+    "titlesHash": "a5ca6744a5749049436c18c8af3e689a",
+    "rawHash": "4629f0a310e2346c29aeb6e929043cfb"
+  },
+  "after": {
+    "files": 65,
+    "hanzi": 689882,
+    "emptyFiles": 0,
+    "hanziHash": "79a0572299d76b76651f0b3c4839a126",
+    "titlesHash": "a5ca6744a5749049436c18c8af3e689a",
+    "rawHash": "1be8e47e2025739bab3aca7b77ffd139"
+  },
+  "files": {
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-001.md": {
+      "beforeSHA256": "d3e113815af456a102ad66a3c5ff63a5730aea3236ac40ec74416ceaffd0ccd2",
+      "afterSHA256": "cb6a83afa121e667b5ae751bd036cc73225a86a43a2440d7d5df211a3fbdbe71",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷01",
+          "oldid": 14173197
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷01",
+          "oldid": 14160150
+        }
+      ],
+      "edits": [
+        {
+          "line": 143,
+          "column": 48,
+          "old": "弟",
+          "new": "第"
+        },
+        {
+          "line": 151,
+          "column": 3,
+          "old": "月",
+          "new": "年"
+        },
+        {
+          "line": 151,
+          "column": 16,
+          "old": "酋",
+          "new": "酉"
+        },
+        {
+          "line": 219,
+          "column": 872,
+          "old": "士",
+          "new": "土"
+        },
+        {
+          "line": 225,
+          "column": 151,
+          "old": "奏",
+          "new": "秦"
+        },
+        {
+          "line": 265,
+          "column": 224,
+          "old": "止",
+          "new": "士"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-002.md": {
+      "beforeSHA256": "c9ea224661ae01ad1a5776f47d040a7a1481e16634dcc8d554b70343d8099226",
+      "afterSHA256": "c9ea224661ae01ad1a5776f47d040a7a1481e16634dcc8d554b70343d8099226",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷02",
+          "oldid": 14173199
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷02",
+          "oldid": 14160154
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-003.md": {
+      "beforeSHA256": "3bdfa561dab41d3b3a235a71f651d54df3f57dd48da120b5c4ec178b8e91c20c",
+      "afterSHA256": "3bdfa561dab41d3b3a235a71f651d54df3f57dd48da120b5c4ec178b8e91c20c",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷03",
+          "oldid": 14173201
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷03",
+          "oldid": 14160156
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-004.md": {
+      "beforeSHA256": "a7392d6e69626435026ff1e613c51e92031bcc8be09510a778dea7524216ca27",
+      "afterSHA256": "100d50d4377ad93f5f32c350370f28ed6587d81f807331d88788de50eae4a4f5",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷04",
+          "oldid": 14173203
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷04",
+          "oldid": 14160158
+        }
+      ],
+      "edits": [
+        {
+          "line": 26,
+          "column": 314,
+          "old": "陵",
+          "new": "凌"
+        },
+        {
+          "line": 135,
+          "column": 6,
+          "old": "車",
+          "new": "軍"
+        },
+        {
+          "line": 184,
+          "column": 101,
+          "old": "大",
+          "new": "太"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-005.md": {
+      "beforeSHA256": "3f1726bdbf0d5637e2c7c1bb4965619544a75317968bd562801247aaf65c8dd2",
+      "afterSHA256": "71110780db0b1b58c11540f04e400bc467e0b49cebe4fa3fd7c08f34cab626c6",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷05",
+          "oldid": 14173205
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷05",
+          "oldid": 14160160
+        }
+      ],
+      "edits": [
+        {
+          "line": 17,
+          "column": 1,
+          "old": "1\t武宣卞皇后\n2\t文昭甄皇后\n3\t文德郭皇后\n4\t明悼毛皇后\n5\t明元郭皇后\n6\t【評】\n",
+          "new": ""
+        },
+        {
+          "line": 33,
+          "column": 44,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 33,
+          "column": 429,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 33,
+          "column": 554,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 35,
+          "column": 49,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 35,
+          "column": 797,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 35,
+          "column": 888,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 35,
+          "column": 1178,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 37,
+          "column": 36,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 37,
+          "column": 397,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 41,
+          "column": 171,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 41,
+          "column": 659,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 19,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 99,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 458,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 629,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 50,
+          "column": 187,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 53,
+          "column": 45,
+          "old": "立",
+          "new": "位"
+        },
+        {
+          "line": 55,
+          "column": 199,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 55,
+          "column": 325,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 60,
+          "column": 161,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 60,
+          "column": 272,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 60,
+          "column": 309,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-006.md": {
+      "beforeSHA256": "193aee23d53d4de7bc445210c4ab81c93ad337112e9b999ceabad744275050a2",
+      "afterSHA256": "193aee23d53d4de7bc445210c4ab81c93ad337112e9b999ceabad744275050a2",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷06",
+          "oldid": 14173207
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷06",
+          "oldid": 14160162
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-007.md": {
+      "beforeSHA256": "4664856b2a6a1b3dbec5039a7ff02f8e18bed364a39795d871f717759fe663c0",
+      "afterSHA256": "b47717939d60e98fc7771bd617d36f2f997d999b6d34c636c227aa9c71479811",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷07",
+          "oldid": 14173209
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷07",
+          "oldid": 14160164
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 57,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 14,
+          "column": 123,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 110,
+          "old": "（奮威）〔奮武〕",
+          "new": "奮武"
+        },
+        {
+          "line": 18,
+          "column": 171,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 241,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 265,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 309,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 60,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 310,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 333,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 436,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 46,
+          "column": 37,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 46,
+          "column": 278,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 48,
+          "column": 426,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 48,
+          "column": 488,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 50,
+          "column": 74,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 50,
+          "column": 275,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 54,
+          "column": 608,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 54,
+          "column": 667,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 54,
+          "column": 699,
+          "old": "琪",
+          "new": "璜"
+        },
+        {
+          "line": 54,
+          "column": 746,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 54,
+          "column": 805,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 58,
+          "column": 188,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 58,
+          "column": 406,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-008.md": {
+      "beforeSHA256": "b26d1f3bcc7771ae814a8ca0148ea49f5db7edacdb508b081dab5a122f03536c",
+      "afterSHA256": "ec3ec0903dccf680996440f4960836a1af4f946606efbdcbee552d093b85e345",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷08",
+          "oldid": 14173211
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷08",
+          "oldid": 14160166
+        }
+      ],
+      "edits": [
+        {
+          "line": 21,
+          "column": 133,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 23,
+          "column": 752,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 27,
+          "column": 1142,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 29,
+          "column": 1034,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 65,
+          "column": 719,
+          "old": "\n\n",
+          "new": ""
+        },
+        {
+          "line": 71,
+          "column": 1,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 77,
+          "column": 257,
+          "old": "\n\n",
+          "new": "」"
+        },
+        {
+          "line": 91,
+          "column": 283,
+          "old": "\n\n",
+          "new": ""
+        },
+        {
+          "line": 122,
+          "column": 33,
+          "old": "（杜灌）〔杜濩〕",
+          "new": "杜濩"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-009.md": {
+      "beforeSHA256": "137e87108bd7512b7a6749dbe391584f6afef6e1c9353708e2cc2b3b7946f3a2",
+      "afterSHA256": "c8f8bf1801bfc872ad9dfcbdb500148c683ab50dcfaacab185d5553cabbb36bd",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷09",
+          "oldid": 14173213
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷09",
+          "oldid": 14188554
+        }
+      ],
+      "edits": [
+        {
+          "line": 80,
+          "column": 1673,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 83,
+          "column": 70,
+          "old": "「",
+          "new": ""
+        },
+        {
+          "line": 103,
+          "column": 1484,
+          "old": "□",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-010.md": {
+      "beforeSHA256": "12b198e388e17a361694b2a5e2d0e1c30db00b5050158c843337089bf82c9f49",
+      "afterSHA256": "12b198e388e17a361694b2a5e2d0e1c30db00b5050158c843337089bf82c9f49",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷10",
+          "oldid": 14173216
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷10",
+          "oldid": 14160170
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-011.md": {
+      "beforeSHA256": "917a676a0621d6eb6c6f0f5bf049f1e1651a311a22040e9814cd080b275aff68",
+      "afterSHA256": "d74f5ea4e27f9e029ec6ebec84ec3db0a5eac3ae590e0b4f44ad208cb7771f54",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷11",
+          "oldid": 14173218
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷11",
+          "oldid": 14160172
+        }
+      ],
+      "edits": [
+        {
+          "line": 46,
+          "column": 39,
+          "old": "人",
+          "new": "入"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-012.md": {
+      "beforeSHA256": "635d239ea53afbe3d03778eda0ff61e5bae7f9976b5603f3e7604765f37755e9",
+      "afterSHA256": "b0c99b1780d5646995cc0b9d03861d1fdea8928bcf6ea68dbfcd1d43d248c144",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷12",
+          "oldid": 14173220
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷12",
+          "oldid": 14160174
+        }
+      ],
+      "edits": [
+        {
+          "line": 28,
+          "column": 101,
+          "old": "平",
+          "new": "仁"
+        },
+        {
+          "line": 28,
+          "column": 339,
+          "old": "",
+          "new": "持其笼"
+        },
+        {
+          "line": 30,
+          "column": 187,
+          "old": "方",
+          "new": "育"
+        },
+        {
+          "line": 33,
+          "column": 459,
+          "old": "■",
+          "new": "褒"
+        },
+        {
+          "line": 54,
+          "column": 124,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 122,
+          "column": 269,
+          "old": "（百官志）〔",
+          "new": ""
+        },
+        {
+          "line": 122,
+          "column": 278,
+          "old": "〕",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-013.md": {
+      "beforeSHA256": "f7e57ede69300fc817922cc77e5bddbee90900d88d5bce89012727b61412b918",
+      "afterSHA256": "20930c629cf103f869c8307b59150d5d70e829dcbaa26d33d620727fe935d68b",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷13",
+          "oldid": 14173222
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷13",
+          "oldid": 14160177
+        }
+      ],
+      "edits": [
+        {
+          "line": 18,
+          "column": 339,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 18,
+          "column": 351,
+          "old": "幽",
+          "new": "豳"
+        },
+        {
+          "line": 18,
+          "column": 356,
+          "old": "尔",
+          "new": "爾"
+        },
+        {
+          "line": 18,
+          "column": 962,
+          "old": "】",
+          "new": "〉"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-014.md": {
+      "beforeSHA256": "7f4255f4a936fd379a66de04b04796fed8e77ba87d0108c09d0d58d0fdf3d887",
+      "afterSHA256": "5939965d3eb7abd0c0d9867341c238f21e0bbb64530726731266943343b1f900",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷14",
+          "oldid": 14173224
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷14",
+          "oldid": 14160180
+        }
+      ],
+      "edits": [
+        {
+          "line": 38,
+          "column": 168,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 40,
+          "column": 461,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 44,
+          "column": 395,
+          "old": "'",
+          "new": "『"
+        },
+        {
+          "line": 44,
+          "column": 406,
+          "old": "'",
+          "new": "』"
+        },
+        {
+          "line": 58,
+          "column": 277,
+          "old": "'",
+          "new": "『"
+        },
+        {
+          "line": 58,
+          "column": 287,
+          "old": "'",
+          "new": "』"
+        },
+        {
+          "line": 120,
+          "column": 323,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 122,
+          "column": 214,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 124,
+          "column": 141,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 126,
+          "column": 319,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 190,
+          "column": 154,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 192,
+          "column": 266,
+          "old": "\n\n〈",
+          "new": "」"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-015.md": {
+      "beforeSHA256": "b59ff1400c80fb10d5c12ae6e2a68ce39331046498d7ee031473eb45d053ad89",
+      "afterSHA256": "9bd6979f9cdfdd4f872a1b5af90c923a25c32e93f5b8bee9fed87713a483440e",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷15",
+          "oldid": 14173226
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷15",
+          "oldid": 14160182
+        }
+      ],
+      "edits": [
+        {
+          "line": 58,
+          "column": 73,
+          "old": "雋",
+          "new": "俊"
+        },
+        {
+          "line": 86,
+          "column": 165,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 92,
+          "column": 51,
+          "old": "幪",
+          "new": "䝁"
+        },
+        {
+          "line": 92,
+          "column": 350,
+          "old": "（驰骑）〔骑驰〕",
+          "new": "骑驰"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-016.md": {
+      "beforeSHA256": "f100cbd1374d306410f4bbc784a0bcb14216d1589b2b87961bf2a95638c0b2f9",
+      "afterSHA256": "13f0d7bf5e74c085d0ea53bb4b74e1d5b27e1b125b04a0664baff6cb1b146d52",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷16",
+          "oldid": 14173228
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷16",
+          "oldid": 14160184
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 38,
+          "old": "衤复",
+          "new": "複"
+        },
+        {
+          "line": 94,
+          "column": 30,
+          "old": "衤复",
+          "new": "複"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-017.md": {
+      "beforeSHA256": "16f4032597a60c722cba9454f89bb89595f5fc7cca27c8c095aec0fdc417442f",
+      "afterSHA256": "fb1092996d3f07c1c7aa6f40b730bfac1e339afe2b6e15cbc2d7b965fd0ba298",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷17",
+          "oldid": 14173230
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷17",
+          "oldid": 14160186
+        }
+      ],
+      "edits": [
+        {
+          "line": 35,
+          "column": 83,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 37,
+          "column": 366,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 48,
+          "column": 90,
+          "old": "氵隐",
+          "new": "㶏"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-018.md": {
+      "beforeSHA256": "092158d7bbb00b1fa53ca0e10ff443f011804919cce8e4bb8682e6e20505c854",
+      "afterSHA256": "8984a08abfc49d55e2f677bfceb09fa6462ff19caa755c19dd98c595cbcffc9d",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷18",
+          "oldid": 14173232
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷18",
+          "oldid": 14160188
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n李典 李通 臧霸 文聘 吕虔 许褚 典韦 庞德 庞淯 阎温\n1\t李典\n2\t李通\n3\t臧霸\n3.1\t孫觀\n4\t文聘\n5\t吕虔\n5.1\t王祥\n6\t许褚\n7\t典韦\n8\t庞德\n9\t庞淯\n9.1\t母 趙娥\n10\t阎温\n10.1\t張恭\n11\t【評】",
+          "new": ""
+        },
+        {
+          "line": 41,
+          "column": 233,
+          "old": "〉\n\n〈\n\n",
+          "new": "“"
+        },
+        {
+          "line": 45,
+          "column": 372,
+          "old": "\n\n",
+          "new": "”"
+        },
+        {
+          "line": 56,
+          "column": 261,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 109,
+          "column": 770,
+          "old": "衤复",
+          "new": "複"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-019.md": {
+      "beforeSHA256": "553a2bae0fbee3ec4bfa4ba719e8a9108fb5c6a84e42368bad7032b6d0a4dfcd",
+      "afterSHA256": "1ec7a5851090f4aa170e83597f5892013081c8fc2e057995483c3a10f877a8d6",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷19",
+          "oldid": 14173234
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷19",
+          "oldid": 14160190
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n任城王曹彰 陳思王曹植 蕭懷王曹熊\n\n1\t任城王曹彰\n2\t陳思王曹植\n3\t蕭懷王曹熊\n4\t評論",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 339,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 31,
+          "column": 57,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 31,
+          "column": 178,
+          "old": "（爾）〔以〕",
+          "new": "以"
+        },
+        {
+          "line": 31,
+          "column": 191,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 31,
+          "column": 230,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 39,
+          "column": 924,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 131,
+          "column": 22,
+          "old": "『",
+          "new": "「"
+        },
+        {
+          "line": 131,
+          "column": 200,
+          "old": "",
+          "new": "」"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-020.md": {
+      "beforeSHA256": "8733135d95e8c313498bc8736383209af0bfef3cf4f0c4cb75e1d7496b217558",
+      "afterSHA256": "035b4e4526dfe85d21cbffdd71e242094e6f6ec068eca3d255a56fcc987b611f",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷20",
+          "oldid": 14173236
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷20",
+          "oldid": 14160192
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n魏武帝诸子 丰愍王曹昂 相殇王曹铄 邓哀王曹冲 彭城王曹据 燕王曹宇 沛穆王曹林 中山恭王曹衮 济阳怀王曹玹 陈留恭王曹峻 范阳闵王曹矩 赵王曹干 临邑殇公子曹上 楚王曹彪 刚殇公子曹勤 谷城殇公子曹乘 郿戴公子曹整 灵殇公子曹京 樊安公曹均 广宗殇公子曹棘 东平灵王曹徽 乐陵王曹茂 魏文帝诸子 赞哀王曹协 北海悼王曹蕤 东武阳怀王曹鉴 东海定王曹霖 元城哀王曹礼 邯郸怀王曹邕 清河悼王曹贡 广平哀王曹俨\n\n1\t魏武帝诸子\n1.1\t丰愍王曹昂\n1.2\t相殇王曹铄\n1.3\t邓哀王曹冲\n1.4\t彭城王曹据\n1.5\t燕王曹宇\n1.6\t沛穆王曹林\n1.7\t中山恭王曹衮\n1.8\t济阳怀王曹玹\n1.9\t陈留恭王曹峻\n1.10\t范阳闵王曹矩\n1.11\t赵王曹幹\n1.12\t临邑殇公子曹上\n1.13\t楚王曹彪\n1.14\t刚殇公子曹勤\n1.15\t谷城殇公子曹乘\n1.16\t郿戴公子曹整\n1.17\t灵殇公子曹京\n1.18\t樊安公曹均\n1.19\t广宗殇公子曹棘\n1.20\t东平灵王曹徽\n1.21\t乐陵王曹茂\n2\t魏文帝诸子\n2.1\t赞哀王曹协\n2.2\t北海悼王曹蕤\n2.3\t东武阳怀王曹鉴\n2.4\t东海定王曹霖\n2.5\t元城哀王曹礼\n2.6\t邯郸怀王曹邕\n2.7\t清河悼王曹贡\n2.8\t广平哀王曹俨\n3\t【評】",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-021.md": {
+      "beforeSHA256": "c1cfa73aa8949307ac9942819a835495c07d3c32e883ce1ee95793697f5e420f",
+      "afterSHA256": "b1c79907c17f56ce04cbc85170b35143b9dc6c2a236850355c30f171b593fa33",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷21",
+          "oldid": 14173238
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷21",
+          "oldid": 14160194
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n王粲 衞覬 劉廙 劉劭 傅嘏\n\n1\t王粲\n1.1\t徐幹、陳琳、阮瑀、應瑒、劉楨\n1.2\t邯鄲淳等\n1.3\t應璩\n1.4\t阮籍\n1.5\t嵇康\n1.6\t吳質\n2\t衞覬\n3\t劉廙\n4\t劉劭\n4.1\t繆襲\n4.2\t仲長統\n4.3\t蘇林等\n5\t傅嘏\n6\t【評】",
+          "new": ""
+        },
+        {
+          "line": 116,
+          "column": 354,
+          "old": "末",
+          "new": "未"
+        },
+        {
+          "line": 120,
+          "column": 419,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-022.md": {
+      "beforeSHA256": "7fa6b322c9544d9b6af52d65b0d11bb87df31352c54cc4b5108a0e4a1353545b",
+      "afterSHA256": "4942bedee5d382cb5b02cfc595789d9f8c933a2cf847de1e56099ede1a68ea06",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷22",
+          "oldid": 14173240
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷22",
+          "oldid": 14160196
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n桓阶 陈群 陈矫 徐宣 卫臻 卢毓\n\n1\t桓階\n2\t陳羣\n2.1\t子 泰\n3\t陳矫\n4\t徐宣\n5\t卫臻\n6\t卢毓\n7\t【評】",
+          "new": ""
+        },
+        {
+          "line": 103,
+          "column": 249,
+          "old": "“",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-023.md": {
+      "beforeSHA256": "9ac059c849e2e0cc82ba1a8459ec39d6bef0c0d582fd3f5e17908c935721fce4",
+      "afterSHA256": "54fc9e97c7bb98af752a335e6630a7718ffa167da2ec51572bd8f91cb843881d",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷23",
+          "oldid": 14173242
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷23",
+          "oldid": 14160198
+        }
+      ],
+      "passageHanzi": 62,
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n和洽 常林 楊俊 杜襲 趙俨 裴潜\n\n1\t和洽\n1.1\t許劭\n2\t常林\n3\t楊俊\n4\t杜襲\n5\t趙俨\n6\t裴潜\n6.1\t子 秀\n7\t【評】",
+          "new": ""
+        },
+        {
+          "line": 41,
+          "column": 400,
+          "old": "，",
+          "new": ""
+        },
+        {
+          "line": 48,
+          "column": 697,
+          "old": "鵕",
+          "new": "躧"
+        },
+        {
+          "line": 48,
+          "column": 938,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 50,
+          "column": 547,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 52,
+          "column": 217,
+          "old": "[B125]",
+          "new": "軬〈"
+        },
+        {
+          "line": 52,
+          "column": 226,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 65,
+          "column": 144,
+          "old": "原",
+          "new": "愿"
+        },
+        {
+          "line": 89,
+          "column": 292,
+          "old": "[B125]",
+          "new": "軬"
+        },
+        {
+          "line": 95,
+          "column": 57,
+          "old": "门",
+          "new": "明"
+        },
+        {
+          "line": 96,
+          "column": 1,
+          "old": "",
+          "new": "\n【評】\n\n評曰：和洽清和幹理，常林素業純固，楊俊人倫行義，杜襲溫粹識統，趙儼剛毅有度，裴潛平恆貞幹，皆一世之美士也。至林能不繫心於三司，以大夫告老，美矣哉！\n"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-024.md": {
+      "beforeSHA256": "89a0949539857e7e47d99f8256b36f20285557d8252ba37d4dd0b191064f0063",
+      "afterSHA256": "6d4ff6a5e3049a7c745b7ee38d4fa272766f45d049b5a4d8532dea4138e22418",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷24",
+          "oldid": 14173244
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷24",
+          "oldid": 14160200
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n韓曁 崔林 高柔 孫禮 王觀\n1\t韓曁\n2\t崔林\n3\t高柔\n4\t孫禮\n5\t王觀\n6\t【評】",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-025.md": {
+      "beforeSHA256": "52d8be0b2fd90028f523dc25d900fb64516f2a6d8ef10ae4eea6411c96a7579a",
+      "afterSHA256": "f9a567a4c015e9b314c3126b811af47b8230546bca9c616f70aff191a878de63",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷25",
+          "oldid": 14173247
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷25",
+          "oldid": 14160202
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n辛毗 楊阜 高堂隆\n\n1\t辛毗\n2\t楊阜\n3\t高堂隆\n3.1\t棧潛\n4\t【評】",
+          "new": ""
+        },
+        {
+          "line": 31,
+          "column": 117,
+          "old": "未",
+          "new": "末"
+        },
+        {
+          "line": 73,
+          "column": 1,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 73,
+          "column": 345,
+          "old": "，",
+          "new": "。』〈"
+        },
+        {
+          "line": 73,
+          "column": 350,
+          "old": "。』",
+          "new": "見《前漢書》。〉"
+        },
+        {
+          "line": 73,
+          "column": 499,
+          "old": "",
+          "new": "」"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-026.md": {
+      "beforeSHA256": "778beec0a415f4e953c79b3932f7ca92506c9e49ba39e011f842e469b1e14305",
+      "afterSHA256": "601bf2340576f7dba126636db05244914073a621d778cd3346d3227a82aceed2",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷26",
+          "oldid": 14173249
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷26",
+          "oldid": 14160204
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n滿寵　田豫　牽招　郭淮\n\n1\t滿寵\n2\t田豫\n3\t牽招\n4\t郭淮\n5\t【評】",
+          "new": ""
+        },
+        {
+          "line": 67,
+          "column": 369,
+          "old": "",
+          "new": "」"
+        },
+        {
+          "line": 78,
+          "column": 8,
+          "old": "羌",
+          "new": "姜"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-027.md": {
+      "beforeSHA256": "bc571a93e57e9e9b4d8a3ea55f3e887979b35455735fce0eec6668ab97fa7ede",
+      "afterSHA256": "4c0ba8b1cb7c2f5aadede52ce3ed4ed8248f8cb068eaa1134730c4b405c24656",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷27",
+          "oldid": 14173251
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷27",
+          "oldid": 14160207
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n徐邈 胡質 王昶 王基\n\n1\t徐邈\n2\t胡質\n3\t王昶\n4\t王基\n5\t【評】",
+          "new": ""
+        },
+        {
+          "line": 23,
+          "column": 224,
+          "old": "車",
+          "new": "軍"
+        },
+        {
+          "line": 49,
+          "column": 166,
+          "old": "弈",
+          "new": "奕"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-028.md": {
+      "beforeSHA256": "8aed554abcfc306fef5e812197de979cd04b21c99004f9e9d77e42c06fc22a99",
+      "afterSHA256": "6c94c76d749b337572ea22d0f5bf9797695028fdbea54e791a836d65557e5c1b",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷28",
+          "oldid": 14173253
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷28",
+          "oldid": 14160210
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n王凌　毌丘儉　諸葛誕　鄧艾　鍾會\n\n1\t王凌\n1.1\t令狐愚\n2\t毌丘儉\n2.1\t文钦\n3\t諸葛誕\n3.1\t唐咨\n4\t鄧艾\n4.1\t州泰\n5\t鍾會\n5.1\t王弼\n6\t【評】",
+          "new": ""
+        },
+        {
+          "line": 143,
+          "column": 57,
+          "old": "青彡",
+          "new": "𩇕"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-029.md": {
+      "beforeSHA256": "89cf036059b275e75f010cd22e15bcb94c5e4f1aa864c696f445d88cfa77d31f",
+      "afterSHA256": "4d0ca3d16ec4615a6ca237fe235e5cb750ddb06889c067a008d99c392233b382",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷29",
+          "oldid": 14173255
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷29",
+          "oldid": 14160213
+        }
+      ],
+      "passageHanzi": 68,
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n華佗杜夔朱建平周宣管輅\n\n1\t華佗\n2\t杜夔\n2.1\t馬鈞\n3\t朱建平\n4\t周宣\n5\t管輅\n6\t【評】",
+          "new": ""
+        },
+        {
+          "line": 66,
+          "column": 141,
+          "old": "（左原）〔左𩥄〕",
+          "new": "左𩥄"
+        },
+        {
+          "line": 104,
+          "column": 101,
+          "old": "傅",
+          "new": "傳"
+        },
+        {
+          "line": 106,
+          "column": 184,
+          "old": "』",
+          "new": "『"
+        },
+        {
+          "line": 106,
+          "column": 192,
+          "old": "'",
+          "new": "』"
+        },
+        {
+          "line": 122,
+          "column": 1139,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 128,
+          "column": 1475,
+          "old": "'",
+          "new": "』"
+        },
+        {
+          "line": 128,
+          "column": 2382,
+          "old": "'",
+          "new": "『"
+        },
+        {
+          "line": 129,
+          "column": 1,
+          "old": "",
+          "new": "\n【評】\n\n評曰：華佗之醫診，杜夔之聲樂，朱建平之相術，周宣之相夢，管輅之術筮，誠皆玄妙之殊巧，非常之絕技矣。昔史遷著扁鵲、倉公、日者之傳，所以廣異聞而表奇事也。故存錄云爾。\n"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/001-030/san-guo-zhi-030.md": {
+      "beforeSHA256": "8468ad9a12fbc086d64cc5fd76aa56a18ec05480680f04fbf022696bdc5d4e59",
+      "afterSHA256": "3d81515fb81e41b7c2ecfa3126f1ec791761c127cd15787a5db735b287834e28",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/魏志/卷30",
+          "oldid": 14173257
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷30",
+          "oldid": 14160215
+        }
+      ],
+      "edits": [
+        {
+          "line": 17,
+          "column": 1,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 17,
+          "column": 1437,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 19,
+          "column": 250,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 19,
+          "column": 655,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 21,
+          "column": 298,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 21,
+          "column": 408,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 39,
+          "column": 520,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 39,
+          "column": 598,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 41,
+          "column": 381,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 41,
+          "column": 554,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 54,
+          "column": 126,
+          "old": "",
+          "new": "宣"
+        },
+        {
+          "line": 54,
+          "column": 166,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 59,
+          "column": 52,
+          "old": "魏略",
+          "new": "〈《魏略》"
+        },
+        {
+          "line": 59,
+          "column": 105,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 73,
+          "column": 19,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 73,
+          "column": 345,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 73,
+          "column": 428,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 73,
+          "column": 771,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 81,
+          "column": 326,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 81,
+          "column": 349,
+          "old": "",
+          "new": "〉"
+        },
+        {
+          "line": 86,
+          "column": 145,
+          "old": "乖",
+          "new": "乘"
+        },
+        {
+          "line": 86,
+          "column": 597,
+          "old": "厘",
+          "new": "利"
+        },
+        {
+          "line": 102,
+          "column": 1,
+          "old": "",
+          "new": "〈"
+        },
+        {
+          "line": 104,
+          "column": 40,
+          "old": "（穴山國）〔",
+          "new": ""
+        },
+        {
+          "line": 104,
+          "column": 49,
+          "old": "〕",
+          "new": ""
+        },
+        {
+          "line": 116,
+          "column": 133,
+          "old": "",
+          "new": "〉"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-031.md": {
+      "beforeSHA256": "b78d80fef9ff224756d74b82e219240a221a2a2b003753fce46261cb7e378f40",
+      "afterSHA256": "f4f06912bf677caad8b29a580a8f45caae859142ae393a6293f7d2c190ff8da5",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷01",
+          "oldid": 14173259
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷31",
+          "oldid": 14160217
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 23,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 294,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 327,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 622,
+          "old": "（致止）〔至止〕",
+          "new": "至止"
+        },
+        {
+          "line": 20,
+          "column": 252,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 312,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 146,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 185,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 24,
+          "column": 97,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 27,
+          "column": 150,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 29,
+          "column": 45,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 29,
+          "column": 662,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 33,
+          "column": 57,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 101,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 223,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 292,
+          "old": "（劉光）〔劉先〕",
+          "new": "劉先"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-032.md": {
+      "beforeSHA256": "faa6c73ca3b76c29f8ca5785b504c3a3c2eb0633b2b1db5ecda67002bc2f8ff3",
+      "afterSHA256": "fcab88d9b8e3a8bf1f705f096ecc30a5fe2ff442b921acd58884af0a81b90a3d",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷02",
+          "oldid": 14173261
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷32",
+          "oldid": 14160219
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 58,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 16,
+          "column": 57,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 38,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 128,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 176,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 385,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 530,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 363,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 583,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 147,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 24,
+          "column": 121,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 24,
+          "column": 216,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 26,
+          "column": 35,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 26,
+          "column": 211,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 26,
+          "column": 272,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 28,
+          "column": 63,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 28,
+          "column": 81,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 30,
+          "column": 69,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 32,
+          "column": 24,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 32,
+          "column": 543,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 34,
+          "column": 231,
+          "old": "（吳臣）〔吳巨〕",
+          "new": "吳巨"
+        },
+        {
+          "line": 34,
+          "column": 322,
+          "old": "（吳臣）〔吳巨〕，（臣）〔巨〕",
+          "new": "吳巨，巨"
+        },
+        {
+          "line": 34,
+          "column": 384,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 34,
+          "column": 605,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 34,
+          "column": 823,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 34,
+          "column": 890,
+          "old": "（後）〔復〕",
+          "new": "復"
+        },
+        {
+          "line": 36,
+          "column": 47,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 146,
+          "old": "",
+          "new": "〈《江表傳》曰：備立營於油口，改名公安。〉"
+        },
+        {
+          "line": 36,
+          "column": 168,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 274,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 410,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 36,
+          "column": 525,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 38,
+          "column": 175,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 42,
+          "column": 175,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 122,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 243,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 432,
+          "old": "跂",
+          "new": "璝"
+        },
+        {
+          "line": 46,
+          "column": 26,
+          "old": "跂",
+          "new": "璝"
+        },
+        {
+          "line": 46,
+          "column": 120,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 64,
+          "column": 19,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 70,
+          "column": 29,
+          "old": "（黃權）〔黃柱〕",
+          "new": "黃柱"
+        },
+        {
+          "line": 74,
+          "column": 13,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 80,
+          "column": 45,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 82,
+          "column": 64,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 84,
+          "column": 106,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 94,
+          "column": 29,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-033.md": {
+      "beforeSHA256": "bac3f7b3eacc36248b093679c554d0dbcad966dbd73e5c031f2909a1f7a1a1a5",
+      "afterSHA256": "a0aee016b4afd8c8cb281c719d489b15076b5fd08d79a5ca56a5d1fd010a0f93",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷03",
+          "oldid": 14173264
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷33",
+          "oldid": 14160221
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 176,
+          "old": "日",
+          "new": "曰"
+        },
+        {
+          "line": 18,
+          "column": 1,
+          "old": "三",
+          "new": "二"
+        },
+        {
+          "line": 30,
+          "column": 15,
+          "old": "郺",
+          "new": "郃"
+        },
+        {
+          "line": 32,
+          "column": 27,
+          "old": "郺",
+          "new": "郃"
+        },
+        {
+          "line": 32,
+          "column": 42,
+          "old": "郺",
+          "new": "郃"
+        },
+        {
+          "line": 74,
+          "column": 18,
+          "old": "?",
+          "new": "脩"
+        },
+        {
+          "line": 76,
+          "column": 35,
+          "old": "（河間）[河關]",
+          "new": "河關"
+        },
+        {
+          "line": 102,
+          "column": 177,
+          "old": " 　　",
+          "new": ""
+        },
+        {
+          "line": 106,
+          "column": 321,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-034.md": {
+      "beforeSHA256": "35a5ba9a426f55fce438eec24a85398e973a3f0ba70ba5d5d424e2174c0efbd0",
+      "afterSHA256": "ffdaba5192525db460514a4d5fafb32a14ded4c4556e608923e9023258f4e1ef",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷04",
+          "oldid": 14173266
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷34",
+          "oldid": 14160223
+        }
+      ],
+      "edits": [
+        {
+          "line": 22,
+          "column": 184,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 427,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 28,
+          "column": 110,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 38,
+          "column": 164,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 38,
+          "column": 254,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-035.md": {
+      "beforeSHA256": "dca87f57c0a130e3f9e14abb6a043e40cd8f754f76b1e0d4c97be12702ec0ee5",
+      "afterSHA256": "995a1a45316930876d748209fd9f541a07a721b09639f53c68190b40386e5b96",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷05",
+          "oldid": 14173268
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷35",
+          "oldid": 14160225
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 214,
+          "old": "（獗）〔蹶〕",
+          "new": "蹶"
+        },
+        {
+          "line": 18,
+          "column": 283,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 24,
+          "column": 142,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 24,
+          "column": 446,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 34,
+          "column": 328,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 36,
+          "column": 26,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 38,
+          "column": 36,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 38,
+          "column": 53,
+          "old": "[",
+          "new": ""
+        },
+        {
+          "line": 38,
+          "column": 62,
+          "old": "]",
+          "new": ""
+        },
+        {
+          "line": 42,
+          "column": 67,
+          "old": "永安",
+          "new": "安定"
+        },
+        {
+          "line": 42,
+          "column": 754,
+          "old": "〉\n\n",
+          "new": "「"
+        },
+        {
+          "line": 44,
+          "column": 754,
+          "old": "\n\n〈",
+          "new": "」"
+        },
+        {
+          "line": 48,
+          "column": 132,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 48,
+          "column": 142,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 56,
+          "column": 32,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 60,
+          "column": 22,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 69,
+          "column": 74,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 73,
+          "column": 95,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 78,
+          "column": 159,
+          "old": "（元）[六]",
+          "new": "六"
+        },
+        {
+          "line": 87,
+          "column": 36,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 87,
+          "column": 76,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 87,
+          "column": 90,
+          "old": "﹔",
+          "new": "；"
+        },
+        {
+          "line": 87,
+          "column": 110,
+          "old": "﹔",
+          "new": "；"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-036.md": {
+      "beforeSHA256": "5afb564bb170803b56fcad1471e96ac75eeacb01798f13095ac95ec7080be40a",
+      "afterSHA256": "39870bc61885973e5c77383fe3b7de5b98df9f165e05aa2eabf7e2cf2e461b6d",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷06",
+          "oldid": 14173270
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷36",
+          "oldid": 14160227
+        }
+      ],
+      "edits": [
+        {
+          "line": 29,
+          "column": 282,
+          "old": "雲乎，' ",
+          "new": "云乎，『"
+        },
+        {
+          "line": 29,
+          "column": 306,
+          "old": "'",
+          "new": "』"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-037.md": {
+      "beforeSHA256": "af337ea7e8ebe9dc7151e35811149e49cca76f3a2445fcf9eeca15cae17c1db8",
+      "afterSHA256": "c8305d9113198b289f18644b1d462d0a8c13c8c98cba409455758fe069a7e43f",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷07",
+          "oldid": 14173272
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷37",
+          "oldid": 14160231
+        }
+      ],
+      "edits": [
+        {
+          "line": 36,
+          "column": 19,
+          "old": "﹑",
+          "new": "、"
+        },
+        {
+          "line": 36,
+          "column": 25,
+          "old": "．",
+          "new": "。"
+        },
+        {
+          "line": 36,
+          "column": 46,
+          "old": "．",
+          "new": "。"
+        },
+        {
+          "line": 36,
+          "column": 63,
+          "old": "﹑",
+          "new": "、"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-038.md": {
+      "beforeSHA256": "3904711b2840de0d692accf2a442a62a6f67408575fab191f06feb20f5a1eda3",
+      "afterSHA256": "2845b8f2633c6211d56ded26c533d6de5a4c6a8bbb64f1656fbb6248e75d9d37",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷08",
+          "oldid": 14173274
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷38",
+          "oldid": 14160233
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 239,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 16,
+          "column": 81,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 16,
+          "column": 205,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 18,
+          "column": 352,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 20,
+          "column": 103,
+          "old": "《漢書霍光傳》曰：「光出都肄郎羽林，道上稱警蹕。」未詳虎賁所出也。",
+          "new": ""
+        },
+        {
+          "line": 20,
+          "column": 224,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 22,
+          "column": 22,
+          "old": "",
+          "new": "〈《漢書霍光傳》曰：「光出都肄郎羽林，道上稱警蹕。」未詳虎賁所出也。〉"
+        },
+        {
+          "line": 22,
+          "column": 268,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 26,
+          "column": 44,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 26,
+          "column": 234,
+          "old": "士",
+          "new": "土"
+        },
+        {
+          "line": 26,
+          "column": 543,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 26,
+          "column": 594,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 36,
+          "column": 103,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 42,
+          "column": 4,
+          "old": "伯機",
+          "new": "機伯"
+        },
+        {
+          "line": 42,
+          "column": 105,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 42,
+          "column": 120,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 45,
+          "column": 44,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 47,
+          "column": 1,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 47,
+          "column": 166,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 47,
+          "column": 303,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 49,
+          "column": 20,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 49,
+          "column": 34,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 51,
+          "column": 1,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 51,
+          "column": 179,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 51,
+          "column": 197,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 51,
+          "column": 382,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 51,
+          "column": 445,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 51,
+          "column": 488,
+          "old": "",
+          "new": "」"
+        },
+        {
+          "line": 53,
+          "column": 17,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 53,
+          "column": 32,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 53,
+          "column": 79,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 55,
+          "column": 123,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 55,
+          "column": 196,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 55,
+          "column": 251,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 57,
+          "column": 5,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 57,
+          "column": 34,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 57,
+          "column": 56,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 57,
+          "column": 179,
+          "old": "??",
+          "new": "炳"
+        },
+        {
+          "line": 57,
+          "column": 232,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 57,
+          "column": 252,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 59,
+          "column": 71,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 59,
+          "column": 102,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 59,
+          "column": 199,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 59,
+          "column": 222,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 108,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 118,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 133,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 142,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 155,
+          "old": "﹗",
+          "new": "！"
+        },
+        {
+          "line": 65,
+          "column": 161,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 171,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 179,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 189,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 199,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 220,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 230,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 243,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 270,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 280,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 288,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 314,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 324,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 331,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 339,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 347,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 357,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 373,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 384,
+          "old": "︰",
+          "new": "："
+        },
+        {
+          "line": 65,
+          "column": 461,
+          "old": "（養）[豢]",
+          "new": "豢"
+        },
+        {
+          "line": 68,
+          "column": 3,
+          "old": "︰",
+          "new": "："
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-039.md": {
+      "beforeSHA256": "d0c6bfb44c49c1fa202e9fec0de9ec0daf81b0f96233cc60e8adad1cbdd3de95",
+      "afterSHA256": "012a272a5e224c96955fdf3f5467d489788f06162f30d27efb745bc4c2a79e2c",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷09",
+          "oldid": 14173276
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷39",
+          "oldid": 14160237
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 291,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 19,
+          "column": 358,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 19,
+          "column": 584,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 23,
+          "column": 216,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-040.md": {
+      "beforeSHA256": "f5eef197230559003ac2054e523b319e3817c46b624c7bc35a26e1c7746b2006",
+      "afterSHA256": "a2f0b0df4f1c545e44227ebccca89e3b00bd788020f0fdb6cea6a3fc68ec455e",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷10",
+          "oldid": 14173278
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷40",
+          "oldid": 14160240
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 271,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 311,
+          "old": " 　　",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 459,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 619,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 38,
+          "old": "（真鄉侯）〔",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 47,
+          "old": "〕",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 53,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 22,
+          "column": 234,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 25,
+          "column": 17,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 25,
+          "column": 51,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 30,
+          "column": 1,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 34,
+          "column": 163,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 38,
+          "column": 229,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 43,
+          "column": 10,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 52,
+          "column": 136,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 54,
+          "column": 180,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 56,
+          "column": 419,
+          "old": "（狹情）〔情狹〕",
+          "new": "情狹"
+        },
+        {
+          "line": 56,
+          "column": 837,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 58,
+          "column": 35,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 58,
+          "column": 214,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 58,
+          "column": 224,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 58,
+          "column": 252,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 68,
+          "column": 51,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 68,
+          "column": 257,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 68,
+          "column": 371,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 70,
+          "column": 519,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 70,
+          "column": 659,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 75,
+          "column": 199,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 75,
+          "column": 257,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-041.md": {
+      "beforeSHA256": "0edb972acca85d5dc449572965b29e4ed7c109870f732bf4c96b7d4a64857083",
+      "afterSHA256": "514a93ca4fddab5a392b99454d94437e65d72689c6aafe2393d350c45f256ea8",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷11",
+          "oldid": 14173280
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷41",
+          "oldid": 14160242
+        }
+      ],
+      "edits": [
+        {
+          "line": 17,
+          "column": 8,
+          "old": "行",
+          "new": "先"
+        },
+        {
+          "line": 34,
+          "column": 332,
+          "old": "",
+          "new": "弟"
+        },
+        {
+          "line": 37,
+          "column": 67,
+          "old": "（蜀部從事）[",
+          "new": ""
+        },
+        {
+          "line": 37,
+          "column": 78,
+          "old": "]",
+          "new": ""
+        },
+        {
+          "line": 41,
+          "column": 237,
+          "old": "[陌]",
+          "new": "陌"
+        },
+        {
+          "line": 43,
+          "column": 40,
+          "old": "（至）[去]",
+          "new": "去"
+        },
+        {
+          "line": 49,
+          "column": 179,
+          "old": "（漢王）[",
+          "new": ""
+        },
+        {
+          "line": 49,
+          "column": 187,
+          "old": "]",
+          "new": ""
+        },
+        {
+          "line": 53,
+          "column": 203,
+          "old": "（未及）[末及]",
+          "new": "末及"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-042.md": {
+      "beforeSHA256": "77a18828616a897724f946e50333377f77d4adb2e727f43c65511283650f5527",
+      "afterSHA256": "3f5a882b1f96987cd594bf85a8bb5bb356b870ed2a5aad1b88090a4b3d549ef2",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷12",
+          "oldid": 14173282
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷42",
+          "oldid": 14160245
+        }
+      ],
+      "edits": [
+        {
+          "line": 29,
+          "column": 117,
+          "old": "成",
+          "new": "武"
+        },
+        {
+          "line": 31,
+          "column": 46,
+          "old": "入",
+          "new": "人"
+        },
+        {
+          "line": 31,
+          "column": 172,
+          "old": "",
+          "new": "」"
+        },
+        {
+          "line": 31,
+          "column": 188,
+          "old": "莫",
+          "new": "其"
+        },
+        {
+          "line": 31,
+          "column": 229,
+          "old": "勞",
+          "new": "芳"
+        },
+        {
+          "line": 40,
+          "column": 7,
+          "old": "秦穆候",
+          "new": "晉穆侯"
+        },
+        {
+          "line": 40,
+          "column": 84,
+          "old": "候、董候",
+          "new": "侯、董侯"
+        },
+        {
+          "line": 40,
+          "column": 147,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 48,
+          "column": 57,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 64,
+          "column": 16,
+          "old": "（山幷）",
+          "new": "𡸫"
+        },
+        {
+          "line": 74,
+          "column": 147,
+          "old": "囊",
+          "new": "曩"
+        },
+        {
+          "line": 74,
+          "column": 258,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 74,
+          "column": 307,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 86,
+          "column": 312,
+          "old": "『",
+          "new": "「"
+        },
+        {
+          "line": 86,
+          "column": 319,
+          "old": "",
+          "new": "得"
+        },
+        {
+          "line": 98,
+          "column": 225,
+          "old": "宮",
+          "new": "官"
+        },
+        {
+          "line": 102,
+          "column": 1,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 106,
+          "column": 120,
+          "old": "．",
+          "new": "。"
+        },
+        {
+          "line": 106,
+          "column": 2916,
+          "old": "{罒良}",
+          "new": "䍚"
+        },
+        {
+          "line": 108,
+          "column": 118,
+          "old": "候",
+          "new": "侯"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-043.md": {
+      "beforeSHA256": "827bcdb226736b508821558880b1127d2426afae3ed7f930fa26a562c207cd23",
+      "afterSHA256": "9c5a95810c75c1b5180532b520ad631767d22e552b3595cfe6f553ab13b6d3b3",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷13",
+          "oldid": 14173284
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷43",
+          "oldid": 14160248
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 353,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 16,
+          "column": 449,
+          "old": "末",
+          "new": "未"
+        },
+        {
+          "line": 21,
+          "column": 81,
+          "old": "末",
+          "new": "未"
+        },
+        {
+          "line": 32,
+          "column": 200,
+          "old": "囊",
+          "new": "曩"
+        },
+        {
+          "line": 32,
+          "column": 207,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 58,
+          "column": 168,
+          "old": "』",
+          "new": ""
+        },
+        {
+          "line": 60,
+          "column": 139,
+          "old": "午",
+          "new": "牛"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-044.md": {
+      "beforeSHA256": "caa824c566267bb1fe4f39fb4a05fa89afae54dc74882cdb4d69c21f063513b8",
+      "afterSHA256": "e58d600004e43675c324890afb973dea41b9e381b97160129feaf2705c4736f4",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷14",
+          "oldid": 14173286
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷44",
+          "oldid": 14160250
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 23,
+          "old": "懼",
+          "new": "俱"
+        },
+        {
+          "line": 14,
+          "column": 155,
+          "old": "—",
+          "new": "一"
+        },
+        {
+          "line": 14,
+          "column": 235,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 20,
+          "column": 49,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 20,
+          "column": 212,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 24,
+          "column": 153,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 30,
+          "column": 73,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 33,
+          "column": 119,
+          "old": "．",
+          "new": "。"
+        },
+        {
+          "line": 35,
+          "column": 103,
+          "old": "誖",
+          "new": "衜"
+        },
+        {
+          "line": 39,
+          "column": 79,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 54,
+          "column": 30,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 56,
+          "column": 764,
+          "old": "人",
+          "new": "入"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-045.md": {
+      "beforeSHA256": "4869b9b60cc7b377fe85a9a100dac928aa8dcf80cfe42d5c9100e96ca84eee03",
+      "afterSHA256": "858fa73959f5ff6a1b29ca075bfd8c126efc08d76262c06817a5637c3f34e6ed",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/蜀志/卷15",
+          "oldid": 14173288
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷45",
+          "oldid": 14160252
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 564,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 160,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 23,
+          "column": 35,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 23,
+          "column": 833,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 27,
+          "column": 211,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 32,
+          "column": 188,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 35,
+          "column": 139,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 44,
+          "column": 1160,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 186,
+          "column": 45,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 194,
+          "column": 56,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 194,
+          "column": 383,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 199,
+          "column": 91,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 201,
+          "column": 45,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 201,
+          "column": 136,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 209,
+          "column": 89,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 224,
+          "column": 148,
+          "old": " ",
+          "new": ""
+        },
+        {
+          "line": 224,
+          "column": 754,
+          "old": " ",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-046.md": {
+      "beforeSHA256": "f45181a2547e9590862f9dbc925bc40d2094a9dd1a68f57528b4da4d1228be64",
+      "afterSHA256": "b2e510cb433395593a6a4cb3e70fd9dba3703a898d6e3ab9407dbdf1a21ea491",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷01",
+          "oldid": 14173290
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷46",
+          "oldid": 14160254
+        }
+      ],
+      "edits": [
+        {
+          "line": 12,
+          "column": 1,
+          "old": "\n孫堅 孫策\n\n1\t孫堅\n2\t孫策\n3\t作者評論",
+          "new": ""
+        },
+        {
+          "line": 23,
+          "column": 126,
+          "old": "俊",
+          "new": "朱儁"
+        },
+        {
+          "line": 23,
+          "column": 133,
+          "old": "巂",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 175,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 298,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 320,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 368,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 380,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 396,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 404,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 421,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 487,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 557,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 23,
+          "column": 610,
+          "old": "俊",
+          "new": "儁"
+        },
+        {
+          "line": 29,
+          "column": 1237,
+          "old": "（蔡园）〔葵园〕",
+          "new": "葵园"
+        },
+        {
+          "line": 38,
+          "column": 48,
+          "old": "硃俊",
+          "new": "朱儁"
+        },
+        {
+          "line": 54,
+          "column": 983,
+          "old": "（陣）",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-047.md": {
+      "beforeSHA256": "96e25e7d01a1bc4422e4eea8b17ccdf1983545faec883b68daba2e45b03c6677",
+      "afterSHA256": "8bc35aff33bfbf5ea62391b6c17baf64b70d5a739a38d66523d985c902d3ca6d",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷02",
+          "oldid": 14173292
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷47",
+          "oldid": 14160256
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 183,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 14,
+          "column": 236,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 53,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 62,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 16,
+          "column": 238,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 38,
+          "column": 69,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 38,
+          "column": 89,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 38,
+          "column": 93,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 38,
+          "column": 108,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 50,
+          "column": 178,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 50,
+          "column": 250,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 50,
+          "column": 292,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 50,
+          "column": 308,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 50,
+          "column": 338,
+          "old": " \"",
+          "new": "「"
+        },
+        {
+          "line": 50,
+          "column": 928,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 50,
+          "column": 952,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 52,
+          "column": 81,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 52,
+          "column": 88,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 52,
+          "column": 94,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 52,
+          "column": 106,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 52,
+          "column": 115,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 52,
+          "column": 191,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 56,
+          "column": 17,
+          "old": "待",
+          "new": "侍"
+        },
+        {
+          "line": 56,
+          "column": 24,
+          "old": "辛毗",
+          "new": "桓階"
+        },
+        {
+          "line": 58,
+          "column": 69,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 58,
+          "column": 650,
+          "old": "忄犬",
+          "new": "𢗗"
+        },
+        {
+          "line": 64,
+          "column": 40,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 64,
+          "column": 50,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 66,
+          "column": 187,
+          "old": "（吴孚）〔丁孚〕",
+          "new": "丁孚"
+        },
+        {
+          "line": 68,
+          "column": 55,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 68,
+          "column": 80,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 70,
+          "column": 31,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 70,
+          "column": 140,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 70,
+          "column": 156,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 70,
+          "column": 180,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 70,
+          "column": 233,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 80,
+          "column": 13,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 80,
+          "column": 30,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 80,
+          "column": 121,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 82,
+          "column": 144,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 82,
+          "column": 413,
+          "old": "士",
+          "new": "土"
+        },
+        {
+          "line": 82,
+          "column": 508,
+          "old": "",
+          "new": "」"
+        },
+        {
+          "line": 92,
+          "column": 1169,
+          "old": "衤复",
+          "new": "複"
+        },
+        {
+          "line": 94,
+          "column": 10,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 94,
+          "column": 36,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 96,
+          "column": 37,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 96,
+          "column": 58,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 104,
+          "column": 219,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 108,
+          "column": 59,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 108,
+          "column": 92,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 110,
+          "column": 99,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 110,
+          "column": 158,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 110,
+          "column": 435,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 110,
+          "column": 445,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 110,
+          "column": 528,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 110,
+          "column": 553,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 112,
+          "column": 84,
+          "old": "遼東",
+          "new": "張持"
+        },
+        {
+          "line": 114,
+          "column": 10,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 114,
+          "column": 93,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 116,
+          "column": 74,
+          "old": "即",
+          "new": "郎"
+        },
+        {
+          "line": 118,
+          "column": 37,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 118,
+          "column": 91,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 122,
+          "column": 41,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 122,
+          "column": 116,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 122,
+          "column": 146,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 122,
+          "column": 175,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 122,
+          "column": 209,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 122,
+          "column": 225,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 122,
+          "column": 239,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 124,
+          "column": 63,
+          "old": "八月，大赦。遣校尉陳勳將屯田及作士三萬人鑿句容中道，自小其至雲陽西城，通會市，作邸閣。",
+          "new": ""
+        },
+        {
+          "line": 124,
+          "column": 248,
+          "old": "",
+          "new": "八月，大赦。遣校尉陳勳將屯田及作士三萬人鑿句容中道，自小其至雲陽西城，通會市，作邸閣。"
+        },
+        {
+          "line": 126,
+          "column": 82,
+          "old": "諾",
+          "new": "諸"
+        },
+        {
+          "line": 130,
+          "column": 179,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 138,
+          "column": 35,
+          "old": "瑚",
+          "new": ""
+        },
+        {
+          "line": 141,
+          "column": 4,
+          "old": "\"",
+          "new": ""
+        },
+        {
+          "line": 141,
+          "column": 110,
+          "old": "?",
+          "new": "？"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-048.md": {
+      "beforeSHA256": "ca43862ec66e8212e5a5295d4c2b5c8556d3906c989a9aa1a221f7f93309e67f",
+      "afterSHA256": "ca43862ec66e8212e5a5295d4c2b5c8556d3906c989a9aa1a221f7f93309e67f",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷03",
+          "oldid": 14173294
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷48",
+          "oldid": 14160258
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-049.md": {
+      "beforeSHA256": "11ba23c42174ce94322fc2a5bf84258eb313fe4b2a306caa70f36c94f43ebbdd",
+      "afterSHA256": "30edf7e9d1e0a4cfdda64063cd901065873b7ebaddf98f8bce37ab258052fa0a",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷04",
+          "oldid": 14173296
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷49",
+          "oldid": 14160262
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 92,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 16,
+          "column": 579,
+          "old": "人山。",
+          "new": "入山，"
+        },
+        {
+          "line": 21,
+          "column": 30,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 21,
+          "column": 265,
+          "old": "!\"",
+          "new": "！」"
+        },
+        {
+          "line": 55,
+          "column": 27,
+          "old": "士",
+          "new": "土"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-050.md": {
+      "beforeSHA256": "ffa4eca59379c0f11fe295a241971cedfed01c9ca6e89918929144da0f25b1a8",
+      "afterSHA256": "def64b876c7f2d52ac9cc59422041c9aec14c887baba6f9294487b88b7810694",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷05",
+          "oldid": 14173298
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷50",
+          "oldid": 14160264
+        }
+      ],
+      "edits": [
+        {
+          "line": 20,
+          "column": 6,
+          "old": "宮",
+          "new": "官"
+        },
+        {
+          "line": 20,
+          "column": 46,
+          "old": "",
+          "new": "〉子安嗣，安坐黨魯王霸死。奮弟祺嗣，〈"
+        },
+        {
+          "line": 20,
+          "column": 71,
+          "old": "子安嗣，安坐黨魯王霸死。奮弟祺嗣，",
+          "new": ""
+        },
+        {
+          "line": 43,
+          "column": 15,
+          "old": "人",
+          "new": "入"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-051.md": {
+      "beforeSHA256": "d129bbb9a03b335cb68e96234355ae8dad53f425d377b6636c1e67c7618406de",
+      "afterSHA256": "f0373f6aeddda2575129e4361114fb8e4ca337f3b7cb4a89bf640d0d1ea7c9ba",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷06",
+          "oldid": 14173300
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷51",
+          "oldid": 14160266
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 96,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 14,
+          "column": 168,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 14,
+          "column": 172,
+          "old": "\"善。\"",
+          "new": "「善。」"
+        },
+        {
+          "line": 14,
+          "column": 183,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 14,
+          "column": 208,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 14,
+          "column": 485,
+          "old": "皓",
+          "new": "暠"
+        },
+        {
+          "line": 14,
+          "column": 495,
+          "old": "皓",
+          "new": "暠"
+        },
+        {
+          "line": 20,
+          "column": 176,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 189,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 20,
+          "column": 202,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 22,
+          "column": 19,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 22,
+          "column": 38,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 22,
+          "column": 65,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 26,
+          "column": 42,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 26,
+          "column": 114,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 26,
+          "column": 122,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 26,
+          "column": 135,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 29,
+          "column": 72,
+          "old": "宮",
+          "new": "官"
+        },
+        {
+          "line": 29,
+          "column": 162,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 29,
+          "column": 186,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 34,
+          "column": 551,
+          "old": "兵",
+          "new": "丘"
+        },
+        {
+          "line": 36,
+          "column": 115,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 36,
+          "column": 184,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 44,
+          "column": 136,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 44,
+          "column": 174,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 56,
+          "column": 36,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 56,
+          "column": 62,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 58,
+          "column": 325,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 58,
+          "column": 340,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 61,
+          "column": 185,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 61,
+          "column": 206,
+          "old": "!\"",
+          "new": "！」"
+        },
+        {
+          "line": 64,
+          "column": 53,
+          "old": "!",
+          "new": "！"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-052.md": {
+      "beforeSHA256": "b5fcad0d6a66ea24b1270e8a3aa42d48ec0904b563210c049c61694919277789",
+      "afterSHA256": "26931b3701e9be2199b292ab3e9be890fb5fb51586fd1db74c2b1b539dda3f65",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷07",
+          "oldid": 14173302
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷52",
+          "oldid": 14160268
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 769,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 14,
+          "column": 812,
+          "old": "!\"",
+          "new": "！」"
+        },
+        {
+          "line": 16,
+          "column": 95,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 148,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 380,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 387,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 16,
+          "column": 434,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 16,
+          "column": 441,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 454,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 549,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 584,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 656,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 673,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 696,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 709,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 714,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 740,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 18,
+          "column": 36,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 18,
+          "column": 51,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 18,
+          "column": 60,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 18,
+          "column": 90,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 395,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 405,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 413,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 417,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 422,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 436,
+          "old": "\"乃誦\"",
+          "new": "」乃誦「"
+        },
+        {
+          "line": 20,
+          "column": 445,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 22,
+          "column": 48,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 22,
+          "column": 66,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 22,
+          "column": 99,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 22,
+          "column": 217,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 24,
+          "column": 28,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 24,
+          "column": 69,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 24,
+          "column": 93,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 24,
+          "column": 134,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 24,
+          "column": 141,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 24,
+          "column": 179,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 26,
+          "column": 15,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 26,
+          "column": 27,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 29,
+          "column": 28,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 29,
+          "column": 42,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 29,
+          "column": 48,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 29,
+          "column": 73,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 42,
+          "column": 152,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 42,
+          "column": 376,
+          "old": "”",
+          "new": "」"
+        },
+        {
+          "line": 45,
+          "column": 317,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 45,
+          "column": 347,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 54,
+          "column": 82,
+          "old": "（秦兒），",
+          "new": "秦兒"
+        },
+        {
+          "line": 54,
+          "column": 95,
+          "old": "。",
+          "new": "，"
+        },
+        {
+          "line": 57,
+          "column": 26,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 57,
+          "column": 52,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 62,
+          "column": 218,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 62,
+          "column": 300,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 62,
+          "column": 310,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 62,
+          "column": 317,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 64,
+          "column": 47,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 64,
+          "column": 151,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 64,
+          "column": 181,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 64,
+          "column": 370,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 64,
+          "column": 399,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 68,
+          "column": 33,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 68,
+          "column": 467,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 68,
+          "column": 511,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 78,
+          "column": 81,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 78,
+          "column": 107,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 78,
+          "column": 198,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 78,
+          "column": 203,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 78,
+          "column": 208,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 78,
+          "column": 234,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 84,
+          "column": 63,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 84,
+          "column": 145,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 84,
+          "column": 168,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 90,
+          "column": 53,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 92,
+          "column": 76,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 102,
+          "column": 198,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 107,
+          "column": 124,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 107,
+          "column": 359,
+          "old": " 　　",
+          "new": ""
+        },
+        {
+          "line": 107,
+          "column": 436,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 112,
+          "column": 171,
+          "old": "!",
+          "new": "！"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-053.md": {
+      "beforeSHA256": "54f987764ccf677171e2adcbaeab2e71ded17e4b9e0909d51288543700b5d95e",
+      "afterSHA256": "1bccfe5e7cf8c324af50903d85af811607330fde3b1813edfe668fc6cca11462",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷08",
+          "oldid": 14173304
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷53",
+          "oldid": 14160270
+        }
+      ],
+      "edits": [
+        {
+          "line": 16,
+          "column": 117,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 29,
+          "column": 118,
+          "old": "待",
+          "new": "侍"
+        },
+        {
+          "line": 34,
+          "column": 223,
+          "old": "待",
+          "new": "侍"
+        },
+        {
+          "line": 44,
+          "column": 434,
+          "old": "，",
+          "new": ""
+        },
+        {
+          "line": 50,
+          "column": 36,
+          "old": "宮",
+          "new": "官"
+        },
+        {
+          "line": 59,
+          "column": 168,
+          "old": "末",
+          "new": "未"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-054.md": {
+      "beforeSHA256": "578dabc22cc59c0d1de7e403e59db6bdb4cdf318a2583837cf4cb56fa6b2f1de",
+      "afterSHA256": "5fa637b907c93902190fec11beffa18a932f0e3a413be0184ee31b077b7f8154",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷09",
+          "oldid": 14173306
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷54",
+          "oldid": 14160272
+        }
+      ],
+      "edits": [
+        {
+          "line": 18,
+          "column": 401,
+          "old": "",
+          "new": "」"
+        },
+        {
+          "line": 28,
+          "column": 77,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 68,
+          "column": 586,
+          "old": "衤復以（卿）",
+          "new": "複以卿"
+        },
+        {
+          "line": 68,
+          "column": 596,
+          "old": "。",
+          "new": ""
+        },
+        {
+          "line": 74,
+          "column": 14,
+          "old": "士",
+          "new": "土"
+        },
+        {
+          "line": 86,
+          "column": 12,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 88,
+          "column": 163,
+          "old": "候",
+          "new": "侯"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-055.md": {
+      "beforeSHA256": "eb019f28b4669b6272811b9e1aba685f4370e77cb35698be6f0921d6c750001a",
+      "afterSHA256": "c7e6216d37b61243feeb12ae0c3ca39f4807178714b76cfc47647376bce1b2c2",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷10",
+          "oldid": 14173309
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷55",
+          "oldid": 14160274
+        }
+      ],
+      "edits": [
+        {
+          "line": 82,
+          "column": 174,
+          "old": "「",
+          "new": ""
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-056.md": {
+      "beforeSHA256": "f5f5f7552898db4fb42eb5167c72231fd8743e8ba0ce5733cce008dbd7f54943",
+      "afterSHA256": "2426343245ea86b07a65aa72627be90fe7f93a7912f2f148c16dc4ebb784fde0",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷11",
+          "oldid": 14173311
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷56",
+          "oldid": 14160278
+        }
+      ],
+      "edits": [
+        {
+          "line": 29,
+          "column": 14,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 29,
+          "column": 24,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 29,
+          "column": 30,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 29,
+          "column": 44,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 35,
+          "column": 378,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 35,
+          "column": 440,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 35,
+          "column": 471,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 35,
+          "column": 499,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 42,
+          "column": 35,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 42,
+          "column": 97,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 47,
+          "column": 51,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 47,
+          "column": 63,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 51,
+          "column": 13,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 51,
+          "column": 38,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 51,
+          "column": 58,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 51,
+          "column": 138,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 55,
+          "column": 47,
+          "old": "\"子衡!\"",
+          "new": "「子衡！」"
+        },
+        {
+          "line": 58,
+          "column": 318,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 58,
+          "column": 324,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 61,
+          "column": 150,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 63,
+          "column": 120,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 63,
+          "column": 151,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 63,
+          "column": 267,
+          "old": "!\"",
+          "new": "！」"
+        },
+        {
+          "line": 65,
+          "column": 83,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 65,
+          "column": 197,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 67,
+          "column": 232,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 67,
+          "column": 248,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 67,
+          "column": 277,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 67,
+          "column": 288,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 69,
+          "column": 155,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 69,
+          "column": 200,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 69,
+          "column": 204,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 69,
+          "column": 234,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 69,
+          "column": 251,
+          "old": "原",
+          "new": "愿"
+        },
+        {
+          "line": 74,
+          "column": 324,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 74,
+          "column": 338,
+          "old": "",
+          "new": "」"
+        },
+        {
+          "line": 74,
+          "column": 377,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 74,
+          "column": 420,
+          "old": "\"",
+          "new": "」"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-057.md": {
+      "beforeSHA256": "39a8228996d81ae746b958ac86263e77dcc656ed3f490aadd6a4b31e56810662",
+      "afterSHA256": "e7ad1d8fb5f61c68f5940d011838d867f720fb89ce8b0b8990036f57b1afb549",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷12",
+          "oldid": 14173313
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷57",
+          "oldid": 14160280
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 157,
+          "old": "候官，候",
+          "new": "侯官，侯"
+        },
+        {
+          "line": 14,
+          "column": 219,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 14,
+          "column": 260,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 14,
+          "column": 271,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 14,
+          "column": 332,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 16,
+          "column": 12,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 96,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 100,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 130,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 18,
+          "column": 16,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 18,
+          "column": 37,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 24,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 88,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 103,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 130,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 22,
+          "column": 187,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 22,
+          "column": 198,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 22,
+          "column": 207,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 22,
+          "column": 223,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 24,
+          "column": 43,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 24,
+          "column": 58,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 26,
+          "column": 65,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 26,
+          "column": 87,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 26,
+          "column": 113,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 26,
+          "column": 117,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 26,
+          "column": 135,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 26,
+          "column": 139,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 26,
+          "column": 175,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 28,
+          "column": 40,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 28,
+          "column": 64,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 28,
+          "column": 101,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 28,
+          "column": 118,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 28,
+          "column": 151,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 28,
+          "column": 169,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 33,
+          "column": 1279,
+          "old": "（桓文）〔",
+          "new": ""
+        },
+        {
+          "line": 33,
+          "column": 1287,
+          "old": "〕",
+          "new": ""
+        },
+        {
+          "line": 33,
+          "column": 1486,
+          "old": "（瞿素）〔翟素〕",
+          "new": "翟素"
+        },
+        {
+          "line": 38,
+          "column": 149,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 38,
+          "column": 155,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 38,
+          "column": 206,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 38,
+          "column": 219,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 38,
+          "column": 235,
+          "old": "'",
+          "new": "『"
+        },
+        {
+          "line": 38,
+          "column": 249,
+          "old": "'",
+          "new": "』"
+        },
+        {
+          "line": 38,
+          "column": 278,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 40,
+          "column": 140,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 40,
+          "column": 189,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 40,
+          "column": 193,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 40,
+          "column": 219,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 43,
+          "column": 76,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 84,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 43,
+          "column": 91,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 106,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 43,
+          "column": 110,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 120,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 43,
+          "column": 152,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 163,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 45,
+          "column": 21,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 45,
+          "column": 77,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 45,
+          "column": 82,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 45,
+          "column": 153,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 47,
+          "column": 180,
+          "old": "□",
+          "new": "齎"
+        },
+        {
+          "line": 51,
+          "column": 203,
+          "old": "",
+          "new": "〈《吳錄》曰：彪字仲虞，廣陵人也。〉"
+        },
+        {
+          "line": 57,
+          "column": 1144,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 64,
+          "column": 301,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 77,
+          "column": 222,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 77,
+          "column": 320,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 94,
+          "column": 114,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 94,
+          "column": 131,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 96,
+          "column": 28,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 96,
+          "column": 62,
+          "old": "\"",
+          "new": "」"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-058.md": {
+      "beforeSHA256": "18a8fcb53230890e13905ef3fb638beb964e3e2cf11007b348c1b4d8e0c9ea56",
+      "afterSHA256": "0aa49c7ecd8b83b0aff11292f5e194acd3acfae069e67f25b65ad3ccc26be834",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷13",
+          "oldid": 14173315
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷58",
+          "oldid": 14160282
+        }
+      ],
+      "edits": [
+        {
+          "line": 20,
+          "column": 385,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 32,
+          "column": 16,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 32,
+          "column": 303,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 38,
+          "column": 132,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 44,
+          "column": 84,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 46,
+          "column": 138,
+          "old": "怒",
+          "new": "恕"
+        },
+        {
+          "line": 50,
+          "column": 196,
+          "old": "這",
+          "new": "之"
+        },
+        {
+          "line": 50,
+          "column": 223,
+          "old": "祖",
+          "new": "租"
+        },
+        {
+          "line": 54,
+          "column": 46,
+          "old": "愛",
+          "new": "爰"
+        },
+        {
+          "line": 54,
+          "column": 99,
+          "old": "涎",
+          "new": "誕"
+        },
+        {
+          "line": 58,
+          "column": 26,
+          "old": "□",
+          "new": "齎"
+        },
+        {
+          "line": 58,
+          "column": 560,
+          "old": "{壳鸟}",
+          "new": "𪅏"
+        },
+        {
+          "line": 60,
+          "column": 128,
+          "old": "史",
+          "new": "吏"
+        },
+        {
+          "line": 66,
+          "column": 29,
+          "old": "末",
+          "new": "未"
+        },
+        {
+          "line": 70,
+          "column": 166,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 95,
+          "column": 114,
+          "old": " 　　",
+          "new": ""
+        },
+        {
+          "line": 110,
+          "column": 108,
+          "old": "!",
+          "new": "！"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-059.md": {
+      "beforeSHA256": "8561ad3b874c03a3fc5686a5bb5cf9dd21e3b1c677c354d96d823581fd824f75",
+      "afterSHA256": "8561ad3b874c03a3fc5686a5bb5cf9dd21e3b1c677c354d96d823581fd824f75",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷14",
+          "oldid": 14173317
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷59",
+          "oldid": 14160284
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/031-060/san-guo-zhi-060.md": {
+      "beforeSHA256": "64e3640211fba7a5705aa24417400f0b4c6cc3d7bbb2b6306c59d4c9a137e320",
+      "afterSHA256": "80d45e4a6057ea68d0567dada5569f41f6dbf8591779989aeb6cc1256d761339",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷15",
+          "oldid": 14173319
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷60",
+          "oldid": 14160286
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 63,
+          "old": "（汉中）〔广汉〕",
+          "new": "广汉"
+        },
+        {
+          "line": 16,
+          "column": 85,
+          "old": "，吳五",
+          "new": "。吳五〈姓吳，名五。〉"
+        },
+        {
+          "line": 20,
+          "column": 42,
+          "old": "",
+          "new": "〈《吳錄》曰：晉改為臨安。〉"
+        },
+        {
+          "line": 20,
+          "column": 219,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 236,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 41,
+          "column": 69,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 43,
+          "column": 66,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 43,
+          "column": 174,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 192,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 54,
+          "column": 116,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 54,
+          "column": 135,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 54,
+          "column": 139,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 54,
+          "column": 205,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 68,
+          "column": 25,
+          "old": "□",
+          "new": "褠"
+        },
+        {
+          "line": 68,
+          "column": 78,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 68,
+          "column": 89,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 68,
+          "column": 154,
+          "old": "□",
+          "new": "褠"
+        },
+        {
+          "line": 71,
+          "column": 182,
+          "old": "□",
+          "new": "齎"
+        },
+        {
+          "line": 73,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 73,
+          "column": 57,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 73,
+          "column": 122,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 73,
+          "column": 185,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 75,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 75,
+          "column": 143,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 75,
+          "column": 248,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 77,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 77,
+          "column": 78,
+          "old": "□",
+          "new": "嫿"
+        },
+        {
+          "line": 77,
+          "column": 155,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 77,
+          "column": 420,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 77,
+          "column": 450,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 79,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 79,
+          "column": 32,
+          "old": "□",
+          "new": "齎"
+        },
+        {
+          "line": 79,
+          "column": 194,
+          "old": "□",
+          "new": "齎"
+        },
+        {
+          "line": 79,
+          "column": 246,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 81,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 81,
+          "column": 280,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 83,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 83,
+          "column": 231,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 85,
+          "column": 5,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 85,
+          "column": 170,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 95,
+          "column": 117,
+          "old": "飏",
+          "new": "玘"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/061-065/san-guo-zhi-061.md": {
+      "beforeSHA256": "05b1c1608ff275e32c8e2fb984763597c073ff8061214b0b223ec011a41a377f",
+      "afterSHA256": "0044cd17ffe1f868dbc5eed8e8add85883d3886c56ade9d4ae587ed6b818f879",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷16",
+          "oldid": 14173321
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷61",
+          "oldid": 14160288
+        }
+      ],
+      "edits": [
+        {
+          "line": 18,
+          "column": 68,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 18,
+          "column": 94,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 18,
+          "column": 113,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 39,
+          "column": 112,
+          "old": "宮",
+          "new": "官"
+        },
+        {
+          "line": 47,
+          "column": 43,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 47,
+          "column": 134,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 55,
+          "column": 161,
+          "old": "選",
+          "new": "先"
+        },
+        {
+          "line": 58,
+          "column": 45,
+          "old": "理",
+          "new": "遵"
+        },
+        {
+          "line": 59,
+          "column": 80,
+          "old": "帝先",
+          "new": "先帝"
+        },
+        {
+          "line": 64,
+          "column": 12,
+          "old": "（酉農）",
+          "new": "醲"
+        },
+        {
+          "line": 66,
+          "column": 44,
+          "old": "之",
+          "new": "帝"
+        },
+        {
+          "line": 73,
+          "column": 31,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 74,
+          "column": 51,
+          "old": "之",
+          "new": ""
+        },
+        {
+          "line": 75,
+          "column": 6,
+          "old": "宮",
+          "new": "官"
+        },
+        {
+          "line": 86,
+          "column": 706,
+          "old": "\n\n",
+          "new": ""
+        },
+        {
+          "line": 97,
+          "column": 2,
+          "old": "率",
+          "new": "卒"
+        },
+        {
+          "line": 97,
+          "column": 46,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 100,
+          "column": 8,
+          "old": "害",
+          "new": "割"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/061-065/san-guo-zhi-062.md": {
+      "beforeSHA256": "91fe4b7719c8c812c74626ecd1fafd0c021d7696a94d3d7908447ec5962b13b6",
+      "afterSHA256": "e322eb05dddb3427749136582f0fd11f4c791f9357f2b461da6a274d4ac5fa4e",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷17",
+          "oldid": 14173323
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷62",
+          "oldid": 14160290
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 35,
+          "old": "\"氏\"字\"民\"",
+          "new": "「氏」字「民」"
+        },
+        {
+          "line": 14,
+          "column": 48,
+          "old": "\"是\"",
+          "new": "「是」"
+        },
+        {
+          "line": 14,
+          "column": 263,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 14,
+          "column": 282,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 144,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 171,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 16,
+          "column": 181,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 16,
+          "column": 409,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 16,
+          "column": 498,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 18,
+          "column": 44,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 18,
+          "column": 51,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 18,
+          "column": 55,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 18,
+          "column": 63,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 33,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 63,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 20,
+          "column": 104,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 118,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 35,
+          "column": 239,
+          "old": "營",
+          "new": "昔"
+        },
+        {
+          "line": 35,
+          "column": 246,
+          "old": "氏",
+          "new": "民"
+        },
+        {
+          "line": 37,
+          "column": 11,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 37,
+          "column": 361,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 37,
+          "column": 432,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 37,
+          "column": 452,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 37,
+          "column": 613,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 37,
+          "column": 708,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 37,
+          "column": 788,
+          "old": "□",
+          "new": "昏"
+        },
+        {
+          "line": 37,
+          "column": 912,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 37,
+          "column": 930,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 41,
+          "column": 10,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 43,
+          "column": 152,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 180,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 43,
+          "column": 193,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 43,
+          "column": 208,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 53,
+          "column": 59,
+          "old": "!",
+          "new": "！"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/061-065/san-guo-zhi-063.md": {
+      "beforeSHA256": "231fb4916452128c5a9511def19a94914dc358b7638273ff180d3afac7bac185",
+      "afterSHA256": "dd2b7d5b25ab6bb7f844221045afc6b5661da71d8087cc8cebc7c53a457b192c",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷18",
+          "oldid": 14173325
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷63",
+          "oldid": 14160292
+        }
+      ],
+      "edits": [
+        {
+          "line": 18,
+          "column": 24,
+          "old": "",
+          "new": "，范"
+        },
+        {
+          "line": 18,
+          "column": 48,
+          "old": "競",
+          "new": "竟"
+        },
+        {
+          "line": 18,
+          "column": 66,
+          "old": "話",
+          "new": ""
+        },
+        {
+          "line": 18,
+          "column": 83,
+          "old": "，自",
+          "new": "白"
+        },
+        {
+          "line": 20,
+          "column": 42,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 20,
+          "column": 96,
+          "old": "權",
+          "new": ""
+        },
+        {
+          "line": 23,
+          "column": 203,
+          "old": "",
+          "new": "意"
+        },
+        {
+          "line": 23,
+          "column": 321,
+          "old": "（历山）〔历阳〕、（潘阳）〔鄱阳〕",
+          "new": "历阳、鄱阳"
+        },
+        {
+          "line": 30,
+          "column": 23,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 30,
+          "column": 29,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 30,
+          "column": 33,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 30,
+          "column": 37,
+          "old": "\"曰：\"",
+          "new": "」曰：「"
+        },
+        {
+          "line": 30,
+          "column": 53,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 30,
+          "column": 76,
+          "old": "一",
+          "new": "乙"
+        },
+        {
+          "line": 33,
+          "column": 88,
+          "old": "",
+          "new": "「"
+        },
+        {
+          "line": 33,
+          "column": 105,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 33,
+          "column": 149,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 33,
+          "column": 157,
+          "old": "佳看",
+          "new": "嘉肴"
+        },
+        {
+          "line": 33,
+          "column": 167,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 33,
+          "column": 186,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 33,
+          "column": 208,
+          "old": "?\"",
+          "new": "？」"
+        },
+        {
+          "line": 33,
+          "column": 227,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 33,
+          "column": 245,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 33,
+          "column": 281,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 33,
+          "column": 288,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 35,
+          "column": 43,
+          "old": "勞",
+          "new": "苦"
+        },
+        {
+          "line": 35,
+          "column": 69,
+          "old": "□",
+          "new": "齎"
+        },
+        {
+          "line": 35,
+          "column": 73,
+          "old": "侯",
+          "new": "候"
+        },
+        {
+          "line": 35,
+          "column": 85,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 35,
+          "column": 156,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 35,
+          "column": 178,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 35,
+          "column": 184,
+          "old": "由",
+          "new": "則"
+        },
+        {
+          "line": 35,
+          "column": 212,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 35,
+          "column": 232,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 35,
+          "column": 244,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 37,
+          "column": 115,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 37,
+          "column": 140,
+          "old": "樣",
+          "new": "祥"
+        },
+        {
+          "line": 37,
+          "column": 146,
+          "old": "!\"",
+          "new": "！」"
+        },
+        {
+          "line": 37,
+          "column": 162,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 37,
+          "column": 176,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 37,
+          "column": 202,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 37,
+          "column": 213,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 37,
+          "column": 325,
+          "old": "釭",
+          "new": "棋"
+        },
+        {
+          "line": 37,
+          "column": 412,
+          "old": "",
+          "new": "》"
+        },
+        {
+          "line": 37,
+          "column": 429,
+          "old": "几",
+          "new": "机"
+        },
+        {
+          "line": 40,
+          "column": 1166,
+          "old": "赍",
+          "new": "齑"
+        },
+        {
+          "line": 40,
+          "column": 1188,
+          "old": "原",
+          "new": "愿"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/061-065/san-guo-zhi-064.md": {
+      "beforeSHA256": "00d7132fea64309b005e98dff4eb8f1992e977fc81010411294cab7398fbb382",
+      "afterSHA256": "0263309fa0645648a8e344a2563503e7a0e7cd77e56306c433328c3d49290c00",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷19",
+          "oldid": 14173327
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷64",
+          "oldid": 14160294
+        }
+      ],
+      "edits": [
+        {
+          "line": 14,
+          "column": 387,
+          "old": "好",
+          "new": "使至"
+        },
+        {
+          "line": 14,
+          "column": 405,
+          "old": "使至",
+          "new": "好"
+        },
+        {
+          "line": 14,
+          "column": 699,
+          "old": "钅芻",
+          "new": "𨪕"
+        },
+        {
+          "line": 16,
+          "column": 103,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 16,
+          "column": 270,
+          "old": "趙",
+          "new": "越"
+        },
+        {
+          "line": 20,
+          "column": 109,
+          "old": "土",
+          "new": "士"
+        },
+        {
+          "line": 26,
+          "column": 329,
+          "old": "土",
+          "new": "士"
+        },
+        {
+          "line": 42,
+          "column": 41,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 42,
+          "column": 827,
+          "old": "右其",
+          "new": "知"
+        },
+        {
+          "line": 42,
+          "column": 834,
+          "old": "",
+          "new": "愛"
+        },
+        {
+          "line": 60,
+          "column": 249,
+          "old": "候",
+          "new": "侯"
+        },
+        {
+          "line": 73,
+          "column": 18,
+          "old": "皓，皓",
+          "new": "暠，暠"
+        },
+        {
+          "line": 76,
+          "column": 599,
+          "old": "入",
+          "new": "人"
+        },
+        {
+          "line": 78,
+          "column": 73,
+          "old": "人",
+          "new": "入"
+        },
+        {
+          "line": 81,
+          "column": 33,
+          "old": "待",
+          "new": "侍"
+        },
+        {
+          "line": 85,
+          "column": 110,
+          "old": "干人。林",
+          "new": "千人。綝"
+        },
+        {
+          "line": 85,
+          "column": 118,
+          "old": "率",
+          "new": "卒"
+        }
+      ]
+    },
+    "base-data/history/san-guo-zhi/061-065/san-guo-zhi-065.md": {
+      "beforeSHA256": "97cb1a9ac71e8cd8bdf1cc1ce49a91c14e3d5d47542680322a972b602c3c8d96",
+      "afterSHA256": "475fed420b4d1b7f4521febfa9c5ee320751b71430f3850bfa55e76d23db7933",
+      "sources": [
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志_%28四庫全書本%29/吳志/卷20",
+          "oldid": 14173329
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/三國志/卷65",
+          "oldid": 14160296
+        }
+      ],
+      "edits": [
+        {
+          "line": 20,
+          "column": 9,
+          "old": "\"",
+          "new": "「"
+        },
+        {
+          "line": 20,
+          "column": 96,
+          "old": "\"",
+          "new": "」"
+        },
+        {
+          "line": 27,
+          "column": 60,
+          "old": "!",
+          "new": "！"
+        },
+        {
+          "line": 29,
+          "column": 2,
+          "old": "話",
+          "new": "疾"
+        },
+        {
+          "line": 38,
+          "column": 67,
+          "old": "□",
+          "new": "犇"
+        },
+        {
+          "line": 44,
+          "column": 73,
+          "old": "士",
+          "new": "土"
+        },
+        {
+          "line": 44,
+          "column": 151,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 57,
+          "column": 23,
+          "old": "?",
+          "new": "？"
+        },
+        {
+          "line": 71,
+          "column": 143,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 82,
+          "column": 114,
+          "old": "末",
+          "new": "未"
+        },
+        {
+          "line": 92,
+          "column": 17,
+          "old": "吏",
+          "new": "史"
+        },
+        {
+          "line": 105,
+          "column": 118,
+          "old": "矛",
+          "new": "予"
+        }
+      ]
+    }
+  }
+}
