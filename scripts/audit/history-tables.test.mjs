@@ -15,10 +15,11 @@ const round21 = JSON.parse(read('docs/audit/history/round21.json'))
 const round22 = JSON.parse(read('docs/audit/history/round22.json'))
 const round23 = JSON.parse(read('docs/audit/history/round23.json'))
 const round24 = JSON.parse(read('docs/audit/history/round24.json'))
+const round28 = JSON.parse(read('docs/audit/history/round28.json'))
 
 test('史表列位与校勘记录一致，空单元格也参与计数', () => {
   let count = 0
-  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23, round24].map(r => r.files))
+  const files = Object.assign({}, ...[audit, round17, round18, round19, round20, round21, round22, round23, round24, round28].map(r => r.files))
   for (const [path, { tableRowsColumns }] of Object.entries(files)) {
     if (!tableRowsColumns) continue
     const book = path.split('/').slice(1, 3).join('/')
@@ -37,7 +38,22 @@ test('史表列位与校勘记录一致，空单元格也参与计数', () => {
       count++
     })
   }
-  assert.equal(count, 236)
+  assert.equal(count, 240)
+})
+
+test('晋书卷十八两表依各自起点列满二十四气，立春至穀雨无缺行或重行', () => {
+  const text = read('base-data/history/jin-shu/001-030/jin-shu-018.md')
+  const [limits, moon, stars, eclipses] = splitBlocks(text)
+    .filter(block => block.startsWith('|'))
+    .map(block => historyTable(block, 'history/jin-shu').rows)
+  const terms = '冬至 小寒 大寒 立春 雨水 驚蟄 春分 清明 穀雨 立夏 小滿 芒種 夏至 小暑 大暑 立秋 處暑 白露 秋分 寒露 霜降 立冬 小雪 大雪'.split(' ')
+  assert.deepEqual(limits.map(row => row[0]), [terms.at(-1), ...terms.slice(0, -1)])
+  assert.deepEqual(stars.map(row => row[0].slice(0, 2)), terms)
+  assert.deepEqual(stars.slice(3, 9).map(row => row[6]), [
+    '尾七（半弱）', '箕半', '斗少', '斗十一（弱）', '斗二十一（半）', '斗六（半）',
+  ])
+  assert.equal(moon.at(-1)[0], '周日')
+  assert.deepEqual(eclipses.at(-1), ['乾度歴', '五百三十八日', '十九蝕'])
 })
 
 test('宋史宗室世系保留首行爵号及空格，残行、短段和他书不套用', () => {
